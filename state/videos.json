@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "time": "2026-12-04 00:03",
+  "trigger": "হাতে চালানো",
+  "kind": "long",
+  "stage": "তৈরি ব্যর্থ",
+  "error": "কোডে সমস্যা: json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 14993 (char 14992)",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47173995437"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "day": "2026-12-03",
+ "counts": {
+  "gemini-flash-lite-latest": 4
+ },
+ "hit": {
+  "gemini-flash-latest": true,
+  "gemini-3.5-flash": true
+ },
+ "limits_learned": {}
+}
