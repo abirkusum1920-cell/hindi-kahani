@@ -1,0 +1,137 @@
+name: "🎬 জীবনী ভিডিও তৈরি (বড় + Short)"
+
+on:
+  # সময়সূচি চালায় Google Apps Script ঘড়ি (tools/ghori.gs): রোজ বিকেল ৪টা আর সন্ধ্যা ৭টায় শুরু,
+  # তৈরি হতে যতক্ষণ লাগে লাগুক — হয়ে গেলেই পোস্ট।
+  workflow_dispatch:
+    inputs:
+      category:
+        description: "বিভাগ (auto = পালা করে নিজে বেছে নেবে)"
+        type: choice
+        options: [auto, rise, fall, sports, film, science, leader]
+        default: auto
+      topic:
+        description: "নির্দিষ্ট কারও জীবনী চাইলে তাঁর নাম (খালি = নিজে বাছবে)"
+        type: string
+        default: ""
+      kinds:
+        description: "কী বানাবে"
+        type: choice
+        options: ["long,short", "long", "short"]
+        default: "long,short"
+      voice:
+        description: "কণ্ঠ"
+        type: choice
+        options: [male, female]
+        default: male
+      trigger:
+        description: "কে চালাল (auto = Google ঘড়ি; হাতে চালালে বদলাবেন না)"
+        type: string
+        default: "manual"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-video
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: যন্ত্রপাতি বসানো (ffmpeg, হিন্দি ফন্ট)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core libraqm0 > /dev/null
+          fc-list :lang=hi family | head -5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: মিউজিক ক্যাশে
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kahani-music
+          key: kahani-music-v1
+
+      - name: Python প্যাকেজ
+        run: pip install -q -r requirements.txt
+
+      - name: ভিডিও তৈরি (গবেষণা → হিন্দি স্ক্রিপ্ট → কণ্ঠ → দৃশ্য → মিউজিক)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          MALE_VOICE: ${{ vars.MALE_VOICE }}
+          LONG_MIN_WORDS: ${{ vars.LONG_MIN_WORDS || '1400' }}
+          LONG_MAX_WORDS: ${{ vars.LONG_MAX_WORDS || '1900' }}
+          IN_CATEGORY: ${{ inputs.category }}
+          IN_TOPIC: ${{ inputs.topic }}
+          IN_KINDS: ${{ inputs.kinds }}
+          IN_VOICE: ${{ inputs.voice }}
+        run: |
+          set -o pipefail
+          python -u -m studio.main --category "${IN_CATEGORY:-auto}" --topic "$IN_TOPIC" \
+            --kinds "${IN_KINDS:-long,short}" --voice "${IN_VOICE:-male}" 2>&1 | tee -a run.log
+
+      - name: ফলাফল Releases-এ রাখা (ফোন থেকে ডাউনলোডের জন্য)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          N=0
+          for D in out/*/; do
+            [ -f "${D}video.mp4" ] || continue
+            N=$((N+1))
+            TITLE=$(python -c "import json;print(json.load(open('${D}info.json'))['title'])")
+            KIND=$(python -c "import json;print(json.load(open('${D}info.json'))['kind'])")
+            TAG="${KIND}-$(TZ=Asia/Kolkata date +%Y%m%d-%H%M%S)-$N"
+            cp "${D}video.mp4" "${D}${TAG}.mp4"
+            gh release create "$TAG" --title "🎬 $TITLE" --notes-file "${D}seo.txt" \
+              "${D}${TAG}.mp4" "${D}thumbnail.jpg" "${D}subtitles_hi.srt" "${D}script_hi.md" "${D}sources.txt" || true
+            echo "RELEASE_TAG=$TAG" >> $GITHUB_ENV
+            echo "### ✅ তৈরি ($KIND): $TITLE" >> $GITHUB_STEP_SUMMARY
+          done
+
+      - name: YouTube-এ পোস্ট (আগে বড় ভিডিও, তারপর Short)
+        if: always()
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+        run: |
+          if [ "$(python -c "import json;print(json.load(open('state/control.json')).get('auto_upload',True))" 2>/dev/null)" = "False" ]; then
+            echo "UPLOAD_PAUSED=1" >> $GITHUB_ENV
+            echo "### ⏸️ অটো পোস্ট বন্ধ আছে — ভিডিও তৈরি হয়েছে কিন্তু আপলোড হয়নি" >> $GITHUB_STEP_SUMMARY
+            exit 0
+          fi
+          shopt -s nullglob
+          set -o pipefail
+          FAIL=0
+          for D in out/*-long-*/ out/*-short-*/; do
+            [ -f "${D}video.mp4" ] || continue
+            python -u -m studio.publish "$D" 2>&1 | tee -a run.log || FAIL=1
+          done
+          exit $FAIL
+
+      - name: ফলাফল লিখে রাখা ও ব্যবহৃত মানুষ মনে রাখা
+        if: always()
+        env:
+          IN_TRIGGER: ${{ inputs.trigger }}
+        run: |
+          python -m studio.runlog --status "${{ job.status }}" --log run.log || true
+          git config user.name "hindi-kahani-bot"
+          git config user.email "bot@users.noreply.github.com"
+          for f in state/*.json; do git add "$f"; done
+          git commit -m "ভিডিও রানের ফলাফল" || echo "কিছু বদলায়নি"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done || echo "push হয়নি (পরের বার হবে)"
