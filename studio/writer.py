@@ -5,6 +5,23 @@ import json
 from . import config
 from .gemini import generate, parse_json
 
+
+def gen_json(prompt, temperature=0.7, ok=lambda d: True, tries=3):
+    """JSON চাওয়া; ভাঙা JSON এলে আবার চাওয়া (মডেল মাঝে মাঝে লম্বা উত্তরে উদ্ধৃতি-চিহ্ন ভুল করে)।"""
+    last = None
+    for i in range(tries):
+        text, _ = generate(prompt if i == 0 else prompt + "\n\nIMPORTANT: return strictly valid JSON (escape quotes inside strings).",
+                           json_mode=True, temperature=max(0.2, temperature - 0.2 * i))
+        try:
+            d = parse_json(text)
+            if d and ok(d):
+                return d
+            last = "খালি/অসম্পূর্ণ JSON"
+        except Exception as e:
+            last = e
+        print(f"  [লেখা] JSON ঠিক আসেনি ({str(last)[:80]}) — আবার চাওয়া হচ্ছে")
+    raise RuntimeError(f"Gemini থেকে ঠিকঠাক JSON পাওয়া গেল না: {last}")
+
 WIKI_UA = {"User-Agent": "hindi-kahani-studio/1.0 (https://github.com/abirkusum1920-cell/hindi-kahani)"}
 
 
@@ -197,29 +214,47 @@ SEO: seo.title = the strongest of title_options; honest, not clickbait lies. Put
 
 Return ONLY this JSON:
 {SCRIPT_SCHEMA}"""
-    text, _ = generate(prompt, json_mode=True, temperature=0.9)
-    return parse_json(text)
+    return gen_json(prompt, 0.9, ok=lambda d: bool(d.get("scenes")))
 
 
 def fact_check(script, notes, category=""):
-    prompt = f"""You are a strict fact-checking editor for a Hindi biography channel. Check every claim in the
-script against the research notes.
+    """শুধু ভুল দৃশ্যগুলোর সংশোধন ফেরত আনে (পুরো স্ক্রিপ্ট নয়) — ছোট উত্তর, JSON ভাঙার ঝুঁকি কম।"""
+    numbered = [{"i": i, "narration": s.get("narration", ""), "on_screen": s.get("on_screen", ""),
+                 "search_en": s.get("search_en", "")} for i, s in enumerate(script.get("scenes", []))]
+    prompt = f"""You are a strict fact-checking editor for a Hindi biography channel. Check every scene's claims
+against the research notes.
 --- research notes ---
 {notes}
---- script (JSON) ---
-{json.dumps(script, ensure_ascii=False)}
+--- scenes ---
+{json.dumps(numbered, ensure_ascii=False)}
+--- title/SEO ---
+{json.dumps({k: script.get(k) for k in ("title", "thumbnail_text", "seo", "end_question")}, ensure_ascii=False)}
 ---
-Rules: fix any line that is not in the notes, wrong, exaggerated, or states an uncertain claim as fact (soften it,
-e.g. "कहा जाता है…", or remove it). Remove invented quotes/dialogues. Make sure no search_en contains a person's name.
-{SENSITIVE.get(category, '')}
-Keep the structure, number of scenes, Hindi language and storytelling tone.
-Return ONLY JSON: {{"problems": ["what you fixed, short, in Bengali"], "script": <the full corrected script, same structure>}}"""
-    text, _ = generate(prompt, json_mode=True, temperature=0.2)
-    out = parse_json(text)
-    fixed = out.get("script") or script
-    if not fixed.get("scenes"):
-        fixed = script
-    return fixed, out.get("problems", [])
+Fix any scene that is not supported by the notes, wrong, exaggerated, or states an uncertain claim as fact (soften
+it, e.g. "कहा जाता है…", or rewrite it). Remove invented quotes/dialogues. A search_en must never contain a person's
+name. {SENSITIVE.get(category, '')}
+Return ONLY JSON with the scenes that need changes (unchanged scenes are left out):
+{{"problems": ["what you fixed, short, in Bengali"],
+  "fixes": [{{"i": <scene number>, "narration": "corrected Hindi narration", "on_screen": "...", "search_en": "..."}}],
+  "seo_title": "corrected title if the current one is wrong or misleading, else empty"}}"""
+    try:
+        out = gen_json(prompt, 0.3, ok=lambda d: "fixes" in d or "problems" in d)
+    except Exception as e:
+        print(f"  [যাচাই] এবার যাচাই করা গেল না ({str(e)[:100]}) — স্ক্রিপ্ট যেমন ছিল")
+        return script, ["(এবার স্বয়ংক্রিয় যাচাই সম্পূর্ণ হয়নি)"]
+    scenes = script.get("scenes", [])
+    for f in out.get("fixes", []) or []:
+        try:
+            i = int(f.get("i"))
+        except (TypeError, ValueError):
+            continue
+        if 0 <= i < len(scenes):
+            for k in ("narration", "on_screen", "search_en"):
+                if (f.get(k) or "").strip():
+                    scenes[i][k] = f[k].strip()
+    if (out.get("seo_title") or "").strip():
+        script.setdefault("seo", {})["title"] = out["seo_title"].strip()
+    return script, out.get("problems", [])
 
 
 def count_words(script):
@@ -238,9 +273,11 @@ visual, search_en (no person names), mood and act. No invented facts, no repeati
 --- script ---
 {json.dumps(script, ensure_ascii=False)}
 Return ONLY the full new JSON."""
-    text, _ = generate(prompt, json_mode=True, temperature=0.6)
-    out = parse_json(text)
-    return out if out.get("scenes") and count_words(out) > count_words(script) else script
+    try:
+        out = gen_json(prompt, 0.6, ok=lambda d: bool(d.get("scenes")))
+    except Exception:
+        return script
+    return out if count_words(out) > count_words(script) else script
 
 
 def shorten(script, max_words):
@@ -249,6 +286,7 @@ words. Keep the 4-act structure, the hook, accuracy, every JSON field, and the s
 narration (you may drop a less important scene).
 Return ONLY the full corrected JSON:
 {json.dumps(script, ensure_ascii=False)}"""
-    text, _ = generate(prompt, json_mode=True, temperature=0.4)
-    out = parse_json(text)
-    return out if out.get("scenes") else script
+    try:
+        return gen_json(prompt, 0.4, ok=lambda d: bool(d.get("scenes")))
+    except Exception:
+        return script

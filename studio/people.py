@@ -80,18 +80,24 @@ Return ONLY JSON:
   "title_hi": "a gripping, honest Hindi video title idea (max 70 chars)",
   "angle_hi": "one line in Hindi: the most dramatic true angle of this life story",
   "why_now": "one short line: why this person now (news/trend), or empty"}}"""
-    text, _ = generate(prompt, json_mode=True, search=(category in TREND_CATS and not topic), temperature=0.8)
-    p = parse_json(text)
+    def ask_json(pr, search=False, temp=0.8):
+        try:
+            t, _ = generate(pr, json_mode=True, search=search, temperature=temp)
+            return parse_json(t)
+        except Exception as e:
+            print(f"  [বিষয়] {'খোঁজসহ ' if search else ''}চাওয়া হলো না: {str(e)[:120]}")
+            return {}
+
+    p = ask_json(prompt, search=(category in TREND_CATS and not topic))
     if not p.get("person_en"):
-        text, _ = generate(prompt, json_mode=True, temperature=0.8)
-        p = parse_json(text)
+        p = ask_json(prompt)
     if not p.get("person_en"):
         raise RuntimeError("কার জীবনী হবে, ঠিক করা গেল না")
     if p["person_en"].strip().lower() in {u.lower() for u in used_names} and not topic:
         # আবার একই মানুষ এলে আরেকবার চাওয়া
-        text, _ = generate(prompt + f'\n"{p["person_en"]}" is already used — pick someone else.', json_mode=True,
-                           temperature=1.0)
-        p = parse_json(text) or p
+        p2 = ask_json(prompt + f'\n"{p["person_en"]}" is already used — pick someone else.', temp=1.0)
+        if p2.get("person_en"):
+            p = p2
     p["category"] = category
     print(f"  [বিষয়] {config.SERIES[category]} → {p.get('person_en')} / {p.get('person_hi')}"
           + (f"  (কারণ: {p['why_now']})" if p.get("why_now") else ""))

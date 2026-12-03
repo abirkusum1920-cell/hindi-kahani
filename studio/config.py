@@ -18,7 +18,7 @@ PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "").strip()
 
 # Gemini মডেল — প্রথমটা না চললে পরেরটা চেষ্টা করবে
 GEMINI_MODELS = [m.strip() for m in os.environ.get(
-    "GEMINI_MODELS", "gemini-flash-latest,gemini-3.5-flash,gemini-flash-lite-latest,gemini-3.5-flash-lite").split(",") if m.strip()]
+    "GEMINI_MODELS", "gemini-flash-latest,gemini-3.5-flash,gemini-2.5-flash,gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-2.5-flash-lite").split(",") if m.strip()]
 
 # হিন্দি কণ্ঠ: আগে Gemini-TTS (Charon), না চললে Microsoft Edge-এর ফ্রি হিন্দি কণ্ঠ
 MALE_VOICE = os.environ.get("MALE_VOICE", "Charon").strip() or "Charon"
