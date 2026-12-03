@@ -6,5 +6,43 @@
   "stage": "তৈরি ব্যর্থ",
   "error": "কোডে সমস্যা: json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 14993 (char 14992)",
   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47173995437"
+ },
+ {
+  "time": "2026-12-04 00:44",
+  "trigger": "হাতে চালানো",
+  "kind": "long",
+  "title": "मोहम्मद शमी की अनकही गाथा: चोटों और तूफानों को हराकर मैदान पर सबसे खतरनाक वापसी | खेल के सितारे",
+  "person": "Mohammed Shami",
+  "series": "खेल के सितारे",
+  "episode": 1,
+  "seconds": 651.9,
+  "release": "short-20261204-004328-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47176266766",
+  "video_id": "d4H-nbFh434",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "वर्ल्ड कप का तूफ़ान",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-04 00:44",
+  "trigger": "হাতে চালানো",
+  "kind": "short",
+  "title": "मोहम्मद शमी की अनकही गाथा | खेल के सितारे | खेल के सितारे",
+  "person": "Mohammed Shami",
+  "series": "खेल के सितारे",
+  "episode": 1,
+  "seconds": 89.6,
+  "release": "short-20261204-004328-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47176266766",
+  "video_id": "IC_hV4X02A4",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "24 विकेट और खामोश दर्द",
+  "stage": "আপলোড হয়েছে"
  }
 ]
