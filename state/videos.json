@@ -44,5 +44,43 @@
   "voice": "Gemini Charon",
   "hook": "24 विकेट और खामोश दर्द",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-04 16:40",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "अनिल अंबानी: $42 बिलियन से शून्य तक की पूरी कहानी | HINDI KAHANI | अमीरी से गरीबी",
+  "person": "Anil Ambani",
+  "series": "अमीरी से गरीबी",
+  "episode": 1,
+  "seconds": 676.8,
+  "release": "long-20261204-163859-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47317236216",
+  "video_id": "WiUG01Vic0o",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "संपत्ति शून्य घोषित | लंदन हाई कोर्ट",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-04 16:40",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "दुनिया के छठे सबसे अमीर शख्स से कंगाल होने तक: अनिल अंबानी की कहानी | अमीरी से गरीबी",
+  "person": "Anil Ambani",
+  "series": "अमीरी से गरीबी",
+  "episode": 1,
+  "seconds": 87.1,
+  "release": "short-20261204-163910-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47317236216",
+  "video_id": "jfYBAsy39Fo",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "42 अरब डॉलर से शून्य!",
+  "stage": "আপলোড হয়েছে"
  }
 ]
