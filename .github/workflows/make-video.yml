@@ -96,6 +96,7 @@ jobs:
             KIND=$(python -c "import json;print(json.load(open('${D}info.json'))['kind'])")
             TAG="${KIND}-$(TZ=Asia/Kolkata date +%Y%m%d-%H%M%S)-$N"
             cp "${D}video.mp4" "${D}${TAG}.mp4"
+            echo "$TAG" > "${D}release.txt"
             gh release create "$TAG" --title "🎬 $TITLE" --notes-file "${D}seo.txt" \
               "${D}${TAG}.mp4" "${D}thumbnail.jpg" "${D}subtitles_hi.srt" "${D}script_hi.md" "${D}sources.txt" || true
             echo "RELEASE_TAG=$TAG" >> $GITHUB_ENV

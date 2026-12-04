@@ -1,0 +1,32 @@
+name: "🙈 ভিডিও সরানো / আবার দেখানো"
+
+on:
+  workflow_dispatch:
+    inputs:
+      yt_id:
+        description: "YouTube ভিডিও ID বা লিংক (নিয়ন্ত্রণ কেন্দ্র থেকে কপি করুন)"
+        type: string
+      privacy:
+        description: "কী করবে"
+        type: choice
+        options: ["private", "public"]
+        default: "private"
+
+jobs:
+  hide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: ভিডিওর অবস্থা বদলানো (মোছা হয় না)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_ID: ${{ inputs.yt_id }}
+          YT_PRIVACY: ${{ inputs.privacy }}
+        run: python -m studio.hide

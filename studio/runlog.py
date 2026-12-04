@@ -86,7 +86,8 @@ def main():
             "series": info.get("series", ""),
             "episode": info.get("episode"),
             "seconds": info.get("seconds"),
-            "release": os.environ.get("RELEASE_TAG", ""),
+            "release": ((d / "release.txt").read_text().strip() if (d / "release.txt").exists()
+                        else os.environ.get("RELEASE_TAG", "")),
             "run_url": run_url,
             "video_id": yt.get("video_id", ""),
             "asked_privacy": yt.get("asked_privacy", ""),

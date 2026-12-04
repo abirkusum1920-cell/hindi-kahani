@@ -1,0 +1,31 @@
+name: "⏯️ অটো পোস্ট চালু / বন্ধ"
+
+on:
+  workflow_dispatch:
+    inputs:
+      auto_upload:
+        description: "অটো পোস্ট (চালু = ভিডিও তৈরি হলেই YouTube-এ যাবে; বন্ধ = তৈরি হবে কিন্তু পোস্ট হবে না)"
+        type: choice
+        options: ["চালু", "বন্ধ"]
+        default: "চালু"
+
+permissions:
+  contents: write
+
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: অবস্থা বদলানো
+        env:
+          CHOICE: ${{ inputs.auto_upload }}
+        run: |
+          if [ "$CHOICE" = "বন্ধ" ]; then V=false; else V=true; fi
+          echo "{\"auto_upload\": $V}" > state/control.json
+          echo "### YouTube অটো পোস্ট এখন: **$CHOICE**" >> $GITHUB_STEP_SUMMARY
+          git config user.name "hindi-kahani-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state/control.json
+          git commit -m "অটো পোস্ট: $CHOICE" || echo "আগে থেকেই এই অবস্থায় ছিল"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

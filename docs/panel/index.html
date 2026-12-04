@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>HINDI KAHANI — নিয়ন্ত্রণ কেন্দ্র</title>
+<link rel="icon" href="../logo.png">
+<style>
+  :root{--bg:#120f14;--card:#1d1820;--line:#3a2f22;--gold:#e9c77d;--gold2:#b07e34;--text:#efe6d6;--muted:#a8977a;
+        --ok:#58c47a;--warn:#e8b04a;--bad:#e86a5a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;
+       line-height:1.5;font-size:16px}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 14px 60px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  header img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold2)}
+  h1{margin:0;font-size:20px;color:var(--gold);letter-spacing:.04em}
+  .sub{color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .stat b{display:block;font-size:22px;color:var(--gold)}
+  .stat span{font-size:12px;color:var(--muted)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+  .row{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+  .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600}
+  .on{background:#1f3a28;color:var(--ok)} .off{background:#3d2a12;color:var(--warn)}
+  .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+  a.btn,button.btn{display:block;text-align:center;padding:12px 8px;border-radius:12px;background:#2a2230;color:var(--text);
+        text-decoration:none;border:1px solid var(--line);font-size:15px;font-family:inherit;cursor:pointer}
+  a.btn.main{background:linear-gradient(180deg,#f2d38e,#c08a3c);color:#1b1206;font-weight:700;border:none;grid-column:1/-1}
+  h2{font-size:17px;color:var(--gold);margin:22px 0 6px}
+  .v{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+  .v .t{font-family:"Noto Sans Devanagari",system-ui,sans-serif;font-size:15px;font-weight:600;margin:4px 0 6px}
+  .meta{font-size:13px;color:var(--muted)}
+  .tag{font-size:12px;padding:2px 8px;border-radius:6px;background:#2a2230;color:var(--gold);margin-right:4px}
+  .st-ok{color:var(--ok)} .st-warn{color:var(--warn)} .st-bad{color:var(--bad)}
+  .err{background:#2b1714;border-left:3px solid var(--bad);padding:6px 8px;border-radius:6px;font-size:13px;margin-top:6px}
+  .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .acts a,.acts button{font-size:13px;padding:7px 10px;border-radius:9px;background:#2a2230;color:var(--text);
+        border:1px solid var(--line);text-decoration:none;font-family:inherit;cursor:pointer}
+  .help{font-size:13px;color:var(--muted);margin-top:6px}
+  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--gold);color:#1b1206;
+        padding:10px 16px;border-radius:10px;font-weight:600;display:none}
+  .empty{color:var(--muted);text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../logo.png" alt="">
+    <div>
+      <h1>HINDI KAHANI</h1>
+      <div class="sub">নিয়ন্ত্রণ কেন্দ্র · <span id="upd">লোড হচ্ছে…</span></div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="stat"><b id="s-subs">–</b><span>সাবস্ক্রাইবার</span></div>
+    <div class="stat"><b id="s-views">–</b><span>মোট ভিউ</span></div>
+    <div class="stat"><b id="s-vids">–</b><span>পোস্ট হওয়া ভিডিও</span></div>
+  </div>
+
+  <div class="box">
+    <div class="row">
+      <div>অটো পোস্ট: <span id="auto" class="pill">–</span></div>
+      <div class="meta">পরের ভিডিও: <b id="next" style="color:var(--text)">–</b></div>
+    </div>
+    <div class="meta" style="margin-top:6px">আজ: তৈরি <b id="t-made">0</b> · পোস্ট <b id="t-posted">0</b> · আটকে গেছে <b id="t-failed">0</b></div>
+    <div class="btns">
+      <a class="btn main" id="b-make" target="_blank">🎬 এখনই নতুন ভিডিও বানাও</a>
+      <a class="btn" id="b-toggle" target="_blank">⏯️ অটো পোস্ট চালু / বন্ধ</a>
+      <a class="btn" id="b-hide" target="_blank">🙈 ভিডিও সরাও</a>
+      <a class="btn" id="b-panel" target="_blank">🔄 তথ্য হালনাগাদ</a>
+      <a class="btn" href="https://studio.youtube.com/" target="_blank">📺 YouTube Studio</a>
+    </div>
+    <div class="help">বোতাম চাপলে GitHub-এর পেজ খুলবে → ডানদিকে <b>Run workflow</b> → সবুজ <b>Run workflow</b>।
+      নির্দিষ্ট কারও জীবনী চাইলে "নতুন ভিডিও"-র বাক্সে তাঁর নাম লিখুন।</div>
+  </div>
+
+  <h2>🎬 ভিডিওগুলো</h2>
+  <div id="list"><div class="empty">লোড হচ্ছে…</div></div>
+</div>
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+const REPO = "https://github.com/abirkusum1920-cell/hindi-kahani";
+const wf = n => `${REPO}/actions/workflows/${n}`;
+document.getElementById("b-make").href = wf("make-video.yml");
+document.getElementById("b-toggle").href = wf("control.yml");
+document.getElementById("b-hide").href = wf("hide-video.yml");
+document.getElementById("b-panel").href = wf("panel.yml");
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = n => (n == null || n === "") ? "–" : Number(n).toLocaleString("en-IN");
+const bnTime = s => {
+  if (!s) return "";
+  const d = new Date(s.replace(" ", "T") + ":00+05:30");
+  if (isNaN(d)) return s;
+  return d.toLocaleString("bn-IN", {day:"numeric", month:"short", hour:"numeric", minute:"2-digit", hour12:true, timeZone:"Asia/Kolkata"});
+};
+const mins = s => s ? (s >= 120 ? (s/60).toFixed(1) + " মিনিট" : Math.round(s) + " সেকেন্ড") : "";
+
+function toast(t){ const el=document.getElementById("toast"); el.textContent=t; el.style.display="block";
+  setTimeout(()=>el.style.display="none",1800); }
+function copyId(id){
+  const done=()=>toast("ID কপি হয়েছে — এবার 'ভিডিও সরাও' পেজে পেস্ট করুন");
+  if (navigator.clipboard) navigator.clipboard.writeText(id).then(done).catch(()=>prompt("কপি করুন:", id));
+  else prompt("কপি করুন:", id);
+}
+
+function status(r){
+  if (r.video_id){
+    if (r.privacy === "removed") return ['st-bad','🗑️ YouTube-এ আর নেই'];
+    if (r.privacy === "private") return ['st-warn','🙈 সরানো আছে (Private)'];
+    if (r.privacy === "unlisted") return ['st-warn','🔗 Unlisted'];
+    return ['st-ok','✅ পোস্ট হয়েছে'];
+  }
+  if (r.upload_paused) return ['st-warn','⏸️ তৈরি হয়েছে, পোস্ট হয়নি (অটো পোস্ট বন্ধ ছিল)'];
+  if (r.title) return ['st-bad','❌ তৈরি হয়েছে কিন্তু আপলোড ব্যর্থ'];
+  return ['st-bad','❌ তৈরি ব্যর্থ'];
+}
+
+function card(r){
+  const [cls, txt] = status(r);
+  const kind = r.kind === "short" ? "📱 Short" : "🎞️ বড় ভিডিও";
+  const acts = [];
+  if (r.video_id){
+    acts.push(`<a href="https://youtu.be/${esc(r.video_id)}" target="_blank">▶️ YouTube-এ দেখুন</a>`);
+    acts.push(`<button onclick="copyId('${esc(r.video_id)}')">📋 ID কপি</button>`);
+  }
+  if (r.release) acts.push(`<a href="${REPO}/releases/tag/${esc(r.release)}" target="_blank">⬇️ ডাউনলোড</a>`);
+  if (r.run_url) acts.push(`<a href="${esc(r.run_url)}" target="_blank">🧾 বিস্তারিত</a>`);
+  return `<div class="v">
+    <div><span class="tag">${kind}</span>${r.series ? `<span class="tag">${esc(r.series)}${r.episode ? " · भाग " + esc(r.episode) : ""}</span>` : ""}</div>
+    ${r.title ? `<div class="t">${esc(r.title)}</div>` : ""}
+    <div class="meta">${r.person ? "👤 " + esc(r.person) + " · " : ""}🕒 ${esc(bnTime(r.time))}${r.seconds ? " · ⏱️ " + mins(r.seconds) : ""} · ${esc(r.trigger || "")}</div>
+    <div class="${cls}" style="margin-top:4px;font-weight:600">${txt}</div>
+    ${r.video_id ? `<div class="meta">👁️ ${num(r.views)} ভিউ · 👍 ${num(r.likes)} · 💬 ${num(r.comments)}</div>` : ""}
+    ${r.error ? `<div class="err">কারণ: ${esc(r.error)}</div>` : ""}
+    <div class="acts">${acts.join("")}</div>
+  </div>`;
+}
+
+fetch("data.json?t=" + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById("upd").textContent = "হালনাগাদ: " + bnTime(d.updated);
+  const c = d.channel || {};
+  document.getElementById("s-subs").textContent = num(c.subscribers);
+  document.getElementById("s-views").textContent = num(c.views ?? d.total_views);
+  document.getElementById("s-vids").textContent = num(c.videos);
+  const a = document.getElementById("auto");
+  a.textContent = d.auto_upload ? "চালু" : "বন্ধ"; a.className = "pill " + (d.auto_upload ? "on" : "off");
+  document.getElementById("next").textContent = bnTime(d.next_run);
+  const t = d.today || {};
+  document.getElementById("t-made").textContent = t.made || 0;
+  document.getElementById("t-posted").textContent = t.posted || 0;
+  document.getElementById("t-failed").textContent = t.failed || 0;
+  const runs = d.runs || [];
+  document.getElementById("list").innerHTML = runs.length ? runs.map(card).join("") :
+    '<div class="empty">এখনো কোনো ভিডিও নেই</div>';
+}).catch(() => {
+  document.getElementById("list").innerHTML = '<div class="empty">তথ্য লোড হয়নি — একটু পরে আবার খুলুন</div>';
+});
+</script>
+</body>
+</html>
