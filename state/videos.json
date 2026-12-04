@@ -82,5 +82,24 @@
   "voice": "Gemini Charon",
   "hook": "42 अरब डॉलर से शून्य!",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-04 19:29",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Amitabh Bachchan: रेडियो से रिजेक्शन, दिवालियापन और शहंशाह बनने का पूरा सच | फ़िल्मी सितारे",
+  "person": "Amitabh Bachchan",
+  "series": "फ़िल्मी सितारे",
+  "episode": 1,
+  "seconds": 623.0,
+  "release": "long-20261204-192756-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47345142031",
+  "video_id": "IGR14hfpF_s",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "1999: 90 करोड़ का कर्ज़",
+  "stage": "আপলোড হয়েছে"
  }
 ]
