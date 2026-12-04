@@ -2,7 +2,14 @@
  "updated": "2026-12-04 10:36",
  "auto_upload": true,
  "next_run": "2026-12-04 16:00",
- "channel": {},
+ "channel": {
+  "id": "UCPxV6Jzhb80dSKPm7IDrAng",
+  "title": "HINDI KAHANI",
+  "handle": "@lifekahanihindi",
+  "subscribers": "0",
+  "views": "62",
+  "videos": "2"
+ },
  "runs": [
   {
    "time": "2026-12-04 00:44",
@@ -21,7 +28,10 @@
    "upload_paused": false,
    "voice": "Gemini Charon",
    "hook": "24 विकेट और खामोश दर्द",
-   "stage": "আপলোড হয়েছে"
+   "stage": "আপলোড হয়েছে",
+   "views": 71,
+   "likes": 2,
+   "comments": 1
   },
   {
    "time": "2026-12-04 00:44",
@@ -40,7 +50,10 @@
    "upload_paused": false,
    "voice": "Gemini Charon",
    "hook": "वर्ल्ड कप का तूफ़ान",
-   "stage": "আপলোড হয়েছে"
+   "stage": "আপলোড হয়েছে",
+   "views": 2,
+   "likes": 0,
+   "comments": 1
   },
   {
    "time": "2026-12-04 00:03",
@@ -51,11 +64,10 @@
    "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47173995437"
   }
  ],
- "yt_error": "GitHub secret নেই: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",
  "today": {
   "made": 2,
   "posted": 2,
   "failed": 1
  },
- "total_views": 0
+ "total_views": 73
 }
