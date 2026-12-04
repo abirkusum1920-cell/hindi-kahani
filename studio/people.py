@@ -79,7 +79,8 @@ Return ONLY JSON:
   "person_hi": "name in Hindi (Devanagari)",
   "title_hi": "a gripping, honest Hindi video title idea (max 70 chars)",
   "angle_hi": "one line in Hindi: the most dramatic true angle of this life story",
-  "why_now": "one short line: why this person now (news/trend), or empty"}}"""
+  "why_now": "one short line: why this person now (news/trend), or empty",
+  "field_en": "1–2 simple English words for stock footage of this person's world (e.g. 'cricket', 'football', 'film shooting', 'stock market', 'factory', 'laboratory', 'parliament')"}}"""
     def ask_json(pr, search=False, temp=0.8):
         try:
             t, _ = generate(pr, json_mode=True, search=search, temperature=temp)

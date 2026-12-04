@@ -14,6 +14,11 @@ UA = {"User-Agent": "hindi-kahani-studio/1.0 (https://github.com/abirkusum1920-c
 CREDITS = []  # (ধরন, নাম, লিংক) — বর্ণনায় কৃতজ্ঞতা জানাতে
 _used = set()
 _BLOCK = set()  # জীবনীর মানুষের নামের শব্দ — খোঁজায় কখনো যাবে না
+ANCHOR = {"field": ""}  # মানুষটার ক্ষেত্র (যেমন "cricket") — ফুটেজ যেন গল্পের সঙ্গে মেলে
+
+
+def set_anchor(field):
+    ANCHOR["field"] = scrub((field or "").strip().lower())
 
 
 def set_blocked_names(*names):
@@ -240,25 +245,37 @@ def get_visual(scene, idx, w, h, workdir, min_dur):
             scene["label"] = ""  # আসল ফুটেজ/ছবি — "AI চিত্র" লেখা লাগবে না
         return p, k
 
+    field = ANCHOR["field"]
+    queries = []
+    if field and not any(fw in q.lower() for fw in field.split()):
+        queries.append(f"{field} {' '.join(q.split()[:2])}")  # আগে মানুষটার ক্ষেত্রের সঙ্গে মিলিয়ে
+    queries.append(q)
+    if len(q.split()) > 2:
+        queries.append(" ".join(q.split()[:2]))
+    if field:
+        queries.append(field)
+
     for kind in order:
         try:
             if kind == "video":
-                p = (pixabay_video(q, w, h, base.with_suffix(".mp4"), min_dur)
-                     or pexels_video(q, w, h, base.with_suffix(".mp4"), min_dur))
-                if not p and len(q.split()) > 2:  # কম শব্দে আবার খোঁজ
-                    p = pixabay_video(" ".join(q.split()[:2]), w, h, base.with_suffix(".mp4"), min_dur)
-                if p:
-                    return done(p, "video")
+                for qq in queries:
+                    p = (pixabay_video(qq, w, h, base.with_suffix(".mp4"), min_dur)
+                         or pexels_video(qq, w, h, base.with_suffix(".mp4"), min_dur))
+                    if p:
+                        return done(p, "video")
             elif kind == "photo":
-                p = pixabay_photo(q, w, h, base.with_suffix(".jpg")) or pexels_photo(q, w, h, base.with_suffix(".jpg"))
-                if p:
-                    return done(p, "image")
+                for qq in queries:
+                    p = pixabay_photo(qq, w, h, base.with_suffix(".jpg")) or pexels_photo(qq, w, h, base.with_suffix(".jpg"))
+                    if p:
+                        return done(p, "image")
             elif kind == "nasa":
                 p = nasa_image(q, w, h, base.with_suffix(".nasa.jpg"))
                 if p:
                     return done(p, "image")
             else:
                 prompt = scene.get("image_prompt_en") or q
+                if field and field.split()[0] not in prompt.lower():
+                    prompt = f"{field} theme, {prompt}"
                 p = ai_image(prompt, w, h, base.with_suffix(".ai.jpg"))
                 if p:
                     if not scene.get("label"):

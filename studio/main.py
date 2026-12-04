@@ -81,6 +81,7 @@ def render_video(kind, person, category, script, problems, notes, sources, voice
     work.mkdir(parents=True, exist_ok=True)
     visuals.CREDITS.clear()
     visuals.set_blocked_names(person.get("person_en", ""), person.get("person_hi", ""))
+    visuals.set_anchor(person.get("field_en", ""))
 
     scenes = [s for s in script.get("scenes", []) if (s.get("narration") or "").strip()]
     if not scenes:
@@ -194,9 +195,9 @@ def render_video(kind, person, category, script, problems, notes, sources, voice
         encoding="utf-8")
     shutil.rmtree(work, ignore_errors=True)
 
-    base_title = seo.get("title") or script.get("title") or person["person_hi"]
+    base_title = (seo.get("title") or script.get("title") or person["person_hi"]).strip()
     tag = f" | {series}"
-    full_title = base_title + tag if len(base_title + tag) <= 100 else base_title
+    full_title = base_title + tag if (series not in base_title and len(base_title + tag) <= 100) else base_title
     info = {"title": full_title, "topic": person["person_hi"], "person_en": person["person_en"], "kind": kind,
             "category": category, "series": series, "episode": episode,
             "end_question": script.get("end_question", ""), "seconds": round(total, 1), "dir": str(outdir),

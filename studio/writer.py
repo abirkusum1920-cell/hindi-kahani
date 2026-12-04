@@ -205,8 +205,10 @@ Use ONLY the research notes below.
 LANGUAGE: simple, spoken Hindustani Hindi in Devanagari (the way a popular Hindi YouTuber speaks), not heavy Sanskrit.
 English words common in India (business, company, film, match, startup) are fine — write them in Devanagari.
 Write numbers as digits (1991, 50 करोड़). Write the person's name in Devanagari in narration.{short_end}
-VISUALS: real footage wherever possible (visual = stock_video) of places, eras, crowds, offices, factories, stadiums,
-film sets, streets, money, newspapers. Use ai_image only for scenes that cannot be filmed, with label "AI चित्र".
+VISUALS: real footage wherever possible (visual = stock_video). Every search_en must clearly match THIS story and the
+person's world ({person.get('field_en', '')}) — e.g. for a cricketer: 'cricket bowler', 'cricket stadium night',
+'cricket ball close up', 'indian village kids cricket'; never random unrelated things (no castles, animals, fashion
+models) unless the story is about them. Use ai_image only for scenes that cannot be filmed, with label "AI चित्र".
 Never request a photo or likeness of the real person: search_en must NEVER contain any person's name.
 MUSIC: set each scene's mood from the story's emotion: {MOODS_HELP}. Usually opening mystery/epic, struggle
 emotional, success epic, ending calm or epic.
