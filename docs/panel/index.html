@@ -7,8 +7,8 @@
 <title>HINDI KAHANI — নিয়ন্ত্রণ কেন্দ্র</title>
 <link rel="icon" href="../logo.png">
 <style>
-  :root{--bg:#120f14;--card:#1d1820;--line:#3a2f22;--gold:#e9c77d;--gold2:#b07e34;--text:#efe6d6;--muted:#a8977a;
-        --ok:#58c47a;--warn:#e8b04a;--bad:#e86a5a}
+  :root{--bg:#fbf7ef;--card:#ffffff;--line:#eadfca;--gold:#9a6a1f;--gold2:#d9a94e;--text:#2a2118;--muted:#7a6a55;
+        --ok:#1e8a46;--warn:#b26b00;--bad:#c0392b;--soft:#f6efe1}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;
        line-height:1.5;font-size:16px}
@@ -18,29 +18,29 @@
   h1{margin:0;font-size:20px;color:var(--gold);letter-spacing:.04em}
   .sub{color:var(--muted);font-size:13px}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
-  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;box-shadow:0 1px 3px rgba(90,60,20,.08)}
   .stat b{display:block;font-size:22px;color:var(--gold)}
   .stat span{font-size:12px;color:var(--muted)}
   .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
   .row{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
   .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600}
-  .on{background:#1f3a28;color:var(--ok)} .off{background:#3d2a12;color:var(--warn)}
+  .on{background:#e3f5e9;color:var(--ok)} .off{background:#fdf0dc;color:var(--warn)}
   .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-  a.btn,button.btn{display:block;text-align:center;padding:12px 8px;border-radius:12px;background:#2a2230;color:var(--text);
+  a.btn,button.btn{display:block;text-align:center;padding:12px 8px;border-radius:12px;background:var(--soft);color:var(--text);
         text-decoration:none;border:1px solid var(--line);font-size:15px;font-family:inherit;cursor:pointer}
   a.btn.main{background:linear-gradient(180deg,#f2d38e,#c08a3c);color:#1b1206;font-weight:700;border:none;grid-column:1/-1}
   h2{font-size:17px;color:var(--gold);margin:22px 0 6px}
-  .v{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0}
+  .v{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;box-shadow:0 1px 3px rgba(90,60,20,.08)}
   .v .t{font-family:"Noto Sans Devanagari",system-ui,sans-serif;font-size:15px;font-weight:600;margin:4px 0 6px}
   .meta{font-size:13px;color:var(--muted)}
-  .tag{font-size:12px;padding:2px 8px;border-radius:6px;background:#2a2230;color:var(--gold);margin-right:4px}
+  .tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--gold);margin-right:4px}
   .st-ok{color:var(--ok)} .st-warn{color:var(--warn)} .st-bad{color:var(--bad)}
-  .err{background:#2b1714;border-left:3px solid var(--bad);padding:6px 8px;border-radius:6px;font-size:13px;margin-top:6px}
+  .err{background:#fdecea;border-left:3px solid var(--bad);padding:6px 8px;border-radius:6px;font-size:13px;margin-top:6px}
   .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-  .acts a,.acts button{font-size:13px;padding:7px 10px;border-radius:9px;background:#2a2230;color:var(--text);
+  .acts a,.acts button{font-size:13px;padding:7px 10px;border-radius:9px;background:var(--soft);color:var(--text);
         border:1px solid var(--line);text-decoration:none;font-family:inherit;cursor:pointer}
   .help{font-size:13px;color:var(--muted);margin-top:6px}
-  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--gold);color:#1b1206;
+  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#2a2118;color:#fff;
         padding:10px 16px;border-radius:10px;font-weight:600;display:none}
   .empty{color:var(--muted);text-align:center;padding:20px}
 </style>
