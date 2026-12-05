@@ -29,6 +29,11 @@ def duration(path):
     return float(out or 0)
 
 
+# Gemini মাঝে মাঝে কথার মাঝখানে ১০–১৫ সেকেন্ড চুপ থাকে — ০.৮ সেকেন্ডের বেশি নীরবতা ছেঁটে প্রায় আধ সেকেন্ড রাখা হয়
+# (স্বাভাবিক বিরতিতে হাত পড়ে না, আর দৃশ্যের ফাঁক ধরার জন্য ০.৪৫ সেকেন্ড থেকে যায়)
+GAP_FILTER = "silenceremove=stop_periods=-1:stop_duration=0.8:stop_threshold=-45dB:stop_silence=0.45"
+
+
 def gemini_speak(text, voice_name, path):
     if not config.GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY নেই")
@@ -51,7 +56,8 @@ def gemini_speak(text, voice_name, path):
                 if not parts:  # কখনো কখনো শব্দ ছাড়াই ফেরত দেয় (finishReason OTHER/SAFETY) — এই অংশটা আবার চেষ্টা
                     last = f"{model}: খালি উত্তর ({cand.get('finishReason', '?')})"
                     if attempt >= 1:
-                        break  # দু'বার খালি — এই টুকরো ছোট ভাগে চেষ্টা হবে
+                        # দু'বার খালি — অন্য মডেলে বাড়তি অনুরোধ নয়; এই টুকরো ব্যর্থ, ছোট ভাগে চেষ্টা হবে
+                        raise RuntimeError(f"Gemini কণ্ঠ খালি এল (দু'বার): {last}")
                     print(f"  [কণ্ঠ] {last} — আবার চেষ্টা")
                     time.sleep(10)
                     continue
@@ -66,7 +72,8 @@ def gemini_speak(text, voice_name, path):
                 if "rate=" in mime:
                     rate = int(mime.split("rate=")[1].split(";")[0])
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(rate), "-ac", "1",
-                                "-i", str(pcm), "-af", "silenceremove=start_periods=1:start_threshold=-50dB,"
+                                "-i", str(pcm), "-af", GAP_FILTER + ","
+                                "silenceremove=start_periods=1:start_threshold=-50dB,"
                                 "areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
                                 "-ar", "44100", "-b:a", "192k", str(path)], check=True)
                 pcm.unlink(missing_ok=True)
@@ -158,6 +165,18 @@ def split_by_silence(audio, texts, workdir):
     return files, durs
 
 
+def speed_up(files, factor):
+    """কণ্ঠ একটু দ্রুত করা (Short ৯০ সেকেন্ডের মধ্যে রাখতে) — উচ্চারণ বদলায় না।"""
+    out = []
+    for f in files:
+        tmp = f.with_name(f.stem + "_fast.mp3")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-af", f"atempo={factor:.4f}",
+                        "-b:a", "192k", str(tmp)], check=True)
+        tmp.replace(f)
+        out.append(duration(f))
+    return out
+
+
 def speak_all(texts, voice, workdir, chunk=9):
     global LAST_VOICE
     """পুরো স্ক্রিপ্ট কম অনুরোধে (Shorts-এ ১টা) — Gemini-র দৈনিক ফ্রি সীমা বাঁচাতে।
@@ -173,7 +192,7 @@ def speak_all(texts, voice, workdir, chunk=9):
                 try:
                     gemini_speak(joined, name, full)
                 except Exception as e:
-                    if len(part) > 2 and depth < 2:  # বড় টুকরো না চললে ছোট দুই ভাগে
+                    if len(part) > 1 and depth < 2:  # টুকরো না চললে ছোট দুই ভাগে (সর্বোচ্চ ২ স্তর)
                         print(f"  [কণ্ঠ] {len(part)}টা দৃশ্য একসাথে হলো না ({str(e)[:120]}) — ছোট ভাগে চেষ্টা")
                         h = len(part) // 2
                         do(c, part[:h], depth + 1)

@@ -54,7 +54,9 @@ def pexels_video(query, w, h, path, min_dur):
         print(f"  [Pexels ভিডিও] HTTP {r.status_code}")
         return None
     vids = [v for v in r.json().get("videos", []) if v["id"] not in _used]
-    vids.sort(key=lambda v: (v.get("duration", 0) < min_dur, random.random()))
+    # Pexels-এ ট্যাগ নেই — পেজের লিংকে ক্লিপের বর্ণনা থাকে, তাতে কটা শব্দ মেলে
+    vids.sort(key=lambda v: (-match_count(v.get("url", "").replace("-", " "), query),
+                             v.get("duration", 0) < min_dur, random.random()))
     for v in vids[:6]:
         files = [f for f in v.get("video_files", []) if f.get("width") and f.get("height")
                  and f.get("file_type") == "video/mp4"]
@@ -82,6 +84,7 @@ def pexels_photo(query, w, h, path):
         return None
     photos = [p for p in r.json().get("photos", []) if p["id"] not in _used]
     random.shuffle(photos)
+    photos.sort(key=lambda p: -match_count((p.get("alt") or "") + " " + p.get("url", "").replace("-", " "), query))
     for p in photos[:4]:
         try:
             _download(p["src"]["large2x"], path)
@@ -103,9 +106,14 @@ def keywords(query):
     return ks or query.lower().split()
 
 
+def match_count(text, query):
+    """খোঁজার কটা শব্দ ক্লিপের ট্যাগে (বা লিংকের নামে) মেলে।"""
+    t = (text or "").lower()
+    return sum(1 for k in keywords(query) if k in t or k.rstrip("s") in t)
+
+
 def relevant(tags, query):
-    t = (tags or "").lower()
-    return any(k in t or k.rstrip("s") in t for k in keywords(query))
+    return match_count(tags, query) > 0
 
 
 def pixabay_video(query, w, h, path, min_dur):
@@ -119,8 +127,9 @@ def pixabay_video(query, w, h, path, min_dur):
         return None
     hits = [v for v in r.json().get("hits", []) if ("pb", v["id"]) not in _used and relevant(v.get("tags"), query)]
     vertical = h > w
-    # খাড়া ভিডিওর জন্য খাড়া ক্লিপ আগে, তারপর যথেষ্ট লম্বা ক্লিপ
-    hits.sort(key=lambda v: (((v["videos"].get("medium") or {}).get("height", 0) >
+    # আগে যে ক্লিপের ট্যাগে খোঁজার বেশি শব্দ মেলে, তারপর খাড়া/আড়াআড়ি, তারপর যথেষ্ট লম্বা
+    hits.sort(key=lambda v: (-match_count(v.get("tags"), query),
+                             ((v["videos"].get("medium") or {}).get("height", 0) >
                               (v["videos"].get("medium") or {}).get("width", 1)) != vertical,
                              v.get("duration", 0) < min_dur))
     for v in hits[:6]:
@@ -147,8 +156,9 @@ def pixabay_photo(query, w, h, path):
         "orientation": "vertical" if h > w else "horizontal"})
     if r.status_code != 200:
         return None
-    for p in [x for x in r.json().get("hits", []) if ("pbp", x["id"]) not in _used
-              and relevant(x.get("tags"), query)][:4]:
+    hits = [x for x in r.json().get("hits", []) if ("pbp", x["id"]) not in _used and relevant(x.get("tags"), query)]
+    hits.sort(key=lambda x: -match_count(x.get("tags"), query))
+    for p in hits[:4]:
         try:
             _download(p["largeImageURL"], path)
             _used.add(("pbp", p["id"]))

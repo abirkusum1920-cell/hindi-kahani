@@ -49,7 +49,7 @@ def write_and_check(person, category, kind, notes, dry=False):
             if writer.count_words(script2) > n:
                 script, more = writer.fact_check(script2, notes, category)
                 problems = list(problems or []) + list(more or [])
-    limit = 155 if kind == "short" else config.LONG_MAX_WORDS
+    limit = 135 if kind == "short" else config.LONG_MAX_WORDS
     for _ in range(2):
         n = writer.count_words(script)
         if n <= limit:
@@ -109,6 +109,20 @@ def render_video(kind, person, category, script, problems, notes, sources, voice
         voice_files, speech = tts.speak_all(texts, voice, work, chunk=9 if kind == "short" else 12)
     durs = [sd + pad for sd in speech]
     total = sum(durs)
+    if kind == "short" and total > config.SHORT_MAX_SEC:
+        factor = min(1.10, sum(speech) / max(1.0, config.SHORT_MAX_SEC - pad * len(speech)))
+        log(f"   Short {total:.1f} সেকেন্ড — কণ্ঠ {(factor - 1) * 100:.0f}% দ্রুত করা হচ্ছে (৯০ সেকেন্ডের মধ্যে রাখতে)")
+        speech = tts.speed_up(voice_files, factor)
+        durs = [sd + pad for sd in speech]
+        total = sum(durs)
+        if total > 89.5:
+            log("   ⚠️ তবুও লম্বা — শেষ দৃশ্যের আগের বিরতি ছোট করা হচ্ছে")
+            extra = total - 89.0
+            for i in range(len(durs)):
+                cut = min(extra, max(0.0, durs[i] - speech[i] - 0.08))
+                durs[i] -= cut
+                extra -= cut
+            total = sum(durs)
     log(f"   মোট দৈর্ঘ্য: {total:.1f} সেকেন্ড ({total / 60:.1f} মিনিট)")
 
     # দৃশ্য + লেখা + সাবটাইটেল

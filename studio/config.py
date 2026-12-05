@@ -31,11 +31,12 @@ FPS = 30
 FORMATS = {
     # Short: খাড়া, বড় ভিডিওর গল্পের ছোট রূপ
     "short": {"w": 1080, "h": 1920, "min_sec": 50, "max_sec": 75, "scenes": "6 से 9",
-              "words": "120 से 150 (अंत की फ़ॉलो वाली लाइन अलग से जुड़ेगी)"},
+              "words": "105 से 130 (अंत की फ़ॉलो वाली लाइन अलग से जुड़ेगी)"},
     # বড় ভিডিও: চওড়া, ১০–১২ মিনিট দিয়ে শুরু (পরে LONG_MINUTES বাড়িয়ে ২০ পর্যন্ত)
     "long": {"w": 1920, "h": 1080, "min_sec": 600, "max_sec": 780, "scenes": "40 से 55",
              "words": "1450 से 1800"},
 }
+SHORT_MAX_SEC = 88  # Short কখনো ৯০ সেকেন্ড ছাড়াবে না (Facebook Reel/Shorts সীমা)
 LONG_MIN_WORDS = int(os.environ.get("LONG_MIN_WORDS", "1400"))
 LONG_MAX_WORDS = int(os.environ.get("LONG_MAX_WORDS", "1900"))
 

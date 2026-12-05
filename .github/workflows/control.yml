@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: অবস্থা বদলানো
         env:
           CHOICE: ${{ inputs.auto_upload }}

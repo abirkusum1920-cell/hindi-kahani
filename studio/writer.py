@@ -61,6 +61,26 @@ SENSITIVE = {
 }
 
 
+def wiki_titles(person, category):
+    """Wikipedia-য় খোঁজার জন্য মূল তথ্যওয়ালা ৩–৪টা ইংরেজি প্রবন্ধের সঠিক নাম (সাধারণ শব্দ নয়)।"""
+    name = person["person_en"]
+    prompt = f"""List the exact English Wikipedia article titles (3 or 4) that hold the core facts for a biography of
+"{name}" ({config.CATEGORIES.get(category, category)}): the person's own article first, then their main company /
+team / organisation / film, and their most famous event, scandal, case or achievement if it has its own article.
+Exact article titles only — never generic words like "Business", "Success", "Cricket", "India".
+Return ONLY JSON: {{"titles": ["...", "..."]}}"""
+    try:
+        d = gen_json(prompt, 0.2, ok=lambda d: bool(d.get("titles")), tries=2)
+        titles = [t.strip() for t in d["titles"] if isinstance(t, str) and len(t.strip()) > 2][:4]
+    except Exception as e:
+        print(f"  [গবেষণা] প্রবন্ধের নাম পাওয়া গেল না ({str(e)[:80]}) — শুধু নাম দিয়ে খোঁজ")
+        titles = []
+    if name not in titles:
+        titles.insert(0, name)
+    print(f"  [গবেষণা] Wikipedia প্রবন্ধ: {', '.join(titles[:4])}")
+    return titles[:4]
+
+
 def research(person, category, angle=""):
     """person = people.pick()-এর dict। ফেরত (notes, sources)।"""
     name = person["person_en"]
@@ -87,7 +107,7 @@ Never invent. If unsure, write "UNCERTAIN"."""
     except Exception:
         notes = ""
         print("  [গবেষণা] Google Search এখন পাওয়া গেল না — Wikipedia ব্যবহার করছি")
-    wtext, wsrc = wikipedia([name], per_term=1)
+    wtext, wsrc = wikipedia(wiki_titles(person, category), per_term=1)
     print(f"  [গবেষণা] Wikipedia থেকে {len(wsrc)}টা প্রবন্ধ")
     if wtext:
         base = notes or "(Google Search not available)"
@@ -122,7 +142,7 @@ SCRIPT_SCHEMA = """{
       "narration": "what the narrator says in this scene — natural spoken Hindi (Devanagari), 1–3 short sentences",
       "on_screen": "2–5 big words shown on screen (Hindi)",
       "visual": "stock_video | stock_photo | ai_image",
-      "search_en": "2–4 simple English words for stock footage of the ERA/PLACE/ACTION — NEVER a person's name (e.g. 'old Mumbai street 1960s', 'stock market screen', 'cricket stadium crowd', 'poor village child')",
+      "search_en": "2–4 simple English words naming the LITERAL, visible thing being talked about in this scene — NEVER a person's name (e.g. 'old factory workers', 'stock market screen', 'small shop owner counting money', 'cricket bowler running')",
       "image_prompt_en": "only for ai_image: photorealistic scene, cinematic lighting, no text. A person may appear ONLY as an anonymous silhouette, from behind, or hands — never a recognizable face or likeness of any real person",
       "label": "'AI चित्र' if ai_image, else empty",
       "mood": "one of: mystery, emotional, epic, wonder, fun, calm",
@@ -208,7 +228,12 @@ Write numbers as digits (1991, 50 करोड़). Write the person's name in D
 VISUALS: real footage wherever possible (visual = stock_video). Every search_en must clearly match THIS story and the
 person's world ({person.get('field_en', '')}) — e.g. for a cricketer: 'cricket bowler', 'cricket stadium night',
 'cricket ball close up', 'indian village kids cricket'; never random unrelated things (no castles, animals, fashion
-models) unless the story is about them. Use ai_image only for scenes that cannot be filmed, with label "AI चित्र".
+models) unless the story is about them.
+search_en RULE: describe the literal, camera-visible thing that THIS scene's narration talks about — objects, places,
+people doing an action (e.g. 'old factory workers', 'stock market screen', 'small shop owner counting money',
+'hospital bed patient', 'cricket bowler running'). NEVER abstract words (fate, success, destiny, future, concept,
+mystery, dream, journey, struggle) and NEVER poetic stand-ins (lighthouse, sunset, silhouette, stormy sea, road to
+horizon). Real famous people's photos and film clips remain forbidden. Use ai_image only for scenes that cannot be filmed, with label "AI चित्र".
 Never request a photo or likeness of the real person: search_en must NEVER contain any person's name.
 MUSIC: set each scene's mood from the story's emotion: {MOODS_HELP}. Usually opening mystery/epic, struggle
 emotional, success epic, ending calm or epic.
