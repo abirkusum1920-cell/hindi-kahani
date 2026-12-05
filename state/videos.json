@@ -101,5 +101,43 @@
   "voice": "Gemini Charon",
   "hook": "1999: 90 करोड़ का कर्ज़",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-05 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "₹3 के पाउडर से बहुराष्ट्रीय कंपनियों को हिला दिया | Karsanbhai Patel | ज़ीरो से अरबपति",
+  "person": "Karsanbhai Patel",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 1,
+  "seconds": 738.8,
+  "release": "long-20261205-164910-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47510091457",
+  "video_id": "rhT8iKoiXMc",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "13 रुपये बनाम 3.50 रुपये",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-05 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "करसनभाई पटेल: साइकिल से खड़ा किया निरमा साम्राज्य | Nirma Success Story | ज़ीरो से अरबपति",
+  "person": "Karsanbhai Patel",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 1,
+  "seconds": 72.4,
+  "release": "short-20261205-164927-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47510091457",
+  "video_id": "H_7BRnbWpww",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "साइकिल से क्रांति",
+  "stage": "আপলোড হয়েছে"
  }
 ]
