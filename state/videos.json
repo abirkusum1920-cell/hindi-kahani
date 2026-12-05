@@ -139,5 +139,43 @@
   "voice": "Gemini Charon",
   "hook": "साइकिल से क्रांति",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-05 19:37",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "निकोला टेस्ला: थॉमस एडिसन से धोखे और गुमनामी में मौत की सच्ची कहानी | महान वैज्ञानिक",
+  "person": "Nikola Tesla",
+  "series": "महान वैज्ञानिक",
+  "episode": 1,
+  "seconds": 772.1,
+  "release": "long-20261205-193636-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47525759180",
+  "video_id": "y2i-cP93e8o",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "7 जनवरी 1943 | गुमनामी में मौत",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-05 19:37",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Nikola Tesla Story: थॉमस एडिसन से धोखा और गुमनामी की सच्ची कहानी | महान वैज्ञानिक",
+  "person": "Nikola Tesla",
+  "series": "महान वैज्ञानिक",
+  "episode": 1,
+  "seconds": 85.8,
+  "release": "short-20261205-193648-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47525759180",
+  "video_id": "1Hh7EvkMuzY",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "2 डॉलर की मजदूरी",
+  "stage": "আপলোড হয়েছে"
  }
 ]
