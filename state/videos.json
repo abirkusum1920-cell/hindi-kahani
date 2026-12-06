@@ -215,5 +215,13 @@
   "voice": "Gemini Charon",
   "hook": "₹300 से ₹8,000 करोड़",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-06 19:38",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "stage": "তৈরি ব্যর্থ",
+  "error": "কোডে সমস্যা: RuntimeError: Edge কণ্ঠ ব্যর্থ: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a ",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47655792131"
  }
 ]
