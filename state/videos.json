@@ -177,5 +177,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "2 डॉलर की मजदूरी",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-06 16:43",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "नरेश गोयल की कहानी: 300 रु के क्लर्क से अरबपति और फिर सब बर्बाद | Jet Airways Fall | अमीरी से गरीबी",
+  "person": "Naresh Goyal",
+  "series": "अमीरी से गरीबी",
+  "episode": 2,
+  "seconds": 649.6,
+  "release": "long-20261206-164204-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47639188973",
+  "video_id": "BMebFEDdnkA",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "आखिरी उड़ान 2019",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-06 16:43",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "नरेश गोयल: ₹300 के क्लर्क से जेट एयरवेज के पतन की कहानी | अमीरी से गरीबी",
+  "person": "Naresh Goyal",
+  "series": "अमीरी से गरीबी",
+  "episode": 2,
+  "seconds": 80.2,
+  "release": "short-20261206-164216-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47639188973",
+  "video_id": "w2y54zeLURY",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "₹300 से ₹8,000 करोड़",
+  "stage": "আপলোড হয়েছে"
  }
 ]
