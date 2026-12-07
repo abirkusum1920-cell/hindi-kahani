@@ -261,5 +261,43 @@
   "voice": "Gemini Charon",
   "hook": "अंधेरा और तंगी",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-07 19:42",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "नेल्सन मंडेला की संघर्ष गाथा - 27 साल की कैद से राष्ट्रपति तक | महान नेता",
+  "person": "Nelson Mandela",
+  "series": "महान नेता",
+  "episode": 1,
+  "seconds": 736.5,
+  "release": "long-20261207-194025-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47832085167",
+  "video_id": "kycy3FNjbN4",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "27 साल की कैद",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-07 19:42",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "नेल्सन मंडेला की महान संघर्ष यात्रा और रंगभेद के खिलाफ लड़ाई | महान नेता",
+  "person": "Nelson Mandela",
+  "series": "महान नेता",
+  "episode": 1,
+  "seconds": 82.3,
+  "release": "short-20261207-194046-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47832085167",
+  "video_id": "YUgaqrkPPRY",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "27 साल की कैद",
+  "stage": "আপলোড হয়েছে"
  }
 ]
