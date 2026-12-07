@@ -223,5 +223,43 @@
   "stage": "তৈরি ব্যর্থ",
   "error": "কোডে সমস্যা: RuntimeError: Edge কণ্ঠ ব্যর্থ: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a ",
   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47655792131"
+ },
+ {
+  "time": "2026-12-07 17:10",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "बाथरूम की तंगी से अरबपति बनने की सच्ची कहानी | Howard Schultz Biography | ज़ीरो से अरबपति",
+  "person": "Howard Schultz",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 2,
+  "seconds": 742.4,
+  "release": "long-20261207-170853-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47801539183",
+  "video_id": "rBYehOQbBhY",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "गरीबी से अरबपति तक",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-07 17:10",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "हावर्ड शुल्ज़ की कहानी: ज़ीरो से अरबपति | Hindi Kahani",
+  "person": "Howard Schultz",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 2,
+  "seconds": 68.4,
+  "release": "short-20261207-170910-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/47801539183",
+  "video_id": "ys2qjvE9Cck",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "अंधेरा और तंगी",
+  "stage": "আপলোড হয়েছে"
  }
 ]
