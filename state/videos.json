@@ -299,5 +299,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "27 साल की कैद",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-08 16:52",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "विजय माल्या की सच्ची कहानी: 9,000 करोड़ का कर्ज और पतन | अमीरी से गरीबी",
+  "person": "Vijay Mallya",
+  "series": "अमीरी से गरीबी",
+  "episode": 3,
+  "seconds": 585.0,
+  "release": "long-20261208-165128-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48041139150",
+  "video_id": "xUMYFYgJsPU",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "9,000 करोड़ का कर्ज",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-08 16:52",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "विजय माल्या: 1.6 बिलियन डॉलर की संपत्ति से 9,000 करोड़ का कर्ज! | अमीरी से गरीबी",
+  "person": "Vijay Mallya",
+  "series": "अमीरी से गरीबी",
+  "episode": 3,
+  "seconds": 78.7,
+  "release": "short-20261208-165139-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48041139150",
+  "video_id": "aHMt9ih5cpk",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "9,000 करोड़ का कर्ज",
+  "stage": "আপলোড হয়েছে"
  }
 ]
