@@ -337,5 +337,43 @@
   "voice": "Gemini Charon",
   "hook": "9,000 करोड़ का कर्ज",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-08 19:39",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "रजनीकांत की अनकही दास्तान: गरीबी से सुपरस्टार बनने का सफर | फ़िल्मी सितारे",
+  "person": "Rajinikanth",
+  "series": "फ़िल्मी सितारे",
+  "episode": 2,
+  "seconds": 648.0,
+  "release": "long-20261208-193750-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48071674839",
+  "video_id": "QWsgNZXYYWw",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "बस कंडक्टर से सुपरस्टार",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-08 19:39",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Rajinikanth Real Story: बस कंडक्टर से सुपरस्टार बनने की अनकही कहानी | फ़िल्मी सितारे",
+  "person": "Rajinikanth",
+  "series": "फ़िल्मी सितारे",
+  "episode": 2,
+  "seconds": 84.5,
+  "release": "short-20261208-193808-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48071674839",
+  "video_id": "peNTHg6qX4g",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "बस कंडक्टर से सुपरस्टार",
+  "stage": "আপলোড হয়েছে"
  }
 ]
