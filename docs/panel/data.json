@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:38",
+ "updated": "2026-12-09 22:39",
  "auto_upload": true,
  "next_run": "2026-12-10 16:00",
  "channel": {
@@ -117,7 +117,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 603,
+   "views": 602,
    "likes": 7,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 1
   },
@@ -205,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 40,
+   "views": 43,
    "likes": 0,
    "comments": 1
   },
@@ -323,7 +323,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 2,
    "likes": 2,
    "comments": 1
   },
@@ -345,7 +345,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 47,
+   "views": 48,
    "likes": 3,
    "comments": 1
   },
@@ -539,5 +539,5 @@
   "posted": 4,
   "failed": 0
  },
- "total_views": 1205
+ "total_views": 1206
 }
