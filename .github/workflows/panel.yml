@@ -5,6 +5,8 @@ on:
     workflows: ["🎬 জীবনী ভিডিও তৈরি (বড় + Short)", "⏯️ অটো পোস্ট চালু / বন্ধ", "🙈 ভিডিও সরানো / আবার দেখানো"]
     types: [completed]
   workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"   # ভিউ/লাইক নিয়মিত হালনাগাদ (GitHub ঘড়ি দেরি করলেও ক্ষতি নেই)
 
 permissions:
   contents: write

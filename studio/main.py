@@ -9,7 +9,9 @@ import json
 import random
 import re
 import shutil
+import subprocess
 import sys
+import time
 import traceback
 from pathlib import Path
 
@@ -174,6 +176,13 @@ def render_video(kind, person, category, script, problems, notes, sources, voice
     if not mpath:
         mpath = music.make(total + 1, starts, work / "music.wav", seed=random.randint(0, 10 ** 6))
     audio = render.build_audio(voice_files, durs, mpath, work / "audio.m4a", work)
+    try:
+        lst = work / "voice_list.txt"
+        lst.write_text("".join(f"file '{Path(f).resolve()}'\n" for f in voice_files), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                        "-ac", "1", "-b:a", "64k", str(outdir / "voice_only.mp3")], check=True)
+    except Exception as e:
+        log(f"   (শুধু-কণ্ঠের ফাইল রাখা গেল না: {e})")
 
     log("📦 চূড়ান্ত ভিডিও জোড়া...")
     render.concat_video(clips, audio, outdir / "video.mp4", work)
@@ -218,7 +227,8 @@ def render_video(kind, person, category, script, problems, notes, sources, voice
             "description": desc,
             "tags": list(seo.get("keywords", [])) + [h.lstrip("#") for h in seo.get("hashtags", [])],
             "ai_synthetic": bool(ai_used), "pinned_comment": seo.get("pinned_comment", ""),
-            "voice_used": tts.LAST_VOICE, "hook": scenes[0].get("on_screen", "")}
+            "voice_used": tts.LAST_VOICE, "hook": scenes[0].get("on_screen", ""),
+            "voice_warn": [] if dry else list(tts.VOICE_WARN)}
     (outdir / "info.json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
     log(f"\n✅ তৈরি: {info['title']} ({total / 60:.1f} মিনিট)\n   {outdir}")
     return info
@@ -240,15 +250,22 @@ def produce(category="auto", topic="", voice="male", dry=False, kinds=("long", "
     series, episode = series_episode(category, bump=False)
     made = []
     for kind in kinds:
-        try:
-            script, problems = write_and_check(person, category, kind, notes, dry=dry)
-            made.append(render_video(kind, person, category, script, problems, notes, sources, voice,
-                                     series, episode, dry=dry))
-        except Exception:
-            if kind == "long" or not made:
-                raise
-            traceback.print_exc()
-            log("⚠️ Short তৈরি হয়নি — বড় ভিডিওটা তবুও পোস্ট হবে।")
+        tries = 2 if (kind == "short" and made and not dry) else 1
+        for t in range(tries):
+            try:
+                script, problems = write_and_check(person, category, kind, notes, dry=dry)
+                made.append(render_video(kind, person, category, script, problems, notes, sources, voice,
+                                         series, episode, dry=dry))
+                break
+            except Exception:
+                if kind == "long" or not made:
+                    raise
+                traceback.print_exc()
+                if t + 1 < tries:
+                    log("⚠️ Short তৈরি হয়নি — ৩ মিনিট পরে আরেকবার চেষ্টা (Gemini ব্যস্ত থাকলে সময় লাগে)")
+                    time.sleep(180)
+                else:
+                    log("⚠️ Short তৈরি হয়নি — বড় ভিডিওটা তবুও পোস্ট হবে।")
     if not dry:
         series_episode(category, bump=True)
         people.mark_used(person["person_en"], person.get("person_hi", ""), category)

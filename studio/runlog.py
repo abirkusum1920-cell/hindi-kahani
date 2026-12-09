@@ -96,6 +96,8 @@ def main():
             "voice": info.get("voice_used", ""),
             "hook": info.get("hook", ""),
         }
+        if info.get("voice_warn"):
+            rec["voice_warn"] = "; ".join(info["voice_warn"])[:300]
         if yt.get("video_id"):
             rec["stage"] = "আপলোড হয়েছে"
         elif rec["upload_paused"]:

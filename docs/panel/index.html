@@ -138,6 +138,7 @@ function card(r){
     <div class="${cls}" style="margin-top:4px;font-weight:600">${txt}</div>
     ${r.video_id ? `<div class="meta">👁️ ${num(r.views)} ভিউ · 👍 ${num(r.likes)} · 💬 ${num(r.comments)}</div>` : ""}
     ${r.error ? `<div class="err">কারণ: ${esc(r.error)}</div>` : ""}
+    ${r.voice_warn ? `<div class="err">কণ্ঠে সন্দেহ: ${esc(r.voice_warn)} — Release-এ voice_only.mp3 শুনে দেখুন</div>` : ""}
     <div class="acts">${acts.join("")}</div>
   </div>`;
 }

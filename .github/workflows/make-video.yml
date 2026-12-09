@@ -97,8 +97,11 @@ jobs:
             TAG="${KIND}-$(TZ=Asia/Kolkata date +%Y%m%d-%H%M%S)-$N"
             cp "${D}video.mp4" "${D}${TAG}.mp4"
             echo "$TAG" > "${D}release.txt"
+            EXTRA=()
+            [ -f "${D}voice_only.mp3" ] && EXTRA+=("${D}voice_only.mp3")
             gh release create "$TAG" --title "🎬 $TITLE" --notes-file "${D}seo.txt" \
-              "${D}${TAG}.mp4" "${D}thumbnail.jpg" "${D}subtitles_hi.srt" "${D}script_hi.md" "${D}sources.txt" || true
+              "${D}${TAG}.mp4" "${D}thumbnail.jpg" "${D}subtitles_hi.srt" "${D}script_hi.md" "${D}sources.txt" "${EXTRA[@]}" || true
+            python -c "import json;[print('### ⚠️ কণ্ঠ:', w) for w in json.load(open('${D}info.json')).get('voice_warn', [])]" >> $GITHUB_STEP_SUMMARY || true
             echo "RELEASE_TAG=$TAG" >> $GITHUB_ENV
             echo "### ✅ তৈরি ($KIND): $TITLE" >> $GITHUB_STEP_SUMMARY
           done
@@ -136,3 +139,18 @@ jobs:
           for f in state/*.json; do git add "$f"; done
           git commit -m "ভিডিও রানের ফলাফল" || echo "কিছু বদলায়নি"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done || echo "push হয়নি (পরের বার হবে)"
+
+      - name: নিয়ন্ত্রণ কেন্দ্র হালনাগাদ
+        if: always()
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          git config user.name "hindi-kahani-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull -q --rebase || true
+          python -m studio.panel || echo "প্যানেল তৈরি হয়নি"
+          git add docs/panel/data.json
+          git commit -q -m "নিয়ন্ত্রণ কেন্দ্র হালনাগাদ" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done || echo "push হয়নি"

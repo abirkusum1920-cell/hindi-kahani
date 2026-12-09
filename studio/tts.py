@@ -12,9 +12,11 @@ import requests
 from . import config, quota
 
 LAST_VOICE = ""  # শেষ ভিডিওতে কোন কণ্ঠ ব্যবহার হল (নিয়ন্ত্রণ কেন্দ্রে দেখানোর জন্য)
+VOICE_WARN = []  # কণ্ঠে যা সন্দেহজনক পাওয়া গেল (লগ আর info.json-এ যায়)
+TTS_DEAD = set()  # এই রানে যে কণ্ঠ-মডেলের দৈনিক সীমা শেষ — আর অনুরোধ নয়
 
 TTS_MODELS = [m.strip() for m in os.environ.get(
-    "GEMINI_TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts,gemini-2.5-flash-tts").split(",")
+    "GEMINI_TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",")
     if m.strip()]
 
 STYLE = ("Read the following Hindi text aloud in natural, clear Hindi (Indian accent), as a deep, warm, cinematic "
@@ -34,6 +36,67 @@ def duration(path):
 GAP_FILTER = "silenceremove=stop_periods=-1:stop_duration=0.8:stop_threshold=-45dB:stop_silence=0.45"
 
 
+def trim_gaps(path, max_gap=0.9, keep=0.45, drop_db=24.0):
+    """Gemini কখনো কথার মাঝে লম্বা 'প্রায়-নীরব' অংশ রাখে (হালকা গুঞ্জন/শ্বাস) — -45dB ফিল্টারে তা ধরা পড়ে না,
+    আর মিউজিকের নিচে ভিডিওতে শুধু লেখা চলে, কথা থাকে না। এখানে কণ্ঠের নিজের জোরের তুলনায় অনেক মৃদু অংশ খোঁজা হয়:
+    ০.৯ সেকেন্ডের বেশি হলে ছেঁটে ০.৪৫ সেকেন্ড রাখা হয়, আর রাখা বিরতিগুলো পুরো চুপ করা হয় (দৃশ্য ভাগের সুবিধা)।
+    ফেরত: কত সেকেন্ড ছাঁটা হল।"""
+    import numpy as np
+    sr, step = 24000, 0.05
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "s16le", "-ac", "1", "-ar", str(sr), "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, dtype=np.int16).astype(np.float32)
+    hop = int(sr * step)
+    n = len(a) // hop
+    if n < 20:
+        return 0.0
+    db = 20 * np.log10(np.sqrt((a[:n * hop].reshape(n, hop) ** 2).mean(axis=1)) + 1e-6)
+    low = db < np.percentile(db, 90) - drop_db
+    keep_mask = np.ones(len(a), bool)
+    out = a.copy()
+    cut, i = 0.0, 0
+    min_run, keep_f, quiet_f = int(max_gap / step), int(keep / step), int(0.25 / step)
+    while i < n:
+        if not low[i]:
+            i += 1
+            continue
+        j = i
+        while j < n and low[j]:
+            j += 1
+        if j - i >= quiet_f:
+            out[i * hop:j * hop] = 0  # মৃদু গুঞ্জন → পুরো চুপ
+        if j - i > min_run:
+            s, e = (i + keep_f // 2) * hop, (j - (keep_f - keep_f // 2)) * hop
+            keep_mask[s:e] = False
+            cut += (e - s) / sr
+        i = j
+    if cut < 0.05 and not (out != a).any():
+        return 0.0
+    tmp = path.with_name(path.stem + "_trim.mp3")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                    "-ar", "44100", "-b:a", "192k", str(tmp)],
+                   input=out[keep_mask].astype(np.int16).tobytes(), check=True)
+    tmp.replace(path)
+    return cut
+
+
+def scene_fit(durs, texts):
+    """প্রতিটা দৃশ্যের কণ্ঠের দৈর্ঘ্য তার লেখার দৈর্ঘ্যের সঙ্গে মিলছে কি না (এই টুকরোর গড় গতি ধরে)।
+    ফেরত: সবচেয়ে বেমানান দৃশ্যের অনুপাত-বিচ্যুতি (১ = নিখুঁত; ১.৬৫-এর বেশি / ০.৫৫-এর কম = সন্দেহজনক) আর তার ক্রম।"""
+    chars = [max(1, len(t.strip())) for t in texts]
+    total = sum(durs)
+    if total <= 0 or len(texts) < 2:
+        return 1.0, -1
+    cps = sum(chars) / total
+    worst, idx = 1.0, -1
+    for k, (d, c) in enumerate(zip(durs, chars)):
+        r = d / max(0.3, c / cps)
+        dev = r if r >= 1 else 1 / r
+        if dev > worst:
+            worst, idx = dev, k
+    return worst, idx
+
+
 def gemini_speak(text, voice_name, path):
     if not config.GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY নেই")
@@ -46,6 +109,8 @@ def gemini_speak(text, voice_name, path):
     }
     last = None
     for model in TTS_MODELS:
+        if model in TTS_DEAD:
+            continue
         for attempt in range(4):
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"x-goog-api-key": config.GEMINI_API_KEY}, json=body, timeout=180)
@@ -77,14 +142,23 @@ def gemini_speak(text, voice_name, path):
                                 "areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
                                 "-ar", "44100", "-b:a", "192k", str(path)], check=True)
                 pcm.unlink(missing_ok=True)
+                cut = trim_gaps(path)
+                if cut >= 1.5:
+                    print(f"  [কণ্ঠ] কথার মাঝের {cut:.1f} সেকেন্ড ফাঁকা অংশ ছেঁটে দেওয়া হলো")
                 return duration(path)
             last = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-            daily = r.status_code == 429 and ("PerDay" in r.text or "per day" in r.text.lower() or "_requests" in r.text)
+            ids, wait = "", 0
+            if r.status_code == 429:
+                from .gemini import explain
+                _, ids, wait = explain(r.text)
+            daily = r.status_code == 429 and ("PerDay" in ids or "PerDay" in r.text or "per day" in r.text.lower()
+                                              or "limit 0)" in ids)
             if daily:
+                TTS_DEAD.add(model)
                 print(f"  [কণ্ঠ] {model}: আজকের ফ্রি সীমা শেষ — পরের মডেল")
                 break
             if r.status_code == 429 or r.status_code >= 500:
-                wait = 25 * (attempt + 1)
+                wait = min(70, max(wait, 25 * (attempt + 1)))
                 print(f"  [কণ্ঠ] সীমা/ব্যস্ত — {wait} সেকেন্ড পরে আবার ({model})")
                 time.sleep(wait)
                 continue
@@ -99,13 +173,17 @@ async def _edge(text, voice, path, rate):
 
 def edge_speak(text, voice, path, rate="+2%"):
     last = None
-    for i in range(3):
+    for i in range(5):
         try:
             asyncio.run(_edge(text, voice, path, rate))
             if duration(path) > 0.3:
                 return duration(path)
         except Exception as e:
             last = e
+        wait = 5 * (i + 1) * (i + 1)  # ৫, ২০, ৪৫, ৮০ সেকেন্ড — সংযোগ বন্ধ হলে সার্ভারকে একটু সময় দেওয়া
+        if i < 4:
+            print(f"  [কণ্ঠ] Microsoft কণ্ঠ ব্যর্থ ({str(last)[:80]}) — {wait} সেকেন্ড পরে আবার")
+            time.sleep(wait)
     raise RuntimeError(f"Edge কণ্ঠ ব্যর্থ: {last}")
 
 
@@ -186,11 +264,35 @@ def speak_all(texts, voice, workdir, chunk=9):
     if engine == "gemini":
         try:
             files, durs = [], []
-            def do(c, part, depth=0):
+            def make(c, part, depth, tag=""):
+                """একটা টুকরো তৈরি + দৃশ্য অনুযায়ী ভাগ; ফেরত (ফাইল, দৈর্ঘ্য, বেমানান-মাপ, বেমানান দৃশ্য)"""
                 joined = "\n\n...\n\n".join(t.strip() for t in part)
-                full = workdir / f"voice_full{c:02d}_{depth}.mp3"
+                full = workdir / f"voice_full{c:02d}_{depth}{tag}.mp3"
+                gemini_speak(joined, name, full)
+                chars = sum(len(t.strip()) for t in part)
+                cps = chars / max(0.1, duration(full))
+                if cps > 30:  # লেখার তুলনায় কণ্ঠ অনেক ছোট — অংশ বাদ পড়েছে
+                    raise RuntimeError(f"কণ্ঠ লেখার তুলনায় অনেক ছোট ({cps:.0f} অক্ষর/সেকেন্ড) — কিছু অংশ পড়া হয়নি")
+                sub = workdir / f"split{c:02d}_{depth}{tag}"
+                sub.mkdir(exist_ok=True)
+                f, d = split_by_silence(full, part, sub)
+                worst, k = scene_fit(d, part)
+                return f, d, worst, k
+
+            def do(c, part, depth=0):
                 try:
-                    gemini_speak(joined, name, full)
+                    f, d, worst, k = make(c, part, depth)
+                    if worst > 1.65:
+                        print(f"  [কণ্ঠ] দৃশ্য {c + k + 1}-এর কণ্ঠ লেখার সঙ্গে মিলছে না (×{worst:.1f}) — "
+                              "এই টুকরো একবার নতুন করে")
+                        try:
+                            f2, d2, w2, k2 = make(c, part, depth, "b")
+                            if w2 < worst:
+                                f, d, worst, k = f2, d2, w2, k2
+                        except Exception as e2:
+                            print(f"  [কণ্ঠ] নতুন করে হলো না ({str(e2)[:100]}) — আগেরটাই থাকছে")
+                        if worst > 1.65:
+                            VOICE_WARN.append(f"দৃশ্য {c + k + 1}: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×{worst:.1f})")
                 except Exception as e:
                     if len(part) > 1 and depth < 2:  # টুকরো না চললে ছোট দুই ভাগে (সর্বোচ্চ ২ স্তর)
                         print(f"  [কণ্ঠ] {len(part)}টা দৃশ্য একসাথে হলো না ({str(e)[:120]}) — ছোট ভাগে চেষ্টা")
@@ -199,17 +301,17 @@ def speak_all(texts, voice, workdir, chunk=9):
                         do(c + h, part[h:], depth + 1)
                         return
                     raise
-                sub = workdir / f"split{c:02d}_{depth}"
-                sub.mkdir(exist_ok=True)
-                f, d = split_by_silence(full, part, sub)
                 for j, (ff, dd) in enumerate(zip(f, d)):
                     target = workdir / f"voice{c + j:02d}.mp3"
                     ff.replace(target)
                     files.append(target)
                     durs.append(dd)
 
+            VOICE_WARN.clear()
             for c in range(0, len(texts), chunk):
                 do(c, texts[c:c + chunk])
+            for w in VOICE_WARN:
+                print(f"  [কণ্ঠ] ⚠️ {w}")
             print(f"  [কণ্ঠ] Gemini {name} ✓ ({len(texts)}টা দৃশ্য, {-(-len(texts) // chunk)}টা অনুরোধে)")
             LAST_VOICE = f"Gemini {name}"
             return files, durs

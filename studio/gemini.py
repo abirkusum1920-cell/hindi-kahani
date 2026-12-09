@@ -72,7 +72,7 @@ def generate(prompt, *, json_mode=False, search=False, temperature=0.8, retries=
     for model in config.GEMINI_MODELS:
         if (model, search) in DEAD:
             continue
-        for attempt in range(retries + 1):
+        for attempt in range(max(retries, 3) + 1):  # সার্ভার ব্যস্ত (5xx) হলে ৩ বার পর্যন্ত, বাকি ভুলে retries বার
             try:
                 text, cand = _call(model, body)
                 sources = []
@@ -91,7 +91,14 @@ def generate(prompt, *, json_mode=False, search=False, temperature=0.8, retries=
                     DEAD.add((model, search))
                     print(f"  [Gemini] {model}{' (খোঁজ)' if search else ''}: আজকের সীমা শেষ — এই রানে আর চেষ্টা হবে না")
                     break
-                if "HTTP 5" in msg or "HTTP 429" in msg:
+                if "HTTP 5" in msg or "timed out" in msg or "Connection" in msg:
+                    if attempt < 3:  # 503 "ব্যস্ত" — সাধারণত কিছুক্ষণ পরে ঠিক হয়: ২০, ৪০, ৬০ সেকেন্ড অপেক্ষা
+                        w = 20 * (attempt + 1)
+                        print(f"  [Gemini] {model} ব্যস্ত — {w} সেকেন্ড পরে আবার")
+                        time.sleep(w)
+                        continue
+                    break
+                if "HTTP 429" in msg and attempt < retries:
                     w = getattr(e, "wait", 0) or 10 * (attempt + 1)
                     if w <= 65:
                         time.sleep(w + 1)
