@@ -375,5 +375,43 @@
   "voice": "Gemini Charon",
   "hook": "बस कंडक्टर से सुपरस्टार",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-09 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Jan Koum: मुफ़्त राशन से ₹1.2 लाख करोड़ की WhatsApp क्रांति | हिंदी कहानी | ज़ीरो से अरबपति",
+  "person": "Jan Koum",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 3,
+  "seconds": 615.5,
+  "release": "long-20261209-164917-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48282564534",
+  "video_id": "qGEp7VqPHFw",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "19.3 अरब डॉलर का सौदा",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-09 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "मुफ़्त राशन की लाइन से 19.3 अरब डॉलर तक: Jan Koum WhatsApp Story | ज़ीरो से अरबपति",
+  "person": "Jan Koum",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 3,
+  "seconds": 69.9,
+  "release": "short-20261209-164932-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48282564534",
+  "video_id": "4_G1Gm-O7vo",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "19.3 अरब डॉलर की डील",
+  "stage": "আপলোড হয়েছে"
  }
 ]
