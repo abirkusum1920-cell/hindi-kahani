@@ -413,5 +413,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "19.3 अरब डॉलर की डील",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-09 19:37",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "सी. वी. रमन: सरकारी नौकरी छोड़कर नोबेल जीतने वाले वैज्ञानिक की दास्तान | महान वैज्ञानिक",
+  "person": "C. V. Raman",
+  "series": "महान वैज्ञानिक",
+  "episode": 2,
+  "seconds": 729.3,
+  "release": "long-20261209-193615-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48313849090",
+  "video_id": "9IvUwDjY_TQ",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "1100 रुपये की सरकारी नौकरी!",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-09 19:37",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "CV Raman: सरकारी नौकरी छोड़कर ₹200 के उपकरणों से जीता Nobel Prize | महान वैज्ञानिक",
+  "person": "C. V. Raman",
+  "series": "महान वैज्ञानिक",
+  "episode": 2,
+  "seconds": 59.0,
+  "release": "short-20261209-193631-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48313849090",
+  "video_id": "I23hx1z4YX0",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "सरकारी नौकरी छोड़ी!",
+  "stage": "আপলোড হয়েছে"
  }
 ]
