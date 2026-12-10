@@ -489,5 +489,43 @@
   "voice": "Gemini Charon",
   "hook": "रेगिस्तान से अरबपति",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-10 19:30",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "सिलेंडर गोदाम से देश के हीरो तक: रिंकू सिंह की प्रेरणादायक कहानी | खेल के सितारे",
+  "person": "Rinku Singh",
+  "series": "खेल के सितारे",
+  "episode": 2,
+  "seconds": 497.9,
+  "release": "long-20261210-192903-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48557839228",
+  "video_id": "UKmoranekKE",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "सिलेंडर गोदाम से देश का हीरो",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-10 19:30",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "रिंकू सिंह की संघर्ष भरी कहानी - गरीबी से 5 छक्कों तक का सफर | खेल के सितारे",
+  "person": "Rinku Singh",
+  "series": "खेल के सितारे",
+  "episode": 2,
+  "seconds": 78.3,
+  "release": "short-20261210-192918-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48557839228",
+  "video_id": "iQfO1LIkPb4",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "5 लगातार छक्के",
+  "stage": "আপলোড হয়েছে"
  }
 ]
