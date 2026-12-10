@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:39",
+ "updated": "2026-12-10 13:15",
  "auto_upload": true,
  "next_run": "2026-12-10 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "1158",
+  "views": "1226",
   "videos": "23"
  },
  "runs": [
@@ -29,8 +29,8 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
-   "likes": 0,
+   "views": 20,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "19.3 अरब डॉलर का सौदा",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +117,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 602,
+   "views": 611,
    "likes": 7,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +161,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 321,
+   "views": 323,
    "likes": 4,
    "comments": 1
   },
@@ -205,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 43,
+   "views": 44,
    "likes": 0,
    "comments": 1
   },
@@ -323,7 +323,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 2,
    "comments": 1
   },
@@ -345,7 +345,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 48,
+   "views": 50,
    "likes": 3,
    "comments": 1
   },
@@ -367,7 +367,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "7 जनवरी 1943 | गुमनामी में मौत",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -535,9 +535,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 1206
+ "total_views": 1232
 }
