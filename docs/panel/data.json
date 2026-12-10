@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10 13:15",
+ "updated": "2026-12-10 16:50",
  "auto_upload": true,
- "next_run": "2026-12-10 16:00",
+ "next_run": "2026-12-10 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "23"
  },
  "runs": [
+  {
+   "time": "2026-12-10 16:50",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "सीरिया के अनाथ बच्चे ने फ्रांस में 65,000 कर्मचारियों की कंपनी कैसे बनाई? | ज़ीरो से अरबपति",
+   "person": "Mohed Altrad",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 4,
+   "seconds": 47.2,
+   "release": "short-20261210-164932-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48526452728",
+   "video_id": "DAEBMdIeGdE",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "रेगिस्तान से अरबपति",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-10 16:50",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "मोहेद अल्तराद की दास्तान: सीरिया के रेगिस्तान से फ्रांस के अरबपति तक | ज़ीरो से अरबपति",
+   "person": "Mohed Altrad",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 4,
+   "seconds": 709.0,
+   "release": "long-20261210-164914-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48526452728",
+   "video_id": "CKSrkzcXCoE",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "रेगिस्तान से अरबपति तक",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-09 19:37",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 21,
    "likes": 1,
    "comments": 1
   },
@@ -161,7 +205,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 323,
+   "views": 327,
    "likes": 4,
    "comments": 1
   },
@@ -499,7 +543,7 @@
    "voice": "Gemini Charon",
    "hook": "24 विकेट और खामोश दर्द",
    "stage": "আপলোড হয়েছে",
-   "views": 147,
+   "views": 148,
    "likes": 5,
    "comments": 1
   },
@@ -535,9 +579,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 1232
+ "total_views": 1238
 }
