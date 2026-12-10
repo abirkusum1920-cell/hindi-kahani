@@ -451,5 +451,43 @@
   "voice": "Gemini Charon",
   "hook": "सरकारी नौकरी छोड़ी!",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-10 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "मोहेद अल्तराद की दास्तान: सीरिया के रेगिस्तान से फ्रांस के अरबपति तक | ज़ीरो से अरबपति",
+  "person": "Mohed Altrad",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 4,
+  "seconds": 709.0,
+  "release": "long-20261210-164914-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48526452728",
+  "video_id": "CKSrkzcXCoE",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "रेगिस्तान से अरबपति तक",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-10 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "सीरिया के अनाथ बच्चे ने फ्रांस में 65,000 कर्मचारियों की कंपनी कैसे बनाई? | ज़ीरो से अरबपति",
+  "person": "Mohed Altrad",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 4,
+  "seconds": 47.2,
+  "release": "short-20261210-164932-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48526452728",
+  "video_id": "DAEBMdIeGdE",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "रेगिस्तान से अरबपति",
+  "stage": "আপলোড হয়েছে"
  }
 ]
