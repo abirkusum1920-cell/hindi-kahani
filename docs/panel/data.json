@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-10 16:50",
+ "updated": "2026-12-10 19:30",
  "auto_upload": true,
- "next_run": "2026-12-10 19:00",
+ "next_run": "2026-12-11 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
   "views": "1226",
-  "videos": "23"
+  "videos": "25"
  },
  "runs": [
+  {
+   "time": "2026-12-10 19:30",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "रिंकू सिंह की संघर्ष भरी कहानी - गरीबी से 5 छक्कों तक का सफर | खेल के सितारे",
+   "person": "Rinku Singh",
+   "series": "खेल के सितारे",
+   "episode": 2,
+   "seconds": 78.3,
+   "release": "short-20261210-192918-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48557839228",
+   "video_id": "iQfO1LIkPb4",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "5 लगातार छक्के",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-10 19:30",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "सिलेंडर गोदाम से देश के हीरो तक: रिंकू सिंह की प्रेरणादायक कहानी | खेल के सितारे",
+   "person": "Rinku Singh",
+   "series": "खेल के सितारे",
+   "episode": 2,
+   "seconds": 497.9,
+   "release": "long-20261210-192903-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48557839228",
+   "video_id": "UKmoranekKE",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "सिलेंडर गोदाम से देश का हीरो",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-10 16:50",
    "trigger": "নিজে থেকে",
@@ -161,7 +205,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 611,
+   "views": 614,
    "likes": 7,
    "comments": 1
   },
@@ -205,8 +249,8 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 327,
-   "likes": 4,
+   "views": 330,
+   "likes": 5,
    "comments": 1
   },
   {
@@ -249,7 +293,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 44,
+   "views": 45,
    "likes": 0,
    "comments": 1
   },
@@ -579,9 +623,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 1238
+ "total_views": 1245
 }
