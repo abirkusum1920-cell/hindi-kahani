@@ -527,5 +527,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "5 लगातार छक्के",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-11 16:41",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "एइके बातिस्ता: 35 अरब डॉलर गंवाकर जेल पहुंचने की कहानी | Hindi Kahani | अमीरी से गरीबी",
+  "person": "Eike Batista",
+  "series": "अमीरी से गरीबी",
+  "episode": 4,
+  "seconds": 598.8,
+  "release": "long-20261211-163950-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48764977938",
+  "video_id": "b9QTGF_ulWg",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "35 अरब डॉलर का पतन",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-11 16:41",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "एइके बातिस्ता की सच्ची कहानी: 35 अरब डॉलर गंवाकर जेल तक का सफर | अमीरी से गरीबी",
+  "person": "Eike Batista",
+  "series": "अमीरी से गरीबी",
+  "episode": 4,
+  "seconds": 74.9,
+  "release": "short-20261211-164011-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48764977938",
+  "video_id": "Hbab2Oh4g6o",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "35 अरब डॉलर की बर्बादी",
+  "stage": "আপলোড হয়েছে"
  }
 ]
