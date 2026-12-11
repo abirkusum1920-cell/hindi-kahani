@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:35",
+ "updated": "2026-12-12 05:18",
  "auto_upload": true,
  "next_run": "2026-12-12 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "1247",
+  "views": "1252",
   "videos": "29"
  },
  "runs": [
@@ -37,7 +37,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर की बर्बादी",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -59,7 +59,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 13,
    "likes": 0,
    "comments": 1
   },
@@ -81,8 +81,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "5 लगातार छक्के",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
-   "likes": 0,
+   "views": 137,
+   "likes": 5,
    "comments": 1
   },
   {
@@ -125,8 +125,8 @@
    "voice": "Gemini Charon",
    "hook": "रेगिस्तान से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 48,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -169,7 +169,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "comments": 1
   },
@@ -595,7 +595,7 @@
    "voice": "Gemini Charon",
    "hook": "42 अरब डॉलर से शून्य!",
    "stage": "আপলোড হয়েছে",
-   "views": 14,
+   "views": 15,
    "likes": 1,
    "comments": 1
   },
@@ -675,9 +675,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
-  "failed": 1
+  "made": 0,
+  "posted": 0,
+  "failed": 0
  },
- "total_views": 1253
+ "total_views": 1452
 }
