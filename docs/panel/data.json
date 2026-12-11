@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 11:30",
+ "updated": "2026-12-11 16:41",
  "auto_upload": true,
- "next_run": "2026-12-11 16:00",
+ "next_run": "2026-12-11 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "27"
  },
  "runs": [
+  {
+   "time": "2026-12-11 16:41",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "एइके बातिस्ता की सच्ची कहानी: 35 अरब डॉलर गंवाकर जेल तक का सफर | अमीरी से गरीबी",
+   "person": "Eike Batista",
+   "series": "अमीरी से गरीबी",
+   "episode": 4,
+   "seconds": 74.9,
+   "release": "short-20261211-164011-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48764977938",
+   "video_id": "Hbab2Oh4g6o",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "35 अरब डॉलर की बर्बादी",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-11 16:41",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "एइके बातिस्ता: 35 अरब डॉलर गंवाकर जेल पहुंचने की कहानी | Hindi Kahani | अमीरी से गरीबी",
+   "person": "Eike Batista",
+   "series": "अमीरी से गरीबी",
+   "episode": 4,
+   "seconds": 598.8,
+   "release": "long-20261211-163950-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48764977938",
+   "video_id": "b9QTGF_ulWg",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "35 अरब डॉलर का पतन",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-10 19:30",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "5 लगातार छक्के",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -543,7 +587,7 @@
    "voice": "Gemini Charon",
    "hook": "42 अरब डॉलर से शून्य!",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
+   "views": 14,
    "likes": 1,
    "comments": 1
   },
@@ -623,9 +667,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 1248
+ "total_views": 1251
 }
