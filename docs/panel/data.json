@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-12 05:18",
+ "updated": "2026-12-12 16:46",
  "auto_upload": true,
- "next_run": "2026-12-12 16:00",
+ "next_run": "2026-12-12 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "1252",
+  "views": "1452",
   "videos": "29"
  },
  "runs": [
+  {
+   "time": "2026-12-12 16:46",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "झोउ कुनफेई: मजदूर से $10 Billion की महारानी बनने की कहानी | ज़ीरो से अरबपति",
+   "person": "Zhou Qunfei",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 5,
+   "seconds": 72.7,
+   "release": "short-20261212-164543-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48964786451",
+   "video_id": "_w7XHCZ89Zw",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "1 युआन से $10B",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-12 16:46",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "झोउ कुनफेई: 1 युआन की दिहाड़ी से Apple की स्क्रीन क्वीन बनने की सच्ची दास्तान | ज़ीरो से अरबपति",
+   "person": "Zhou Qunfei",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 5,
+   "seconds": 690.5,
+   "release": "long-20261212-164529-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/48964786451",
+   "video_id": "XCoGm1cXgAI",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "1 युआन से अरबपति",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-11 19:35",
    "trigger": "নিজে থেকে",
@@ -59,7 +103,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 13,
+   "views": 23,
    "likes": 0,
    "comments": 1
   },
@@ -81,7 +125,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "5 लगातार छक्के",
    "stage": "আপলোড হয়েছে",
-   "views": 137,
+   "views": 139,
    "likes": 5,
    "comments": 1
   },
@@ -169,7 +213,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 24,
    "likes": 1,
    "comments": 1
   },
@@ -675,9 +719,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 1452
+ "total_views": 1465
 }
