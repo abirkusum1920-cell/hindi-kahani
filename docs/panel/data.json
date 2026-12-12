@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 19:37",
+ "updated": "2026-12-12 20:27",
  "auto_upload": true,
  "next_run": "2026-12-13 16:00",
  "channel": {
@@ -8,7 +8,7 @@
   "handle": "@lifekahanihindi",
   "subscribers": "11",
   "views": "1452",
-  "videos": "31"
+  "videos": "33"
  },
  "runs": [
   {
@@ -73,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1 युआन से $10B",
    "stage": "আপলোড হয়েছে",
-   "views": 18,
+   "views": 47,
    "likes": 1,
    "comments": 1
   },
@@ -147,7 +147,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 29,
    "likes": 0,
    "comments": 1
   },
@@ -767,5 +767,5 @@
   "posted": 4,
   "failed": 0
  },
- "total_views": 1485
+ "total_views": 1520
 }
