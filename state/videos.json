@@ -687,5 +687,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "$6 अरब के मालिक",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-13 19:39",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "यशस्वी जायसवाल: गोलगप्पे बेचने से लेकर भारत के स्टार बनने की सच्ची कहानी | खेल के सितारे",
+  "person": "Yashasvi Jaiswal",
+  "series": "खेल के सितारे",
+  "episode": 3,
+  "seconds": 733.1,
+  "release": "long-20261213-193823-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49116121480",
+  "video_id": "D4tMatDrLj8",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "712 रन, 12 छक्के",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-13 19:39",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "यशस्वी जायसवाल: आजाद मैदान के टेंट से टेस्ट शतक तक का सफर | Hindi Kahani | खेल के सितारे",
+  "person": "Yashasvi Jaiswal",
+  "series": "खेल के सितारे",
+  "episode": 3,
+  "seconds": 79.0,
+  "release": "short-20261213-193838-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49116121480",
+  "video_id": "1IBmN-UOvpg",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "टेंट में बिताईं रातें",
+  "stage": "আপলোড হয়েছে"
  }
 ]
