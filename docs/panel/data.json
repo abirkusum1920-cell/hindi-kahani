@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13 13:09",
+ "updated": "2026-12-13 16:29",
  "auto_upload": true,
- "next_run": "2026-12-13 16:00",
+ "next_run": "2026-12-13 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "33"
  },
  "runs": [
+  {
+   "time": "2026-12-13 16:29",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "Sean Quinn: $6 अरब के मालिक ने शेयर बाजार के एक दांव में सब खो दिया | अमीरी से गरीबी",
+   "person": "Sean Quinn",
+   "series": "अमीरी से गरीबी",
+   "episode": 5,
+   "seconds": 62.8,
+   "release": "short-20261213-162838-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49098981434",
+   "video_id": "Bu9fO6UWLQY",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "$6 अरब के मालिक",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-13 16:29",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "शॉन क्विन: 6 अरब डॉलर के साम्राज्य का पतन | Sean Quinn Hindi Story | अमीरी से गरीबी",
+   "person": "Sean Quinn",
+   "series": "अमीरी से गरीबी",
+   "episode": 5,
+   "seconds": 574.0,
+   "release": "long-20261213-162826-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49098981434",
+   "video_id": "ukqcC3-3wpA",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "$6 Billion की दौलत",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-12 19:37",
    "trigger": "নিজে থেকে",
@@ -51,7 +95,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1600 साल का रेडिएशन",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -147,7 +191,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 64,
+   "views": 73,
    "likes": 0,
    "comments": 1
   },
@@ -763,9 +807,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 1685
+ "total_views": 1695
 }
