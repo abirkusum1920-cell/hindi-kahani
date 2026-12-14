@@ -725,5 +725,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "टेंट में बिताईं रातें",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-14 16:52",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "चुंग जू-युंग: पिता की गाय चुराने वाले से Hyundai साम्राज्य का मालिक | ज़ीरो से अरबपति",
+  "person": "Chung Ju-yung",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 6,
+  "seconds": 656.0,
+  "release": "long-20261214-165122-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49266388159",
+  "video_id": "kLk9xQC3-mo",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "लंदन, 1971",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-14 16:52",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Chung Ju-yung: बिना डिग्री हुंडई साम्राज्य खड़ा करने वाले मजदूर की कहानी | ज़ीरो से अरबपति",
+  "person": "Chung Ju-yung",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 6,
+  "seconds": 188.1,
+  "release": "short-20261214-165135-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49266388159",
+  "video_id": "ApRaOg-HfH4",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "500 का नोट और लोन?",
+  "stage": "আপলোড হয়েছে"
  }
 ]
