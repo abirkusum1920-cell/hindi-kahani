@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:39",
+ "updated": "2026-12-14 09:24",
  "auto_upload": true,
  "next_run": "2026-12-14 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "1657",
-  "videos": "35"
+  "views": "1882",
+  "videos": "37"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 33,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "712 रन, 12 छक्के",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "$6 अरब के मालिक",
    "stage": "আপলোড হয়েছে",
-   "views": 34,
+   "views": 74,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -117,8 +117,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 98,
-   "likes": 2,
+   "views": 106,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -139,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1600 साल का रेडिएशन",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 19,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +161,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1 युआन से $10B",
    "stage": "আপলোড হয়েছে",
-   "views": 79,
+   "views": 86,
    "likes": 1,
    "comments": 1
   },
@@ -235,7 +235,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 79,
+   "views": 85,
    "likes": 0,
    "comments": 1
   },
@@ -301,7 +301,7 @@
    "voice": "Gemini Charon",
    "hook": "रेगिस्तान से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 48,
+   "views": 49,
    "likes": 2,
    "comments": 1
   },
@@ -345,7 +345,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 27,
+   "views": 29,
    "likes": 1,
    "comments": 1
   },
@@ -367,7 +367,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1100 रुपये की सरकारी नौकरी!",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -433,7 +433,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 613,
+   "views": 614,
    "likes": 7,
    "comments": 1
   },
@@ -477,7 +477,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 330,
+   "views": 332,
    "likes": 5,
    "comments": 1
   },
@@ -521,7 +521,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 56,
+   "views": 57,
    "likes": 0,
    "comments": 1
   },
@@ -565,7 +565,7 @@
    "voice": "Gemini Charon",
    "hook": "अंधेरा और तंगी",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -617,7 +617,7 @@
    "voice": "Gemini Charon",
    "hook": "₹300 से ₹8,000 करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 9,
    "likes": 2,
    "comments": 1
   },
@@ -661,7 +661,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 53,
+   "views": 55,
    "likes": 3,
    "comments": 1
   },
@@ -771,7 +771,7 @@
    "voice": "Gemini Charon",
    "hook": "42 अरब डॉलर से शून्य!",
    "stage": "আপলোড হয়েছে",
-   "views": 18,
+   "views": 20,
    "likes": 1,
    "comments": 1
   },
@@ -815,7 +815,7 @@
    "voice": "Gemini Charon",
    "hook": "24 विकेट और खामोश दर्द",
    "stage": "আপলোড হয়েছে",
-   "views": 148,
+   "views": 151,
    "likes": 5,
    "comments": 1
   },
@@ -851,9 +851,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 1761
+ "total_views": 1887
 }
