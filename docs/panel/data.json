@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14 16:52",
+ "updated": "2026-12-14 20:08",
  "auto_upload": true,
- "next_run": "2026-12-14 19:00",
+ "next_run": "2026-12-15 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "37"
  },
  "runs": [
+  {
+   "time": "2026-12-14 20:08",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "मलेशिया से बेदखल नेता ने कैसे बनाया सिंगापुर को सुपरपावर? Lee Kuan Yew Story | महान नेता",
+   "person": "Lee Kuan Yew",
+   "series": "महान नेता",
+   "episode": 2,
+   "seconds": 77.9,
+   "release": "short-20261214-200736-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49298531742",
+   "video_id": "gav6qMoWusY",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "कैमरे पर रोते हुए नेता",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-14 20:08",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "मलेशिया से बेदखल नेता ली कुआन यू की कहानी | Hindi Kahani | महान नेता",
+   "person": "Lee Kuan Yew",
+   "series": "महान नेता",
+   "episode": 2,
+   "seconds": 697.1,
+   "release": "long-20261214-200719-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49298531742",
+   "video_id": "gFryomix7lw",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "रोता हुआ देश",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-14 16:52",
    "trigger": "নিজে থেকে",
@@ -51,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "लंदन, 1971",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +161,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "$6 अरब के मालिक",
    "stage": "আপলোড হয়েছে",
-   "views": 74,
+   "views": 75,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +227,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1600 साल का रेडिएशन",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 25,
    "likes": 0,
    "comments": 1
   },
@@ -895,9 +939,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 1905
+ "total_views": 1917
 }
