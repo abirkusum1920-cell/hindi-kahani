@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14 09:24",
+ "updated": "2026-12-14 16:52",
  "auto_upload": true,
- "next_run": "2026-12-14 16:00",
+ "next_run": "2026-12-14 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "37"
  },
  "runs": [
+  {
+   "time": "2026-12-14 16:52",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "Chung Ju-yung: बिना डिग्री हुंडई साम्राज्य खड़ा करने वाले मजदूर की कहानी | ज़ीरो से अरबपति",
+   "person": "Chung Ju-yung",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 6,
+   "seconds": 188.1,
+   "release": "short-20261214-165135-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49266388159",
+   "video_id": "ApRaOg-HfH4",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "500 का नोट और लोन?",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-14 16:52",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "चुंग जू-युंग: पिता की गाय चुराने वाले से Hyundai साम्राज्य का मालिक | ज़ीरो से अरबपति",
+   "person": "Chung Ju-yung",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 6,
+   "seconds": 656.0,
+   "release": "long-20261214-165122-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49266388159",
+   "video_id": "kLk9xQC3-mo",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "लंदन, 1971",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-13 19:39",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 33,
+   "views": 37,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +161,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 106,
+   "views": 107,
    "likes": 3,
    "comments": 1
   },
@@ -139,7 +183,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1600 साल का रेडिएशन",
    "stage": "আপলোড হয়েছে",
-   "views": 19,
+   "views": 23,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1 युआन से $10B",
    "stage": "আপলোড হয়েছে",
-   "views": 86,
+   "views": 87,
    "likes": 1,
    "comments": 1
   },
@@ -345,7 +389,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 29,
+   "views": 30,
    "likes": 1,
    "comments": 1
   },
@@ -617,7 +661,7 @@
    "voice": "Gemini Charon",
    "hook": "₹300 से ₹8,000 करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 11,
    "likes": 2,
    "comments": 1
   },
@@ -851,9 +895,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 1887
+ "total_views": 1905
 }
