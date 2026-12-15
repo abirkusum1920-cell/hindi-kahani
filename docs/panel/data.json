@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 20:08",
+ "updated": "2026-12-15 07:50",
  "auto_upload": true,
  "next_run": "2026-12-15 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "1882",
-  "videos": "37"
+  "views": "1907",
+  "videos": "41"
  },
  "runs": [
   {
@@ -29,8 +29,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 75,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रोता हुआ देश",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "लंदन, 1971",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 15,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +117,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 37,
+   "views": 39,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "712 रन, 12 छक्के",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +161,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "$6 अरब के मालिक",
    "stage": "আপলোড হয়েছে",
-   "views": 75,
+   "views": 82,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 17,
    "likes": 0,
    "comments": 1
   },
@@ -205,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 107,
+   "views": 106,
    "likes": 3,
    "comments": 1
   },
@@ -227,7 +227,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1600 साल का रेडिएशन",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 30,
    "likes": 0,
    "comments": 1
   },
@@ -323,7 +323,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 85,
+   "views": 101,
    "likes": 0,
    "comments": 1
   },
@@ -433,7 +433,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 30,
+   "views": 29,
    "likes": 1,
    "comments": 1
   },
@@ -455,7 +455,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1100 रुपये की सरकारी नौकरी!",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 1
   },
@@ -609,7 +609,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 57,
+   "views": 58,
    "likes": 0,
    "comments": 1
   },
@@ -939,9 +939,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 1917
+ "total_views": 2041
 }
