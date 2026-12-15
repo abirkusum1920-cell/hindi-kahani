@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-15 07:50",
+ "updated": "2026-12-15 16:53",
  "auto_upload": true,
- "next_run": "2026-12-15 16:00",
+ "next_run": "2026-12-15 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "1907",
+  "views": "2034",
   "videos": "41"
  },
  "runs": [
+  {
+   "time": "2026-12-15 16:53",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "Subrata Roy Sahara Story: ₹2,00,000 करोड़ का साम्राज्य कैसे ढह गया? | अमीरी से गरीबी",
+   "person": "Subrata Roy",
+   "series": "अमीरी से गरीबी",
+   "episode": 6,
+   "seconds": 248.9,
+   "release": "short-20261215-165159-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49520013527",
+   "video_id": "FQtXiLzK4XQ",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "₹2,000 से ₹2 लाख करोड़",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-15 16:53",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Subrata Roy Sahara: 2,000 रुपये से 2 लाख करोड़ का साम्राज्य और पतन | अमीरी से गरीबी",
+   "person": "Subrata Roy",
+   "series": "अमीरी से गरीबी",
+   "episode": 6,
+   "seconds": 539.6,
+   "release": "long-20261215-165144-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49520013527",
+   "video_id": "TZTNUj5HKeo",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "4 मार्च 2014: गिरफ्तारी",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-14 20:08",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 75,
+   "views": 77,
    "likes": 1,
    "comments": 1
   },
@@ -51,7 +95,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रोता हुआ देश",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "लंदन, 1971",
    "stage": "আপলোড হয়েছে",
-   "views": 15,
+   "views": 21,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "$6 अरब के मालिक",
    "stage": "আপলোড হয়েছে",
-   "views": 82,
+   "views": 85,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +227,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 26,
    "likes": 0,
    "comments": 1
   },
@@ -565,7 +609,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 332,
+   "views": 333,
    "likes": 5,
    "comments": 1
   },
@@ -859,7 +903,7 @@
    "voice": "Gemini Charon",
    "hook": "42 अरब डॉलर से शून्य!",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 21,
    "likes": 1,
    "comments": 1
   },
@@ -939,9 +983,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 2041
+ "total_views": 2064
 }
