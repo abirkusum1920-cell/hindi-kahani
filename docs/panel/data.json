@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15 16:53",
+ "updated": "2026-12-15 19:30",
  "auto_upload": true,
- "next_run": "2026-12-15 19:00",
+ "next_run": "2026-12-16 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,51 @@
   "videos": "41"
  },
  "runs": [
+  {
+   "time": "2026-12-15 19:30",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "शाहरुख़ ख़ान की संघर्ष से बादशाह बनने की कहानी | फ़िल्मी सितारे",
+   "person": "Shah Rukh Khan",
+   "series": "फ़िल्मी सितारे",
+   "episode": 3,
+   "seconds": 77.9,
+   "release": "short-20261215-192904-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49552402871",
+   "video_id": "FkupcBiUwB0",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "दुखों का पहाड़",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-15 19:30",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Shah Rukh Khan: माता-पिता को खोने के बाद 2600 करोड़ का साम्राज्य बनाने की कहानी | फ़िल्मी सितारे",
+   "person": "Shah Rukh Khan",
+   "series": "फ़िल्मी सितारे",
+   "episode": 3,
+   "seconds": 847.2,
+   "release": "long-20261215-192841-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49552402871",
+   "video_id": "mXuRYH3YkVE",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "2200 करोड़ का ऐतिहासिक रिकॉर्ड",
+   "voice_warn": "দৃশ্য 10: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-15 16:53",
    "trigger": "নিজে থেকে",
@@ -73,7 +118,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 77,
+   "views": 80,
    "likes": 1,
    "comments": 1
   },
@@ -139,7 +184,7 @@
    "voice": "Gemini Charon",
    "hook": "लंदन, 1971",
    "stage": "আপলোড হয়েছে",
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comments": 1
   },
@@ -227,7 +272,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "comments": 1
   },
@@ -983,9 +1028,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 2064
+ "total_views": 2069
 }
