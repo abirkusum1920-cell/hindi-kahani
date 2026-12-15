@@ -801,5 +801,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "कैमरे पर रोते हुए नेता",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-15 16:53",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Subrata Roy Sahara: 2,000 रुपये से 2 लाख करोड़ का साम्राज्य और पतन | अमीरी से गरीबी",
+  "person": "Subrata Roy",
+  "series": "अमीरी से गरीबी",
+  "episode": 6,
+  "seconds": 539.6,
+  "release": "long-20261215-165144-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49520013527",
+  "video_id": "TZTNUj5HKeo",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "4 मार्च 2014: गिरफ्तारी",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-15 16:53",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Subrata Roy Sahara Story: ₹2,00,000 करोड़ का साम्राज्य कैसे ढह गया? | अमीरी से गरीबी",
+  "person": "Subrata Roy",
+  "series": "अमीरी से गरीबी",
+  "episode": 6,
+  "seconds": 248.9,
+  "release": "short-20261215-165159-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49520013527",
+  "video_id": "FQtXiLzK4XQ",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "₹2,000 से ₹2 लाख करोड़",
+  "stage": "আপলোড হয়েছে"
  }
 ]
