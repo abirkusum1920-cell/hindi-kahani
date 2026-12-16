@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-16 07:59",
+ "updated": "2026-12-16 16:43",
  "auto_upload": true,
- "next_run": "2026-12-16 16:00",
+ "next_run": "2026-12-16 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "2071",
-  "videos": "45"
+  "views": "2155",
+  "videos": "46"
  },
  "runs": [
+  {
+   "time": "2026-12-16 16:43",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "अमानसियो ओर्टेगा: रेलवे मजदूर का बेटा कैसे बना Zara का मालिक? | ज़ीरो से अरबपति",
+   "person": "Amancio Ortega",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 7,
+   "seconds": 53.7,
+   "release": "short-20261216-164224-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49776370003",
+   "video_id": "QkrDNihrXpw",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "उधार राशन से 80 Billion $",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-16 16:43",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Amancio Ortega Biography: रेलवे मजदूर के बेटे ने कैसे बनाया Zara का साम्राज्य | ज़ीरो से अरबपति",
+   "person": "Amancio Ortega",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 7,
+   "seconds": 676.3,
+   "release": "long-20261216-164211-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/49776370003",
+   "video_id": "5Vfix5JZm9g",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "दुनिया का सबसे अमीर",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-15 19:30",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "दुखों का पहाड़",
    "stage": "আপলোড হয়েছে",
-   "views": 60,
+   "views": 74,
    "likes": 1,
    "comments": 1
   },
@@ -96,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "4 मार्च 2014: गिरफ्तारी",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -412,7 +456,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 102,
+   "views": 103,
    "likes": 0,
    "comments": 1
   },
@@ -1028,9 +1072,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 2154
+ "total_views": 2170
 }
