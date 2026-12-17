@@ -992,5 +992,43 @@
   "voice": "Gemini Charon",
   "hook": "शरणार्थी से अरबपति",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-17 19:46",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "लुका मोड्रिच: शरणार्थी शिविर से फुटबॉल के बादशाह बनने की कहानी | Luka Modrić | खेल के सितारे",
+  "person": "Luka Modrić",
+  "series": "खेल के सितारे",
+  "episode": 4,
+  "seconds": 576.7,
+  "release": "long-20261217-194451-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50065202655",
+  "video_id": "l_daq2SKnpM",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "18 दिसंबर 1991",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-17 19:46",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Luka Modrić: दादा की हत्या से Ballon d'Or जीतने तक की दर्दनाक कहानी | खेल के सितारे",
+  "person": "Luka Modrić",
+  "series": "खेल के सितारे",
+  "episode": 4,
+  "seconds": 73.8,
+  "release": "short-20261217-194506-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50065202655",
+  "video_id": "7jm3boBiPcw",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "1991: दर्दनाक हादसा",
+  "stage": "আপলোড হয়েছে"
  }
 ]
