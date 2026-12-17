@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 22:56",
+ "updated": "2026-12-17 05:54",
  "auto_upload": true,
  "next_run": "2026-12-17 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "2155",
+  "views": "2171",
   "videos": "49"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "Gemini Charon",
    "hook": "वायरलेस की शुरुआत",
    "stage": "আপলোড হয়েছে",
-   "views": 16,
+   "views": 23,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "Gemini Charon",
    "hook": "1895 का वो चमत्कार",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 44,
+   "views": 48,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +117,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "दुखों का पहाड़",
    "stage": "আপলোড হয়েছে",
-   "views": 76,
+   "views": 79,
    "likes": 1,
    "comments": 1
   },
@@ -206,7 +206,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 89,
+   "views": 88,
    "likes": 1,
    "comments": 1
   },
@@ -1116,9 +1116,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 2241
+ "total_views": 2256
 }
