@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 19:04",
+ "updated": "2026-12-17 19:46",
  "auto_upload": true,
  "next_run": "2026-12-18 16:00",
  "channel": {
@@ -8,9 +8,53 @@
   "handle": "@lifekahanihindi",
   "subscribers": "11",
   "views": "2257",
-  "videos": "51"
+  "videos": "49"
  },
  "runs": [
+  {
+   "time": "2026-12-17 19:46",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "Luka Modrić: दादा की हत्या से Ballon d'Or जीतने तक की दर्दनाक कहानी | खेल के सितारे",
+   "person": "Luka Modrić",
+   "series": "खेल के सितारे",
+   "episode": 4,
+   "seconds": 73.8,
+   "release": "short-20261217-194506-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50065202655",
+   "video_id": "7jm3boBiPcw",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "1991: दर्दनाक हादसा",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-17 19:46",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "लुका मोड्रिच: शरणार्थी शिविर से फुटबॉल के बादशाह बनने की कहानी | Luka Modrić | खेल के सितारे",
+   "person": "Luka Modrić",
+   "series": "खेल के सितारे",
+   "episode": 4,
+   "seconds": 576.7,
+   "release": "long-20261217-194451-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50065202655",
+   "video_id": "l_daq2SKnpM",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "18 दिसंबर 1991",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-17 16:49",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "शरणार्थी से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
+   "views": 13,
    "likes": 1,
    "comments": 1
   },
@@ -51,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +117,7 @@
    "voice": "Gemini Charon",
    "hook": "वायरलेस की शुरुआत",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 26,
    "likes": 1,
    "comments": 1
   },
@@ -1160,9 +1204,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 2301
+ "total_views": 2306
 }
