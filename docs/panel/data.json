@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 19:46",
+ "updated": "2026-12-18 03:49",
  "auto_upload": true,
  "next_run": "2026-12-18 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "2257",
-  "videos": "49"
+  "views": "2274",
+  "videos": "53"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1991: दर्दनाक हादसा",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 29,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "Gemini Charon",
    "hook": "18 दिसंबर 1991",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "शरणार्थी से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 13,
+   "views": 20,
    "likes": 1,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +117,7 @@
    "voice": "Gemini Charon",
    "hook": "वायरलेस की शुरुआत",
    "stage": "আপলোড হয়েছে",
-   "views": 26,
+   "views": 24,
    "likes": 1,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "1895 का वो चमत्कार",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +161,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 56,
+   "views": 63,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -205,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "दुखों का पहाड़",
    "stage": "আপলোড হয়েছে",
-   "views": 85,
+   "views": 89,
    "likes": 1,
    "comments": 1
   },
@@ -228,7 +228,7 @@
    "hook": "2200 करोड़ का ऐतिहासिक रिकॉर्ड",
    "voice_warn": "দৃশ্য 10: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 13,
    "likes": 0,
    "comments": 1
   },
@@ -360,7 +360,7 @@
    "voice": "Gemini Charon",
    "hook": "लंदन, 1971",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 24,
    "likes": 0,
    "comments": 1
   },
@@ -382,7 +382,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 40,
+   "views": 41,
    "likes": 0,
    "comments": 1
   },
@@ -698,7 +698,7 @@
    "voice": "Gemini Charon",
    "hook": "सरकारी नौकरी छोड़ी!",
    "stage": "আপলোড হয়েছে",
-   "views": 29,
+   "views": 34,
    "likes": 1,
    "comments": 1
   },
@@ -852,7 +852,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -874,7 +874,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 62,
+   "views": 63,
    "likes": 0,
    "comments": 1
   },
@@ -1204,9 +1204,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 2306
+ "total_views": 2371
 }
