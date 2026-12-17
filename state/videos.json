@@ -954,5 +954,43 @@
   "voice": "Gemini Charon",
   "hook": "वायरलेस की शुरुआत",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-17 16:49",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "ली का-शिंग: शरणार्थी से एशिया का सबसे अमीर इंसान | Li Ka-shing Life Story | ज़ीरो से अरबपति",
+  "person": "Li Ka-shing",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 8,
+  "seconds": 1103.8,
+  "release": "long-20261217-164812-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50032811412",
+  "video_id": "PqniR8_US-g",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "मई 1996: खौफनाक रात",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-17 16:49",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "ली का-शिंग: 16 घंटे मजदूरी से एशिया के सबसे अमीर बनने की कहानी | Li Ka-shing | ज़ीरो से अरबपति",
+  "person": "Li Ka-shing",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 8,
+  "seconds": 56.3,
+  "release": "short-20261217-164834-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50032811412",
+  "video_id": "o_UAhTtSX-E",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "शरणार्थी से अरबपति",
+  "stage": "আপলোড হয়েছে"
  }
 ]
