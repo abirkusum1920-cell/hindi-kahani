@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 03:49",
+ "updated": "2026-12-18 11:11",
  "auto_upload": true,
  "next_run": "2026-12-18 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "11",
-  "views": "2274",
+  "views": "2376",
   "videos": "53"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1991: दर्दनाक हादसा",
    "stage": "আপলোড হয়েছে",
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "1895 का वो चमत्कार",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -228,7 +228,7 @@
    "hook": "2200 करोड़ का ऐतिहासिक रिकॉर्ड",
    "voice_warn": "দৃশ্য 10: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 1
   },
@@ -1208,5 +1208,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 2371
+ "total_views": 2377
 }
