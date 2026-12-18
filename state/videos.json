@@ -1030,5 +1030,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "1991: दर्दनाक हादसा",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-18 16:49",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "वी. जी. सिद्धार्थ: CCD का साम्राज्य और ₹6,547 करोड़ का क़र्ज़ | True Story | अमीरी से गरीबी",
+  "person": "V. G. Siddhartha",
+  "series": "अमीरी से गरीबी",
+  "episode": 7,
+  "seconds": 826.6,
+  "release": "long-20261218-164758-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50277283572",
+  "video_id": "A3LtNo6fEZk",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "29 जुलाई 2019",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-18 16:49",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "वी. जी. सिद्धार्थ: 1,700 कैफ़े से 6,547 करोड़ के क़र्ज़ तक की कहानी | अमीरी से गरीबी",
+  "person": "V. G. Siddhartha",
+  "series": "अमीरी से गरीबी",
+  "episode": 7,
+  "seconds": 69.6,
+  "release": "short-20261218-164816-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50277283572",
+  "video_id": "ZZoCDJ2nIA8",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "6,547 करोड़ का क़र्ज़",
+  "stage": "আপলোড হয়েছে"
  }
 ]
