@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18 18:36",
+ "updated": "2026-12-18 19:47",
  "auto_upload": true,
- "next_run": "2026-12-18 19:00",
+ "next_run": "2026-12-19 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,51 @@
   "videos": "55"
  },
  "runs": [
+  {
+   "time": "2026-12-18 19:47",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "जैकी चैन: कड़े बचपन से ऑस्कर विजेता बनने की दर्दनाक कहानी | Filmi Sitare | फ़िल्मी सितारे",
+   "person": "Jackie Chan",
+   "series": "फ़िल्मी सितारे",
+   "episode": 4,
+   "seconds": 56.0,
+   "release": "short-20261218-194625-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50306177490",
+   "video_id": "unlMPzziWC0",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "स्टंट किंग जैकी चैन",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-18 19:47",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "जैकी चैन: कड़े बोर्डिंग स्कूल से दुनिया का सबसे बड़ा स्टंट स्टार बनने का सच | फ़िल्मी सितारे",
+   "person": "Jackie Chan",
+   "series": "फ़िल्मी सितारे",
+   "episode": 4,
+   "seconds": 594.0,
+   "release": "long-20261218-194606-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50306177490",
+   "video_id": "5IMk247n3bQ",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "1986 का ख़तरनाक हादसा",
+   "voice_warn": "দৃশ্য 17: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.8)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-18 16:49",
    "trigger": "নিজে থেকে",
@@ -29,7 +74,7 @@
    "voice": "Gemini Charon",
    "hook": "6,547 करोड़ का क़र्ज़",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -492,7 +537,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 32,
+   "views": 31,
    "likes": 1,
    "comments": 1
   },
@@ -1248,9 +1293,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 2386
+ "total_views": 2389
 }
