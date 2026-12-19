@@ -1145,5 +1145,43 @@
   "voice": "Gemini Charon",
   "hook": "$1.20 में बर्तन धोए",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-19 19:55",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "डॉ. अब्दुल कलाम का प्रेरक सफर: अखबार बेचने से मिसाइल मैन बनने तक | APJ Abdul Kalam Biography",
+  "person": "A. P. J. Abdul Kalam",
+  "series": "महान वैज्ञानिक",
+  "episode": 5,
+  "seconds": 753.6,
+  "release": "long-20261219-195428-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50493737093",
+  "video_id": "V9ziJPDzAyc",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "10 अगस्त 1979: मिशन फेल",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-19 19:55",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "डॉ. ए. पी. जे. अब्दुल कलाम: गरीबी से मिसाइल मैन बनने की महान कहानी | महान वैज्ञानिक",
+  "person": "A. P. J. Abdul Kalam",
+  "series": "महान वैज्ञानिक",
+  "episode": 5,
+  "seconds": 84.4,
+  "release": "short-20261219-195442-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50493737093",
+  "video_id": "rzoT4DzoBzg",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "10 अगस्त 1979 SLV-3 क्रैश",
+  "stage": "আপলোড হয়েছে"
  }
 ]
