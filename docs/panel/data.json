@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 03:44",
+ "updated": "2026-12-19 11:00",
  "auto_upload": true,
  "next_run": "2026-12-19 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "12",
-  "views": "2382",
+  "views": "2413",
   "videos": "57"
  },
  "runs": [
@@ -96,7 +96,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "29 जुलाई 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -162,7 +162,7 @@
    "voice": "Gemini Charon",
    "hook": "शरणार्थी से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "comments": 1
   },
@@ -250,7 +250,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 64,
+   "views": 65,
    "likes": 0,
    "comments": 1
   },
@@ -339,7 +339,7 @@
    "voice": "Gemini Charon",
    "hook": "₹2,000 से ₹2 लाख करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -559,7 +559,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 111,
+   "views": 112,
    "likes": 3,
    "comments": 1
   },
@@ -1297,5 +1297,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 2425
+ "total_views": 2430
 }
