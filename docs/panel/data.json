@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19 18:06",
+ "updated": "2026-12-19 19:55",
  "auto_upload": true,
- "next_run": "2026-12-19 19:00",
+ "next_run": "2026-12-20 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "59"
  },
  "runs": [
+  {
+   "time": "2026-12-19 19:55",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "डॉ. ए. पी. जे. अब्दुल कलाम: गरीबी से मिसाइल मैन बनने की महान कहानी | महान वैज्ञानिक",
+   "person": "A. P. J. Abdul Kalam",
+   "series": "महान वैज्ञानिक",
+   "episode": 5,
+   "seconds": 84.4,
+   "release": "short-20261219-195442-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50493737093",
+   "video_id": "rzoT4DzoBzg",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "10 अगस्त 1979 SLV-3 क्रैश",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-19 19:55",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "डॉ. अब्दुल कलाम का प्रेरक सफर: अखबार बेचने से मिसाइल मैन बनने तक | APJ Abdul Kalam Biography",
+   "person": "A. P. J. Abdul Kalam",
+   "series": "महान वैज्ञानिक",
+   "episode": 5,
+   "seconds": 753.6,
+   "release": "long-20261219-195428-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50493737093",
+   "video_id": "V9ziJPDzAyc",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "10 अगस्त 1979: मिशन फेल",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-19 16:43",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "$1.20 में बर्तन धोए",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "1967: सिर्फ $500",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -294,7 +338,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 65,
+   "views": 66,
    "likes": 0,
    "comments": 1
   },
@@ -515,7 +559,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 41,
+   "views": 42,
    "likes": 0,
    "comments": 1
   },
@@ -1337,9 +1381,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 2438
+ "total_views": 2451
 }
