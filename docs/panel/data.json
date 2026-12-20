@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 03:02",
+ "updated": "2026-12-20 10:54",
  "auto_upload": true,
  "next_run": "2026-12-20 16:00",
  "channel": {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979 SLV-3 क्रैश",
    "stage": "আপলোড হয়েছে",
-   "views": 104,
+   "views": 140,
    "likes": 4,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979: मिशन फेल",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "1967: सिर्फ $500",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -272,7 +272,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 13,
+   "views": 20,
    "likes": 0,
    "comments": 1
   },
@@ -360,7 +360,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -427,7 +427,7 @@
    "voice": "Gemini Charon",
    "hook": "₹2,000 से ₹2 लाख करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -1117,7 +1117,7 @@
    "voice": "Gemini Charon",
    "hook": "गरीबी से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -1385,5 +1385,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 2583
+ "total_views": 2634
 }
