@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 19:43",
+ "updated": "2026-12-21 03:19",
  "auto_upload": true,
  "next_run": "2026-12-21 16:00",
  "channel": {
@@ -8,7 +8,7 @@
   "handle": "@lifekahanihindi",
   "subscribers": "12",
   "views": "2613",
-  "videos": "61"
+  "videos": "65"
  },
  "runs": [
   {
@@ -29,8 +29,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "भूखा टीनेजर",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 7,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -117,7 +117,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979 SLV-3 क्रैश",
    "stage": "আপলোড হয়েছে",
-   "views": 208,
+   "views": 304,
    "likes": 4,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "1967: सिर्फ $500",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
+   "views": 15,
    "likes": 0,
    "comments": 1
   },
@@ -338,7 +338,7 @@
    "voice": "Gemini Charon",
    "hook": "शरणार्थी से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 24,
+   "views": 26,
    "likes": 1,
    "comments": 1
   },
@@ -360,7 +360,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 35,
    "likes": 0,
    "comments": 1
   },
@@ -735,7 +735,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 112,
+   "views": 114,
    "likes": 3,
    "comments": 1
   },
@@ -941,7 +941,7 @@
    "voice": "Gemini Charon",
    "hook": "रेगिस्तान से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -985,7 +985,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1100 रुपये की सरकारी नौकरी!",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -1257,7 +1257,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 9,
    "likes": 2,
    "comments": 1
   },
@@ -1301,7 +1301,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "7 जनवरी 1943 | गुमनामी में मौत",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -1411,7 +1411,7 @@
    "voice": "Gemini Charon",
    "hook": "संपत्ति शून्य घोषित | लंदन हाई कोर्ट",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -1469,9 +1469,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 2718
+ "total_views": 2846
 }
