@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-20 10:54",
+ "updated": "2026-12-20 16:40",
  "auto_upload": true,
- "next_run": "2026-12-20 16:00",
+ "next_run": "2026-12-20 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "12",
-  "views": "2435",
+  "views": "2613",
   "videos": "61"
  },
  "runs": [
+  {
+   "time": "2026-12-20 16:40",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "सैम बैंकमैन-फ्राइड: 7 दिन में 26 अरब डॉलर गंवाने की कहानी | अमीरी से गरीबी",
+   "person": "Sam Bankman-Fried",
+   "series": "अमीरी से गरीबी",
+   "episode": 8,
+   "seconds": 52.1,
+   "release": "short-20261220-163927-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50614050647",
+   "video_id": "0ymHb9AnNGw",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "7 दिन में शून्य",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-20 16:40",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "सैम बैंकमैन-फ्राइड: 7 दिनों में 26 अरब डॉलर खाक | सच्ची कहानी | अमीरी से गरीबी",
+   "person": "Sam Bankman-Fried",
+   "series": "अमीरी से गरीबी",
+   "episode": 8,
+   "seconds": 583.7,
+   "release": "long-20261220-163912-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50614050647",
+   "video_id": "XjPjXndOD8I",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "26 अरब डॉलर गायब",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-19 19:55",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979 SLV-3 क्रैश",
    "stage": "আপলোড হয়েছে",
-   "views": 140,
+   "views": 180,
    "likes": 4,
    "comments": 1
   },
@@ -117,7 +161,7 @@
    "voice": "Gemini Charon",
    "hook": "स्टंट किंग जैकी चैन",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 24,
    "likes": 1,
    "comments": 1
   },
@@ -162,7 +206,7 @@
    "voice": "Gemini Charon",
    "hook": "6,547 करोड़ का क़र्ज़",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 1
   },
@@ -272,7 +316,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 22,
    "likes": 0,
    "comments": 1
   },
@@ -338,7 +382,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 66,
+   "views": 67,
    "likes": 0,
    "comments": 1
   },
@@ -360,7 +404,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -1117,7 +1161,7 @@
    "voice": "Gemini Charon",
    "hook": "गरीबी से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -1345,7 +1389,7 @@
    "voice": "Gemini Charon",
    "hook": "24 विकेट और खामोश दर्द",
    "stage": "আপলোড হয়েছে",
-   "views": 152,
+   "views": 153,
    "likes": 5,
    "comments": 1
   },
@@ -1367,7 +1411,7 @@
    "voice": "Gemini Charon",
    "hook": "वर्ल्ड कप का तूफ़ान",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -1381,9 +1425,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 2634
+ "total_views": 2685
 }
