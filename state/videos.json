@@ -1183,5 +1183,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "10 अगस्त 1979 SLV-3 क्रैश",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-20 16:40",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "सैम बैंकमैन-फ्राइड: 7 दिनों में 26 अरब डॉलर खाक | सच्ची कहानी | अमीरी से गरीबी",
+  "person": "Sam Bankman-Fried",
+  "series": "अमीरी से गरीबी",
+  "episode": 8,
+  "seconds": 583.7,
+  "release": "long-20261220-163912-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50614050647",
+  "video_id": "XjPjXndOD8I",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "26 अरब डॉलर गायब",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-20 16:40",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "सैम बैंकमैन-फ्राइड: 7 दिन में 26 अरब डॉलर गंवाने की कहानी | अमीरी से गरीबी",
+  "person": "Sam Bankman-Fried",
+  "series": "अमीरी से गरीबी",
+  "episode": 8,
+  "seconds": 52.1,
+  "release": "short-20261220-163927-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50614050647",
+  "video_id": "0ymHb9AnNGw",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "7 दिन में शून्य",
+  "stage": "আপলোড হয়েছে"
  }
 ]
