@@ -1221,5 +1221,43 @@
   "voice": "Gemini Charon",
   "hook": "7 दिन में शून्य",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-20 19:43",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "मैनी पैकियाओ: भूखे पेट से 8 बार के वर्ल्ड चैंपियन बनने का सच | Manny Pacquiao Biography",
+  "person": "Manny Pacquiao",
+  "series": "खेल के सितारे",
+  "episode": 5,
+  "seconds": 747.5,
+  "release": "long-20261220-194227-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50631947737",
+  "video_id": "qsJiWqCtBGk",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "जेब में वजन और पहली फाइट",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-20 19:43",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "मैनी पैकियाओ की कहानी: गरीबी से 8 वर्ल्ड चैंपियनशिप का सफर | खेल के सितारे",
+  "person": "Manny Pacquiao",
+  "series": "खेल के सितारे",
+  "episode": 5,
+  "seconds": 84.3,
+  "release": "short-20261220-194243-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/50631947737",
+  "video_id": "oXggocGWF6Q",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "भूखा टीनेजर",
+  "stage": "আপলোড হয়েছে"
  }
 ]
