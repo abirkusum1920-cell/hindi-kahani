@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 03:19",
+ "updated": "2026-12-21 11:27",
  "auto_upload": true,
  "next_run": "2026-12-21 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "12",
-  "views": "2613",
+  "views": "2848",
   "videos": "65"
  },
  "runs": [
@@ -117,8 +117,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979 SLV-3 क्रैश",
    "stage": "আপলোড হয়েছে",
-   "views": 304,
-   "likes": 4,
+   "views": 307,
+   "likes": 6,
    "comments": 1
   },
   {
@@ -360,7 +360,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 35,
+   "views": 37,
    "likes": 0,
    "comments": 1
   },
@@ -941,7 +941,7 @@
    "voice": "Gemini Charon",
    "hook": "रेगिस्तान से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -1473,5 +1473,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 2846
+ "total_views": 2852
 }
