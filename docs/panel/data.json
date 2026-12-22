@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 19:31",
+ "updated": "2026-12-22 19:56",
  "auto_upload": true,
  "next_run": "2026-12-23 16:00",
  "channel": {
@@ -8,7 +8,7 @@
   "handle": "@lifekahanihindi",
   "subscribers": "14",
   "views": "2979",
-  "videos": "72"
+  "videos": "73"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 8,
    "likes": 1,
    "comments": 1
   },
@@ -118,7 +118,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 44,
+   "views": 45,
    "likes": 1,
    "comments": 1
   },
@@ -140,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 30,
+   "views": 28,
    "likes": 2,
    "comments": 1
   },
@@ -1650,5 +1650,5 @@
   "posted": 4,
   "failed": 0
  },
- "total_views": 3012
+ "total_views": 3015
 }
