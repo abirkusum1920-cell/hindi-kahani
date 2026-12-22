@@ -1,16 +1,61 @@
 {
- "updated": "2026-12-22 16:53",
+ "updated": "2026-12-22 19:31",
  "auto_upload": true,
- "next_run": "2026-12-22 19:00",
+ "next_run": "2026-12-23 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "14",
   "views": "2979",
-  "videos": "69"
+  "videos": "72"
  },
  "runs": [
+  {
+   "time": "2026-12-22 19:31",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "मिथुन चक्रवर्ती की अनकही कहानी: नक्सली अतीत से डिस्को डांसर तक | फ़िल्मी सितारे",
+   "person": "Mithun Chakraborty",
+   "series": "फ़िल्मी सितारे",
+   "episode": 5,
+   "seconds": 56.5,
+   "release": "short-20261222-193018-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51070866801",
+   "video_id": "02xE8ZDf3DI",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "फुटपाथ पर रात और संघर्ष",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-22 19:31",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "मिथुन चक्रवर्ती की अनकही कहानी: फुटपाथ से डिस्को डांसर तक का सफर | फ़िल्मी सितारे",
+   "person": "Mithun Chakraborty",
+   "series": "फ़िल्मी सितारे",
+   "episode": 5,
+   "seconds": 671.5,
+   "release": "long-20261222-192925-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51070866801",
+   "video_id": "qhKd2KPw6XU",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "नक्सली अतीत से सुपरस्टार तक",
+   "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-22 16:53",
    "trigger": "নিজে থেকে",
@@ -29,7 +74,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -51,8 +96,8 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 5,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -73,7 +118,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 43,
+   "views": 44,
    "likes": 1,
    "comments": 1
   },
@@ -95,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 30,
    "likes": 2,
    "comments": 1
   },
@@ -985,7 +1030,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 104,
+   "views": 105,
    "likes": 0,
    "comments": 1
   },
@@ -1249,7 +1294,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -1601,9 +1646,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 3001
+ "total_views": 3012
 }
