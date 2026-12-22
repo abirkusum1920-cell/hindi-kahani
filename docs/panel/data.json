@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-22 06:22",
+ "updated": "2026-12-22 16:53",
  "auto_upload": true,
- "next_run": "2026-12-22 16:00",
+ "next_run": "2026-12-22 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "14",
-  "views": "2860",
+  "views": "2979",
   "videos": "69"
  },
  "runs": [
+  {
+   "time": "2026-12-22 16:53",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "बी. रामलिंग राजू और सत्यम घोटाले की सच्ची दास्तान | Hindi Kahani | अमीरी से गरीबी",
+   "person": "B. Ramalinga Raju",
+   "series": "अमीरी से गरीबी",
+   "episode": 9,
+   "seconds": 60.2,
+   "release": "short-20261222-165237-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51035449953",
+   "video_id": "3kZG3a3PR-I",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "7,000 करोड़ का घोटाला",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-22 16:53",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "7,000 करोड़ का घोटाला: बी. रामलिंग राजू और सत्यम के पतन की सच्ची दास्तान | अमीरी से गरीबी",
+   "person": "B. Ramalinga Raju",
+   "series": "अमीरी से गरीबी",
+   "episode": 9,
+   "seconds": 618.7,
+   "release": "long-20261222-165223-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51035449953",
+   "video_id": "OQhzCHuYEGk",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "7,000 करोड़ का घोटाला",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-21 19:44",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 36,
+   "views": 43,
    "likes": 1,
    "comments": 1
   },
@@ -51,8 +95,8 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
-   "likes": 1,
+   "views": 28,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -271,7 +315,7 @@
    "voice": "Gemini Charon",
    "hook": "1967: सिर्फ $500",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 25,
    "likes": 0,
    "comments": 1
   },
@@ -514,7 +558,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 67,
+   "views": 68,
    "likes": 0,
    "comments": 1
   },
@@ -603,7 +647,7 @@
    "voice": "Gemini Charon",
    "hook": "₹2,000 से ₹2 लाख करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -1227,7 +1271,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 64,
+   "views": 66,
    "likes": 0,
    "comments": 1
   },
@@ -1293,7 +1337,7 @@
    "voice": "Gemini Charon",
    "hook": "गरीबी से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -1345,7 +1389,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 10,
+   "views": 12,
    "likes": 2,
    "comments": 1
   },
@@ -1557,9 +1601,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 2979
+ "total_views": 3001
 }
