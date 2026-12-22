@@ -1335,5 +1335,43 @@
   "voice": "Gemini Charon",
   "hook": "गंगा नदी में तैरता छात्र",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-22 16:53",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "7,000 करोड़ का घोटाला: बी. रामलिंग राजू और सत्यम के पतन की सच्ची दास्तान | अमीरी से गरीबी",
+  "person": "B. Ramalinga Raju",
+  "series": "अमीरी से गरीबी",
+  "episode": 9,
+  "seconds": 618.7,
+  "release": "long-20261222-165223-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51035449953",
+  "video_id": "OQhzCHuYEGk",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "7,000 करोड़ का घोटाला",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-22 16:53",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "बी. रामलिंग राजू और सत्यम घोटाले की सच्ची दास्तान | Hindi Kahani | अमीरी से गरीबी",
+  "person": "B. Ramalinga Raju",
+  "series": "अमीरी से गरीबी",
+  "episode": 9,
+  "seconds": 60.2,
+  "release": "short-20261222-165237-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51035449953",
+  "video_id": "3kZG3a3PR-I",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "7,000 करोड़ का घोटाला",
+  "stage": "আপলোড হয়েছে"
  }
 ]
