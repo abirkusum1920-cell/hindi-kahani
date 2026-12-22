@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 19:56",
+ "updated": "2026-12-23 04:53",
  "auto_upload": true,
  "next_run": "2026-12-23 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "14",
-  "views": "2979",
+  "views": "3002",
   "videos": "73"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 35,
    "likes": 0,
    "comments": 1
   },
@@ -52,8 +52,8 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 44,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -74,7 +74,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 12,
    "likes": 1,
    "comments": 1
   },
@@ -118,7 +118,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 45,
+   "views": 51,
    "likes": 1,
    "comments": 1
   },
@@ -140,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 31,
    "likes": 2,
    "comments": 1
   },
@@ -184,7 +184,7 @@
    "voice": "Gemini Charon",
    "hook": "30 अरब डॉलर का साम्राज्य",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 30,
    "likes": 0,
    "comments": 1
   },
@@ -360,7 +360,7 @@
    "voice": "Gemini Charon",
    "hook": "1967: सिर्फ $500",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 29,
    "likes": 0,
    "comments": 1
   },
@@ -1118,7 +1118,7 @@
    "voice": "Gemini Charon",
    "hook": "रेगिस्तान से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -1228,7 +1228,7 @@
    "voice": "Gemini Charon",
    "hook": "बस कंडक्टर से सुपरस्टार",
    "stage": "আপলোড হয়েছে",
-   "views": 614,
+   "views": 615,
    "likes": 7,
    "comments": 1
   },
@@ -1316,7 +1316,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 66,
+   "views": 67,
    "likes": 0,
    "comments": 1
   },
@@ -1434,7 +1434,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
+   "views": 15,
    "likes": 2,
    "comments": 1
   },
@@ -1456,7 +1456,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 55,
+   "views": 56,
    "likes": 3,
    "comments": 1
   },
@@ -1646,9 +1646,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 3015
+ "total_views": 3120
 }
