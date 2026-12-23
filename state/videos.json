@@ -1412,5 +1412,43 @@
   "voice": "Gemini Charon",
   "hook": "फुटपाथ पर रात और संघर्ष",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-23 16:56",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "जॉन पॉल डिजोरिया की कहानी: $700 से अरबों का साम्राज्य | ज़ीरो से अरबपति",
+  "person": "John Paul DeJoria",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 11,
+  "seconds": 674.1,
+  "release": "long-20261223-165450-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51310780911",
+  "video_id": "N8NFiRV6-rI",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "सड़क पर पुरानी कार",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-23 16:56",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "सड़कों पर काटे दिन, $700 से खड़ा किया अरबों का साम्राज्य | John Paul DeJoria | ज़ीरो से अरबपति",
+  "person": "John Paul DeJoria",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 11,
+  "seconds": 69.5,
+  "release": "short-20261223-165503-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51310780911",
+  "video_id": "pD35LdGydVY",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "700 डॉलर का कर्ज",
+  "stage": "আপলোড হয়েছে"
  }
 ]
