@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 04:53",
+ "updated": "2026-12-23 11:50",
  "auto_upload": true,
  "next_run": "2026-12-23 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "14",
-  "views": "3002",
+  "views": "3125",
   "videos": "73"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 35,
+   "views": 40,
    "likes": 0,
    "comments": 1
   },
@@ -52,7 +52,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 44,
+   "views": 47,
    "likes": 1,
    "comments": 1
   },
@@ -96,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
+   "views": 15,
    "likes": 1,
    "comments": 1
   },
@@ -118,7 +118,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 51,
+   "views": 56,
    "likes": 1,
    "comments": 1
   },
@@ -140,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 31,
+   "views": 34,
    "likes": 2,
    "comments": 1
   },
@@ -272,7 +272,7 @@
    "voice": "Gemini Charon",
    "hook": "26 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -449,7 +449,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "29 जुलाई 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -1030,7 +1030,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 105,
+   "views": 106,
    "likes": 0,
    "comments": 1
   },
@@ -1162,7 +1162,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1100 रुपये की सरकारी नौकरी!",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -1294,7 +1294,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -1456,7 +1456,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 56,
+   "views": 57,
    "likes": 3,
    "comments": 1
   },
@@ -1650,5 +1650,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 3120
+ "total_views": 3146
 }
