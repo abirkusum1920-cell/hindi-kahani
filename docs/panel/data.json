@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 11:50",
+ "updated": "2026-12-23 16:56",
  "auto_upload": true,
- "next_run": "2026-12-23 16:00",
+ "next_run": "2026-12-23 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "73"
  },
  "runs": [
+  {
+   "time": "2026-12-23 16:56",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "सड़कों पर काटे दिन, $700 से खड़ा किया अरबों का साम्राज्य | John Paul DeJoria | ज़ीरो से अरबपति",
+   "person": "John Paul DeJoria",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 11,
+   "seconds": 69.5,
+   "release": "short-20261223-165503-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51310780911",
+   "video_id": "pD35LdGydVY",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "700 डॉलर का कर्ज",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-23 16:56",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "जॉन पॉल डिजोरिया की कहानी: $700 से अरबों का साम्राज्य | ज़ीरो से अरबपति",
+   "person": "John Paul DeJoria",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 11,
+   "seconds": 674.1,
+   "release": "long-20261223-165450-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51310780911",
+   "video_id": "N8NFiRV6-rI",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "सड़क पर पुरानी कार",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-22 19:31",
    "trigger": "নিজে থেকে",
@@ -29,8 +73,8 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 40,
-   "likes": 0,
+   "views": 49,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -52,7 +96,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 47,
+   "views": 49,
    "likes": 1,
    "comments": 1
   },
@@ -74,7 +118,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 15,
+   "views": 17,
    "likes": 1,
    "comments": 1
   },
@@ -140,7 +184,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 34,
+   "views": 35,
    "likes": 2,
    "comments": 1
   },
@@ -184,7 +228,7 @@
    "voice": "Gemini Charon",
    "hook": "30 अरब डॉलर का साम्राज्य",
    "stage": "আপলোড হয়েছে",
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "comments": 1
   },
@@ -581,7 +625,7 @@
    "voice": "Gemini Charon",
    "hook": "1895 का वो चमत्कार",
    "stage": "আপলোড হয়েছে",
-   "views": 14,
+   "views": 16,
    "likes": 0,
    "comments": 1
   },
@@ -603,7 +647,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 68,
+   "views": 70,
    "likes": 0,
    "comments": 1
   },
@@ -1646,9 +1690,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 3146
+ "total_views": 3166
 }
