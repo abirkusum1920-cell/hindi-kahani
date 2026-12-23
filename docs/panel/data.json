@@ -1,16 +1,61 @@
 {
- "updated": "2026-12-23 16:56",
+ "updated": "2026-12-23 19:38",
  "auto_upload": true,
- "next_run": "2026-12-23 19:00",
+ "next_run": "2026-12-24 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
-  "subscribers": "14",
+  "subscribers": "15",
   "views": "3125",
-  "videos": "73"
+  "videos": "75"
  },
  "runs": [
+  {
+   "time": "2026-12-23 19:38",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "होमी जे. भाभा की संदिग्‍ध मौत का सच | Homi J Bhabha Mystery | महान वैज्ञानिक",
+   "person": "Homi J. Bhabha",
+   "series": "महान वैज्ञानिक",
+   "episode": 6,
+   "seconds": 74.6,
+   "release": "short-20261223-193752-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51345214854",
+   "video_id": "CG6kxa0QJ9Q",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "रहस्यमय विमान दुर्घटना",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-23 19:38",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "होमी जे. भाभा की रहस्यमयी मौत और परमाणु सपना | Hindi Kahani | महान वैज्ञानिक",
+   "person": "Homi J. Bhabha",
+   "series": "महान वैज्ञानिक",
+   "episode": 6,
+   "seconds": 536.0,
+   "release": "long-20261223-193739-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51345214854",
+   "video_id": "I0TX3GWcMJw",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "रहस्यमयी विमान दुर्घटना",
+   "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-23 16:56",
    "trigger": "নিজে থেকে",
@@ -29,7 +74,7 @@
    "voice": "Gemini Charon",
    "hook": "700 डॉलर का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -73,8 +118,8 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 49,
-   "likes": 2,
+   "views": 55,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -96,7 +141,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 49,
+   "views": 50,
    "likes": 1,
    "comments": 1
   },
@@ -140,7 +185,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 19,
    "likes": 1,
    "comments": 1
   },
@@ -736,7 +781,7 @@
    "voice": "Gemini Charon",
    "hook": "₹2,000 से ₹2 लाख करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
@@ -846,7 +891,7 @@
    "voice": "Gemini Charon",
    "hook": "लंदन, 1971",
    "stage": "আপলোড হয়েছে",
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 1
   },
@@ -934,7 +979,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 32,
+   "views": 33,
    "likes": 1,
    "comments": 1
   },
@@ -1690,9 +1735,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 3166
+ "total_views": 3187
 }
