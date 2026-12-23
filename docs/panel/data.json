@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 19:38",
+ "updated": "2026-12-23 19:40",
  "auto_upload": true,
  "next_run": "2026-12-24 16:00",
  "channel": {
@@ -8,7 +8,7 @@
   "handle": "@lifekahanihindi",
   "subscribers": "15",
   "views": "3125",
-  "videos": "75"
+  "videos": "76"
  },
  "runs": [
   {
@@ -74,7 +74,7 @@
    "voice": "Gemini Charon",
    "hook": "700 डॉलर का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -118,7 +118,7 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 55,
+   "views": 62,
    "likes": 3,
    "comments": 1
   },
@@ -185,7 +185,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 19,
+   "views": 18,
    "likes": 1,
    "comments": 1
   },
@@ -273,7 +273,7 @@
    "voice": "Gemini Charon",
    "hook": "30 अरब डॉलर का साम्राज्य",
    "stage": "আপলোড হয়েছে",
-   "views": 31,
+   "views": 32,
    "likes": 0,
    "comments": 1
   },
@@ -1739,5 +1739,5 @@
   "posted": 4,
   "failed": 0
  },
- "total_views": 3187
+ "total_views": 3189
 }
