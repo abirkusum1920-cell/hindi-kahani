@@ -1489,5 +1489,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "रहस्यमय विमान दुर्घटना",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-24 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "साधारण शुरुआत से अरबपति: धीरूभाई अंबानी की सच्ची कहानी | ज़ीरो से अरबपति",
+  "person": "Dhirubhai Ambani",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 12,
+  "seconds": 643.1,
+  "release": "long-20261224-164846-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51566749326",
+  "video_id": "tvDOgMmZ7bU",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "1982: शेयर बाजार बंद",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-24 16:50",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "300 रुपये की नौकरी से भारत का सबसे बड़ा साम्राज्य | धीरूभाई अंबानी | ज़ीरो से अरबपति",
+  "person": "Dhirubhai Ambani",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 12,
+  "seconds": 35.6,
+  "release": "short-20261224-164918-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51566749326",
+  "video_id": "kha3-Y5Qk04",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "शेयर बाज़ार 3 दिन बंद!",
+  "stage": "আপলোড হয়েছে"
  }
 ]
