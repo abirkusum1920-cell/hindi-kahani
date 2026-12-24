@@ -1,16 +1,60 @@
 {
- "updated": "2026-12-24 11:59",
+ "updated": "2026-12-24 16:50",
  "auto_upload": true,
- "next_run": "2026-12-24 16:00",
+ "next_run": "2026-12-24 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
   "views": "3339",
-  "videos": "77"
+  "videos": "78"
  },
  "runs": [
+  {
+   "time": "2026-12-24 16:50",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "300 रुपये की नौकरी से भारत का सबसे बड़ा साम्राज्य | धीरूभाई अंबानी | ज़ीरो से अरबपति",
+   "person": "Dhirubhai Ambani",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 12,
+   "seconds": 35.6,
+   "release": "short-20261224-164918-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51566749326",
+   "video_id": "kha3-Y5Qk04",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "शेयर बाज़ार 3 दिन बंद!",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-24 16:50",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "साधारण शुरुआत से अरबपति: धीरूभाई अंबानी की सच्ची कहानी | ज़ीरो से अरबपति",
+   "person": "Dhirubhai Ambani",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 12,
+   "seconds": 643.1,
+   "release": "long-20261224-164846-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51566749326",
+   "video_id": "tvDOgMmZ7bU",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "1982: शेयर बाजार बंद",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-23 19:38",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -52,7 +96,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 35,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "सड़क पर पुरानी कार",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 23,
    "likes": 0,
    "comments": 1
   },
@@ -118,8 +162,8 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 92,
-   "likes": 4,
+   "views": 102,
+   "likes": 5,
    "comments": 1
   },
   {
@@ -229,7 +273,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 41,
+   "views": 43,
    "likes": 2,
    "comments": 1
   },
@@ -361,7 +405,7 @@
    "voice": "Gemini Charon",
    "hook": "26 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -626,7 +670,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 38,
+   "views": 39,
    "likes": 0,
    "comments": 1
   },
@@ -1295,7 +1339,7 @@
    "voice": "Gemini Charon",
    "hook": "19.3 अरब डॉलर का सौदा",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -1523,7 +1567,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 16,
+   "views": 19,
    "likes": 2,
    "comments": 1
   },
@@ -1735,9 +1779,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 3366
+ "total_views": 3399
 }
