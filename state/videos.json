@@ -1527,5 +1527,43 @@
   "voice": "Gemini Charon",
   "hook": "शेयर बाज़ार 3 दिन बंद!",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-24 19:41",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Mohammed Siraj Biography in Hindi | गरीबी से टीम इंडिया के स्टार तक | खेल के सितारे",
+  "person": "Mohammed Siraj",
+  "series": "खेल के सितारे",
+  "episode": 6,
+  "seconds": 703.7,
+  "release": "long-20261224-193938-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51595847725",
+  "video_id": "2nAQz91iaPE",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "गाबा का मैदान",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-24 19:41",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Mohammed Siraj Biography: गरीबी से उठकर दुनिया जीतने की कहानी | खेल के सितारे",
+  "person": "Mohammed Siraj",
+  "series": "खेल के सितारे",
+  "episode": 6,
+  "seconds": 86.8,
+  "release": "short-20261224-193959-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51595847725",
+  "video_id": "FR98gDTlrOQ",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "ऑटो ड्राइवर का बेटा",
+  "stage": "আপলোড হয়েছে"
  }
 ]
