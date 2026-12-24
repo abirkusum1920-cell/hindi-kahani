@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 04:50",
+ "updated": "2026-12-24 11:59",
  "auto_upload": true,
  "next_run": "2026-12-24 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
-  "views": "3171",
+  "views": "3339",
   "videos": "77"
  },
  "runs": [
@@ -52,7 +52,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 28,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "सड़क पर पुरानी कार",
    "stage": "আপলোড হয়েছে",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "comments": 1
   },
@@ -118,8 +118,8 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 86,
-   "likes": 3,
+   "views": 92,
+   "likes": 4,
    "comments": 1
   },
   {
@@ -207,7 +207,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 58,
+   "views": 60,
    "likes": 1,
    "comments": 1
   },
@@ -229,7 +229,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 40,
+   "views": 41,
    "likes": 2,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "voice": "Gemini Charon",
    "hook": "26 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -383,7 +383,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979 SLV-3 क्रैश",
    "stage": "আপলোড হয়েছে",
-   "views": 322,
+   "views": 323,
    "likes": 6,
    "comments": 1
   },
@@ -560,7 +560,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "1991: दर्दनाक हादसा",
    "stage": "আপলোড হয়েছে",
-   "views": 30,
+   "views": 32,
    "likes": 0,
    "comments": 1
   },
@@ -648,7 +648,7 @@
    "voice": "Gemini Charon",
    "hook": "वायरलेस की शुरुआत",
    "stage": "আপলোড হয়েছে",
-   "views": 27,
+   "views": 28,
    "likes": 1,
    "comments": 1
   },
@@ -803,7 +803,7 @@
    "voice": "Gemini Charon",
    "hook": "4 मार्च 2014: गिरफ्तारी",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -979,7 +979,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 34,
+   "views": 35,
    "likes": 1,
    "comments": 1
   },
@@ -1119,7 +1119,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर का पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 107,
+   "views": 108,
    "likes": 0,
    "comments": 1
   },
@@ -1383,7 +1383,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -1739,5 +1739,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 3339
+ "total_views": 3366
 }
