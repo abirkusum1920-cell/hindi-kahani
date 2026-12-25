@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 12:06",
+ "updated": "2026-12-25 16:49",
  "auto_upload": true,
- "next_run": "2026-12-25 16:00",
+ "next_run": "2026-12-25 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "81"
  },
  "runs": [
+  {
+   "time": "2026-12-25 16:49",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "बायजू रवींद्रन: 1.75 लाख करोड़ से 0 तक का पूरा सच | Byju's Downfall | अमीरी से गरीबी",
+   "person": "Byju Raveendran",
+   "series": "अमीरी से गरीबी",
+   "episode": 10,
+   "seconds": 70.7,
+   "release": "short-20261225-164838-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51771338451",
+   "video_id": "ZZhPG_ky6TA",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "1.75 लाख करोड़ से शून्य!",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-25 16:49",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Byju Raveendran: 1.75 लाख करोड़ से ₹0 तक के पतन की सच्ची कहानी | अमीरी से गरीबी",
+   "person": "Byju Raveendran",
+   "series": "अमीरी से गरीबी",
+   "episode": 10,
+   "seconds": 622.9,
+   "release": "long-20261225-164812-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51771338451",
+   "video_id": "aRB_yS8NBfk",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "1.75 लाख करोड़ से शून्य",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-24 19:41",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "ऑटो ड्राइवर का बेटा",
    "stage": "আপলোড হয়েছে",
-   "views": 61,
+   "views": 65,
    "likes": 3,
    "comments": 1
   },
@@ -51,7 +95,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +117,7 @@
    "voice": "Gemini Charon",
    "hook": "शेयर बाज़ार 3 दिन बंद!",
    "stage": "আপলোড হয়েছে",
-   "views": 61,
+   "views": 78,
    "likes": 1,
    "comments": 1
   },
@@ -95,7 +139,7 @@
    "voice": "Gemini Charon",
    "hook": "1982: शेयर बाजार बंद",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 29,
    "likes": 1,
    "comments": 1
   },
@@ -117,7 +161,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -140,7 +184,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 39,
+   "views": 41,
    "likes": 0,
    "comments": 1
   },
@@ -162,7 +206,7 @@
    "voice": "Gemini Charon",
    "hook": "700 डॉलर का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "comments": 1
   },
@@ -229,7 +273,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 109,
+   "views": 110,
    "likes": 1,
    "comments": 1
   },
@@ -317,7 +361,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 51,
+   "views": 52,
    "likes": 2,
    "comments": 1
   },
@@ -449,7 +493,7 @@
    "voice": "Gemini Charon",
    "hook": "26 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
@@ -537,7 +581,7 @@
    "voice": "Gemini Charon",
    "hook": "1967: सिर्फ $500",
    "stage": "আপলোড হয়েছে",
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "comments": 1
   },
@@ -913,7 +957,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 89,
+   "views": 91,
    "likes": 1,
    "comments": 1
   },
@@ -1185,7 +1229,7 @@
    "voice": "Gemini Charon",
    "hook": "35 अरब डॉलर की बर्बादी",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -1611,7 +1655,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 19,
+   "views": 20,
    "likes": 2,
    "comments": 1
   },
@@ -1823,9 +1867,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 3633
+ "total_views": 3668
 }
