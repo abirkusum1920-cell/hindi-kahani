@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 19:41",
+ "updated": "2026-12-26 00:23",
  "auto_upload": true,
  "next_run": "2026-12-26 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
-  "views": "3603",
-  "videos": "83"
+  "views": "3681",
+  "videos": "85"
  },
  "runs": [
   {
@@ -29,8 +29,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "सिर पर कर्ज और खाली हाथ",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 8,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "1.75 लाख करोड़ से शून्य",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +117,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "ऑटो ड्राइवर का बेटा",
    "stage": "আপলোড হয়েছে",
-   "views": 68,
+   "views": 72,
    "likes": 3,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 30,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "1982: शेयर बाजार बंद",
    "stage": "আপলোড হয়েছে",
-   "views": 34,
+   "views": 35,
    "likes": 1,
    "comments": 1
   },
@@ -317,7 +317,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 113,
+   "views": 120,
    "likes": 1,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 25,
    "likes": 1,
    "comments": 1
   },
@@ -537,7 +537,7 @@
    "voice": "Gemini Charon",
    "hook": "26 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -1177,7 +1177,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 116,
+   "views": 117,
    "likes": 3,
    "comments": 1
   },
@@ -1853,7 +1853,7 @@
    "voice": "Gemini Charon",
    "hook": "संपत्ति शून्य घोषित | लंदन हाई कोर्ट",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -1911,9 +1911,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 3686
+ "total_views": 3730
 }
