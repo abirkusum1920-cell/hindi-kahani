@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 19:42",
+ "updated": "2026-12-27 03:41",
  "auto_upload": true,
  "next_run": "2026-12-27 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
-  "views": "3774",
-  "videos": "87"
+  "views": "3804",
+  "videos": "89"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "माचिस बेचने वाला लड़का",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 18,
+   "views": 19,
    "likes": 1,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "1.75 लाख करोड़ से शून्य",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -227,7 +227,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 60,
+   "views": 72,
    "likes": 0,
    "comments": 1
   },
@@ -249,7 +249,7 @@
    "voice": "Gemini Charon",
    "hook": "शेयर बाज़ार 3 दिन बंद!",
    "stage": "আপলোড হয়েছে",
-   "views": 100,
+   "views": 103,
    "likes": 2,
    "comments": 1
   },
@@ -271,7 +271,7 @@
    "voice": "Gemini Charon",
    "hook": "1982: शेयर बाजार बंद",
    "stage": "আপলোড হয়েছে",
-   "views": 38,
+   "views": 40,
    "likes": 1,
    "comments": 1
   },
@@ -293,7 +293,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -316,7 +316,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 45,
+   "views": 48,
    "likes": 0,
    "comments": 1
   },
@@ -405,7 +405,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 126,
+   "views": 145,
    "likes": 1,
    "comments": 1
   },
@@ -890,7 +890,7 @@
    "voice": "Gemini Charon",
    "hook": "मई 1996: खौफनाक रात",
    "stage": "আপলোড হয়েছে",
-   "views": 39,
+   "views": 40,
    "likes": 0,
    "comments": 1
   },
@@ -978,7 +978,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -1787,7 +1787,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 21,
+   "views": 22,
    "likes": 2,
    "comments": 1
   },
@@ -1999,9 +1999,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 3816
+ "total_views": 3870
 }
