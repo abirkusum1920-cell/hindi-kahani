@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26 16:43",
+ "updated": "2026-12-26 19:04",
  "auto_upload": true,
- "next_run": "2026-12-26 19:00",
+ "next_run": "2026-12-27 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
   "views": "3774",
-  "videos": "85"
+  "videos": "87"
  },
  "runs": [
   {
@@ -183,7 +183,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 53,
+   "views": 60,
    "likes": 0,
    "comments": 1
   },
@@ -205,7 +205,7 @@
    "voice": "Gemini Charon",
    "hook": "शेयर बाज़ार 3 दिन बंद!",
    "stage": "আপলোড হয়েছে",
-   "views": 94,
+   "views": 100,
    "likes": 2,
    "comments": 1
   },
@@ -1959,5 +1959,5 @@
   "posted": 2,
   "failed": 0
  },
- "total_views": 3803
+ "total_views": 3816
 }
