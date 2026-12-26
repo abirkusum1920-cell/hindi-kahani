@@ -1679,5 +1679,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "माचिस बेचने वाला लड़का",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-26 19:42",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Alan Turing Story in Hindi | एलन ट्यूरिंग की कहानी | महान वैज्ञानिक",
+  "person": "Alan Turing",
+  "series": "महान वैज्ञानिक",
+  "episode": 7,
+  "seconds": 722.1,
+  "release": "long-20261226-194108-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51955147188",
+  "video_id": "rOb-jIodNHw",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "करोड़ों लोगों की जान",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-26 19:42",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "एलन ट्यूरिंग की कहानी | Alan Turing Biography in Hindi | महान वैज्ञानिक",
+  "person": "Alan Turing",
+  "series": "महान वैज्ञानिक",
+  "episode": 7,
+  "seconds": 71.6,
+  "release": "short-20261226-194135-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51955147188",
+  "video_id": "ilidnoUYYQE",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "करोड़ों लोगों की जान बचाई!",
+  "stage": "আপলোড হয়েছে"
  }
 ]
