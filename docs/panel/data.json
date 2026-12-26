@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26 11:50",
+ "updated": "2026-12-26 16:43",
  "auto_upload": true,
- "next_run": "2026-12-26 16:00",
+ "next_run": "2026-12-26 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "85"
  },
  "runs": [
+  {
+   "time": "2026-12-26 16:43",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "साइकिल पर माचिस बेचने वाले से IKEA का मालिक! Ingvar Kamprad Success Story | ज़ीरो से अरबपति",
+   "person": "Ingvar Kamprad",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 13,
+   "seconds": 77.3,
+   "release": "short-20261226-164214-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51935416065",
+   "video_id": "gI5218hDtNA",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "माचिस बेचने वाला लड़का",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-26 16:43",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Ingvar Kamprad Story: माचिस बेचने वाले ने बनाया IKEA साम्राज्य | ज़ीरो से अरबपति",
+   "person": "Ingvar Kamprad",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 13,
+   "seconds": 703.7,
+   "release": "long-20261226-164148-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/51935416065",
+   "video_id": "rxLSM4Zgs2M",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "40 अरब डॉलर की सादगी",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-25 19:41",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "सिर पर कर्ज और खाली हाथ",
    "stage": "আপলোড হয়েছে",
-   "views": 10,
+   "views": 11,
    "likes": 1,
    "comments": 1
   },
@@ -51,7 +95,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +183,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 43,
+   "views": 53,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +205,7 @@
    "voice": "Gemini Charon",
    "hook": "शेयर बाज़ार 3 दिन बंद!",
    "stage": "আপলোড হয়েছে",
-   "views": 92,
+   "views": 94,
    "likes": 2,
    "comments": 1
   },
@@ -183,7 +227,7 @@
    "voice": "Gemini Charon",
    "hook": "1982: शेयर बाजार बंद",
    "stage": "আপলোড হয়েছে",
-   "views": 37,
+   "views": 38,
    "likes": 1,
    "comments": 1
   },
@@ -272,7 +316,7 @@
    "voice": "Gemini Charon",
    "hook": "सड़क पर पुरानी कार",
    "stage": "আপলোড হয়েছে",
-   "views": 33,
+   "views": 35,
    "likes": 0,
    "comments": 1
   },
@@ -317,7 +361,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 125,
+   "views": 126,
    "likes": 1,
    "comments": 1
   },
@@ -1383,7 +1427,7 @@
    "voice": "Gemini Charon",
    "hook": "रेगिस्तान से अरबपति तक",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -1699,7 +1743,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 21,
    "likes": 2,
    "comments": 1
   },
@@ -1911,9 +1955,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 3783
+ "total_views": 3803
 }
