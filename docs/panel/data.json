@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27 11:39",
+ "updated": "2026-12-27 17:00",
  "auto_upload": true,
- "next_run": "2026-12-27 16:00",
+ "next_run": "2026-12-27 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,51 @@
   "videos": "89"
  },
  "runs": [
+  {
+   "time": "2026-12-27 17:00",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "36 हज़ार करोड़ से सीधे जेल: एलिज़ाबेथ होम्स | Elizabeth Holmes Story | अमीरी से गरीबी",
+   "person": "Elizabeth Holmes",
+   "series": "अमीरी से गरीबी",
+   "episode": 11,
+   "seconds": 65.6,
+   "release": "short-20261227-165914-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52095690896",
+   "video_id": "y_P3RPE4t6I",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "$4.5 बिलियन से $0",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-27 17:00",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "एलिज़ाबेथ होम्स की कहानी: 9 अरब डॉलर का सबसे बड़ा फ्रॉड | अमीरी से गरीबी",
+   "person": "Elizabeth Holmes",
+   "series": "अमीरी से गरीबी",
+   "episode": 11,
+   "seconds": 706.5,
+   "release": "long-20261227-165852-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52095690896",
+   "video_id": "INaap1LXSeQ",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "9 अरब डॉलर वैल्यूएशन",
+   "voice_warn": "দৃশ্য 58: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-26 19:42",
    "trigger": "নিজে থেকে",
@@ -29,7 +74,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -227,7 +272,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 73,
+   "views": 74,
    "likes": 0,
    "comments": 1
   },
@@ -405,7 +450,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 149,
+   "views": 153,
    "likes": 1,
    "comments": 1
   },
@@ -1243,7 +1288,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 43,
+   "views": 44,
    "likes": 1,
    "comments": 1
   },
@@ -1669,7 +1714,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 67,
+   "views": 68,
    "likes": 0,
    "comments": 1
   },
@@ -1999,9 +2044,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 3885
+ "total_views": 3893
 }
