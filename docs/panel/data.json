@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 03:41",
+ "updated": "2026-12-27 11:39",
  "auto_upload": true,
  "next_run": "2026-12-27 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
-  "views": "3804",
+  "views": "3871",
   "videos": "89"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "40 अरब डॉलर की सादगी",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -227,7 +227,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 72,
+   "views": 73,
    "likes": 0,
    "comments": 1
   },
@@ -338,7 +338,7 @@
    "voice": "Gemini Charon",
    "hook": "700 डॉलर का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comments": 1
   },
@@ -405,7 +405,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 145,
+   "views": 149,
    "likes": 1,
    "comments": 1
   },
@@ -1089,7 +1089,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 91,
+   "views": 92,
    "likes": 1,
    "comments": 1
   },
@@ -1265,7 +1265,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 117,
+   "views": 118,
    "likes": 3,
    "comments": 1
   },
@@ -1787,7 +1787,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 24,
    "likes": 2,
    "comments": 1
   },
@@ -2003,5 +2003,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 3870
+ "total_views": 3885
 }
