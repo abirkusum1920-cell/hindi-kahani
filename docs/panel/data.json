@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 19:14",
+ "updated": "2026-12-27 19:53",
  "auto_upload": true,
  "next_run": "2026-12-28 16:00",
  "channel": {
@@ -11,6 +11,50 @@
   "videos": "91"
  },
  "runs": [
+  {
+   "time": "2026-12-27 19:53",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "Neeraj Chopra Biography in Hindi | वजन घटाने से ओलंपिक गोल्ड तक | खेल के सितारे",
+   "person": "Neeraj Chopra",
+   "series": "खेल के सितारे",
+   "episode": 7,
+   "seconds": 82.8,
+   "release": "short-20261227-195253-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52116396673",
+   "video_id": "a69QEQtTc1I",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "80 किलो वजन",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-27 19:53",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Neeraj Chopra Story: 80 किलो वजन से ओलंपिक गोल्ड तक का सफर | खेल के सितारे",
+   "person": "Neeraj Chopra",
+   "series": "खेल के सितारे",
+   "episode": 7,
+   "seconds": 462.3,
+   "release": "long-20261227-195231-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52116396673",
+   "video_id": "w6BgcVO62Es",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "80 किलोग्राम वजन से ओलंपिक तक",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-27 17:00",
    "trigger": "নিজে থেকে",
@@ -74,7 +118,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -140,7 +184,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "40 अरब डॉलर की सादगी",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -184,7 +228,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 19,
    "likes": 1,
    "comments": 1
   },
@@ -361,7 +405,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 49,
+   "views": 48,
    "likes": 0,
    "comments": 1
   },
@@ -450,7 +494,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 155,
+   "views": 153,
    "likes": 1,
    "comments": 1
   },
@@ -847,7 +891,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "29 जुलाई 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 1
   },
@@ -1964,7 +2008,7 @@
    "voice": "Gemini Charon",
    "hook": "42 अरब डॉलर से शून्य!",
    "stage": "আপলোড হয়েছে",
-   "views": 26,
+   "views": 27,
    "likes": 1,
    "comments": 1
   },
@@ -2044,9 +2088,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 3899
+ "total_views": 3902
 }
