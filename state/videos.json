@@ -1756,5 +1756,43 @@
   "voice": "Gemini Charon",
   "hook": "$4.5 बिलियन से $0",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-27 19:53",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Neeraj Chopra Story: 80 किलो वजन से ओलंपिक गोल्ड तक का सफर | खेल के सितारे",
+  "person": "Neeraj Chopra",
+  "series": "खेल के सितारे",
+  "episode": 7,
+  "seconds": 462.3,
+  "release": "long-20261227-195231-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52116396673",
+  "video_id": "w6BgcVO62Es",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "80 किलोग्राम वजन से ओलंपिक तक",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-27 19:53",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "Neeraj Chopra Biography in Hindi | वजन घटाने से ओलंपिक गोल्ड तक | खेल के सितारे",
+  "person": "Neeraj Chopra",
+  "series": "खेल के सितारे",
+  "episode": 7,
+  "seconds": 82.8,
+  "release": "short-20261227-195253-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52116396673",
+  "video_id": "a69QEQtTc1I",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "80 किलो वजन",
+  "stage": "আপলোড হয়েছে"
  }
 ]
