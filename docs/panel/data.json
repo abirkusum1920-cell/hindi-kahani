@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27 17:00",
+ "updated": "2026-12-27 19:14",
  "auto_upload": true,
- "next_run": "2026-12-27 19:00",
+ "next_run": "2026-12-28 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
   "views": "3871",
-  "videos": "89"
+  "videos": "91"
  },
  "runs": [
   {
@@ -140,7 +140,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "40 अरब डॉलर की सादगी",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -184,7 +184,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 19,
+   "views": 20,
    "likes": 1,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 48,
+   "views": 49,
    "likes": 0,
    "comments": 1
   },
@@ -450,7 +450,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 153,
+   "views": 155,
    "likes": 1,
    "comments": 1
   },
@@ -2048,5 +2048,5 @@
   "posted": 2,
   "failed": 0
  },
- "total_views": 3893
+ "total_views": 3899
 }
