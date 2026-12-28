@@ -1,16 +1,61 @@
 {
- "updated": "2026-12-28 17:03",
+ "updated": "2026-12-28 19:41",
  "auto_upload": true,
- "next_run": "2026-12-28 19:00",
+ "next_run": "2026-12-29 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
   "views": "3945",
-  "videos": "93"
+  "videos": "96"
  },
  "runs": [
+  {
+   "time": "2026-12-28 19:41",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "चर्चिल के साये से निकले क्लेमेंट एटली | महान नेता",
+   "person": "Clement Attlee",
+   "series": "महान नेता",
+   "episode": 4,
+   "seconds": 78.6,
+   "release": "short-20261228-194017-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52306001787",
+   "video_id": "FOnKxP-pbaI",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "चर्चिल को हराया",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-28 19:41",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "क्लेमेंट एटली: चर्चिल को हराने वाले शांत नेता की गाथा | महान नेता",
+   "person": "Clement Attlee",
+   "series": "महान नेता",
+   "episode": 4,
+   "seconds": 705.2,
+   "release": "long-20261228-193950-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52306001787",
+   "video_id": "m-kT4wK-Y3A",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "चर्चिल को हराने वाला शांत नेता",
+   "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-28 17:03",
    "trigger": "নিজে থেকে",
@@ -29,8 +74,8 @@
    "voice": "Gemini Charon",
    "hook": "अनाथ से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 3,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -51,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "गुप्त शांति वार्ता और हमला",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "80 किलोग्राम वजन से ओलंपिक तक",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -140,7 +185,7 @@
    "hook": "9 अरब डॉलर वैल्यूएशन",
    "voice_warn": "দৃশ্য 58: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -538,7 +583,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 165,
+   "views": 166,
    "likes": 1,
    "comments": 1
   },
@@ -2132,9 +2177,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 3958
+ "total_views": 3966
 }
