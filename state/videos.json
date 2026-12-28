@@ -1794,5 +1794,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "80 किलो वजन",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-28 17:03",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "रोमन अब्रामोविच: अनाथ बचपन से चेल्सी के मालिक बनने तक की सच्ची कहानी | ज़ीरो से अरबपति",
+  "person": "Roman Abramovich",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 14,
+  "seconds": 627.9,
+  "release": "long-20261228-170156-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52276946934",
+  "video_id": "VzEEbrf7nm8",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "गुप्त शांति वार्ता और हमला",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-28 17:03",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "रोमन अब्रामोविच: खिलौने बेचने से चेल्सी फुटबॉल क्लब के मालिक तक की कहानी | ज़ीरो से अरबपति",
+  "person": "Roman Abramovich",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 14,
+  "seconds": 66.9,
+  "release": "short-20261228-170228-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52276946934",
+  "video_id": "h7mSw1mNVXk",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "अनाथ से अरबपति",
+  "stage": "আপলোড হয়েছে"
  }
 ]
