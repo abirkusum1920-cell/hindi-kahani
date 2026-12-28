@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 04:02",
+ "updated": "2026-12-28 12:35",
  "auto_upload": true,
  "next_run": "2026-12-28 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
-  "views": "3897",
+  "views": "3945",
   "videos": "93"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "80 किलो वजन",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "Gemini Charon",
    "hook": "80 किलोग्राम वजन से ओलंपिक तक",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -118,7 +118,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
@@ -427,7 +427,7 @@
    "voice": "Gemini Charon",
    "hook": "700 डॉलर का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 1
   },
@@ -494,7 +494,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 160,
+   "views": 163,
    "likes": 1,
    "comments": 1
   },
@@ -1332,7 +1332,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 45,
+   "views": 46,
    "likes": 1,
    "comments": 1
   },
@@ -2092,5 +2092,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 3942
+ "total_views": 3952
 }
