@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 19:41",
+ "updated": "2026-12-29 04:18",
  "auto_upload": true,
  "next_run": "2026-12-29 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
-  "views": "3945",
-  "videos": "96"
+  "views": "3958",
+  "videos": "97"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "चर्चिल को हराया",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -52,7 +52,7 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -74,7 +74,7 @@
    "voice": "Gemini Charon",
    "hook": "अनाथ से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 1,
    "comments": 1
   },
@@ -207,8 +207,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
-   "likes": 0,
+   "views": 20,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -317,7 +317,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 27,
    "likes": 1,
    "comments": 1
   },
@@ -405,7 +405,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 78,
+   "views": 79,
    "likes": 0,
    "comments": 1
   },
@@ -471,7 +471,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -494,7 +494,7 @@
    "hook": "रहस्यमयी विमान दुर्घटना",
    "voice_warn": "দৃশ্য 4: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.3)",
    "stage": "আপলোড হয়েছে",
-   "views": 49,
+   "views": 51,
    "likes": 0,
    "comments": 1
   },
@@ -583,7 +583,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 166,
+   "views": 167,
    "likes": 1,
    "comments": 1
   },
@@ -671,7 +671,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 52,
+   "views": 56,
    "likes": 2,
    "comments": 1
   },
@@ -1987,7 +1987,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 58,
+   "views": 59,
    "likes": 3,
    "comments": 1
   },
@@ -2177,9 +2177,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 3966
+ "total_views": 3997
 }
