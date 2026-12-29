@@ -1910,5 +1910,43 @@
   "voice": "Gemini Charon",
   "hook": "1,000 करोड़ का नुकसान",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-29 19:37",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "रॉबर्ट डौनी जूनियर: नशे और जेल से हॉलीवुड के सुपरस्टार बनने की कहानी | फ़िल्मी सितारे",
+  "person": "Robert Downey Jr.",
+  "series": "फ़िल्मी सितारे",
+  "episode": 7,
+  "seconds": 562.7,
+  "release": "long-20261229-193550-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52531879086",
+  "video_id": "R5fGj7M6Hyg",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "6 साल की उम्र में लत",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-29 19:37",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "रॉबर्ट डौनी जूनियर की कहानी: जेल से हॉलीवुड के सुपरस्टार तक | फ़िल्मी सितारे",
+  "person": "Robert Downey Jr.",
+  "series": "फ़िल्मी सितारे",
+  "episode": 7,
+  "seconds": 84.3,
+  "release": "short-20261229-193617-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52531879086",
+  "video_id": "UlF-zXQ56Hw",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "सिनेमा का सबसे बड़ा पतन",
+  "stage": "আপলোড হয়েছে"
  }
 ]
