@@ -1,16 +1,61 @@
 {
- "updated": "2026-12-29 12:59",
+ "updated": "2026-12-29 16:53",
  "auto_upload": true,
- "next_run": "2026-12-29 16:00",
+ "next_run": "2026-12-29 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "16",
   "views": "4000",
-  "videos": "97"
+  "videos": "98"
  },
  "runs": [
+  {
+   "time": "2026-12-29 16:53",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "विजयपत सिंघानिया: 1,000 करोड़ के मालिक कैसे पहुंचे किराये के घर? | अमीरी से गरीबी",
+   "person": "Vijaypat Singhania",
+   "series": "अमीरी से गरीबी",
+   "episode": 12,
+   "seconds": 66.7,
+   "release": "short-20261229-165226-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52502139868",
+   "video_id": "ayqBhq3rd4A",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "1,000 करोड़ का नुकसान",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-29 16:53",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "अरबपति से किराए के घर तक: विजयपत सिंघानिया और रेमंड की सच्ची कहानी | अमीरी से गरीबी",
+   "person": "Vijaypat Singhania",
+   "series": "अमीरी से गरीबी",
+   "episode": 12,
+   "seconds": 722.1,
+   "release": "long-20261229-165213-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52502139868",
+   "video_id": "UlRZIp8UB5Q",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "अरबपति से किराएदार",
+   "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-28 19:41",
    "trigger": "নিজে থেকে",
@@ -52,7 +97,7 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 18,
+   "views": 34,
    "likes": 0,
    "comments": 1
   },
@@ -118,7 +163,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "80 किलो वजन",
    "stage": "আপলোড হয়েছে",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 1
   },
@@ -471,7 +516,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -825,7 +870,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979 SLV-3 क्रैश",
    "stage": "আপলোড হয়েছে",
-   "views": 328,
+   "views": 329,
    "likes": 6,
    "comments": 1
   },
@@ -2177,9 +2222,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 4014
+ "total_views": 4033
 }
