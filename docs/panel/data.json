@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29 19:37",
+ "updated": "2026-12-30 01:44",
  "auto_upload": true,
  "next_run": "2026-12-30 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
-  "subscribers": "17",
-  "views": "4000",
-  "videos": "99"
+  "subscribers": "18",
+  "views": "4034",
+  "videos": "101"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "सिनेमा का सबसे बड़ा पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "Gemini Charon",
    "hook": "6 साल की उम्र में लत",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -73,7 +73,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 42,
    "likes": 0,
    "comments": 1
   },
@@ -96,8 +96,8 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
-   "likes": 0,
+   "views": 8,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -118,7 +118,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "चर्चिल को हराया",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -141,7 +141,7 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 34,
+   "views": 103,
    "likes": 0,
    "comments": 1
   },
@@ -163,7 +163,7 @@
    "voice": "Gemini Charon",
    "hook": "अनाथ से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 2,
    "likes": 1,
    "comments": 1
   },
@@ -185,7 +185,7 @@
    "voice": "Gemini Charon",
    "hook": "गुप्त शांति वार्ता और हमला",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -296,7 +296,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान बचाई!",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 23,
    "likes": 1,
    "comments": 1
   },
@@ -318,7 +318,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -560,7 +560,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 10,
    "likes": 0,
    "comments": 1
   },
@@ -672,7 +672,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 167,
+   "views": 168,
    "likes": 1,
    "comments": 1
   },
@@ -738,7 +738,7 @@
    "voice": "Gemini Charon",
    "hook": "गंगा नदी में तैरता छात्र",
    "stage": "আপলোড হয়েছে",
-   "views": 62,
+   "views": 63,
    "likes": 1,
    "comments": 1
   },
@@ -826,7 +826,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "भूखा टीनेजर",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 12,
    "likes": 1,
    "comments": 1
   },
@@ -848,7 +848,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "जेब में वजन और पहली फाइट",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -1223,7 +1223,7 @@
    "voice": "Gemini Charon",
    "hook": "उधार राशन से 80 Billion $",
    "stage": "আপলোড হয়েছে",
-   "views": 70,
+   "views": 71,
    "likes": 0,
    "comments": 1
   },
@@ -1245,7 +1245,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 1
   },
@@ -1356,7 +1356,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 92,
+   "views": 93,
    "likes": 1,
    "comments": 1
   },
@@ -1510,7 +1510,7 @@
    "voice": "Gemini Charon",
    "hook": "$6 Billion की दौलत",
    "stage": "আপলোড হয়েছে",
-   "views": 46,
+   "views": 48,
    "likes": 1,
    "comments": 1
   },
@@ -1936,7 +1936,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 68,
+   "views": 69,
    "likes": 0,
    "comments": 1
   },
@@ -2076,7 +2076,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 59,
+   "views": 62,
    "likes": 3,
    "comments": 1
   },
@@ -2266,9 +2266,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 4035
+ "total_views": 4180
 }
