@@ -1948,5 +1948,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "सिनेमा का सबसे बड़ा पतन",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-30 16:49",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "फ़्राँस्वा पिनॉल्ट: स्कूल ड्रॉपआउट जिसने 3 अरब डॉलर में गुच्ची खरीदा | ज़ीरो से अरबपति",
+  "person": "François Pinault",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 15,
+  "seconds": 622.4,
+  "release": "long-20261230-164758-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52731959766",
+  "video_id": "6abPIlFYyXY",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "3 अरब डॉलर का दांव",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-30 16:49",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "स्कूल ड्रॉपआउट से फैशन किंग: फ़्राँस्वा पिनॉल्ट की सच्ची कहानी | ज़ीरो से अरबपति",
+  "person": "François Pinault",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 15,
+  "seconds": 59.2,
+  "release": "short-20261230-164849-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52731959766",
+  "video_id": "YRugi_ymXak",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "स्कूल ड्रॉपआउट से फैशन किंग",
+  "stage": "আপলোড হয়েছে"
  }
 ]
