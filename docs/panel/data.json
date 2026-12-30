@@ -1,16 +1,61 @@
 {
- "updated": "2026-12-30 16:49",
+ "updated": "2026-12-30 20:00",
  "auto_upload": true,
- "next_run": "2026-12-30 19:00",
+ "next_run": "2026-12-31 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
   "views": "4270",
-  "videos": "101"
+  "videos": "103"
  },
  "runs": [
+  {
+   "time": "2026-12-30 20:00",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "सुब्रह्मण्यम चंद्रशेखर की कहानी - 53 साल बाद मिला नोबेल | महान वैज्ञानिक",
+   "person": "Subrahmanyan Chandrasekhar",
+   "series": "महान वैज्ञानिक",
+   "episode": 8,
+   "seconds": 77.8,
+   "release": "short-20261230-195905-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52760926736",
+   "video_id": "T6Oy-KPzLtc",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "19 साल की उम्र",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-30 20:00",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "सुब्रह्मण्यम चंद्रशेखर की कहानी: अपमान से नोबेल तक का सफर | महान वैज्ञानिक",
+   "person": "Subrahmanyan Chandrasekhar",
+   "series": "महान वैज्ञानिक",
+   "episode": 8,
+   "seconds": 1237.7,
+   "release": "long-20261230-195746-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52760926736",
+   "video_id": "F0GDNW0rDXc",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "53 साल का इंतज़ार",
+   "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-30 16:49",
    "trigger": "নিজে থেকে",
@@ -73,7 +118,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "सिनेमा का सबसे बड़ा पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "comments": 1
   },
@@ -117,8 +162,8 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 57,
-   "likes": 1,
+   "views": 67,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -140,8 +185,8 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 126,
-   "likes": 2,
+   "views": 214,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -185,8 +230,8 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 222,
-   "likes": 0,
+   "views": 256,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -870,7 +915,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "भूखा टीनेजर",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 18,
    "likes": 1,
    "comments": 1
   },
@@ -2310,9 +2355,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 4517
+ "total_views": 4651
 }
