@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30 12:25",
+ "updated": "2026-12-30 16:49",
  "auto_upload": true,
- "next_run": "2026-12-30 16:00",
+ "next_run": "2026-12-30 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "101"
  },
  "runs": [
+  {
+   "time": "2026-12-30 16:49",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "स्कूल ड्रॉपआउट से फैशन किंग: फ़्राँस्वा पिनॉल्ट की सच्ची कहानी | ज़ीरो से अरबपति",
+   "person": "François Pinault",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 15,
+   "seconds": 59.2,
+   "release": "short-20261230-164849-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52731959766",
+   "video_id": "YRugi_ymXak",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "स्कूल ड्रॉपआउट से फैशन किंग",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-30 16:49",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "फ़्राँस्वा पिनॉल्ट: स्कूल ड्रॉपआउट जिसने 3 अरब डॉलर में गुच्ची खरीदा | ज़ीरो से अरबपति",
+   "person": "François Pinault",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 15,
+   "seconds": 622.4,
+   "release": "long-20261230-164758-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52731959766",
+   "video_id": "6abPIlFYyXY",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "3 अरब डॉलर का दांव",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-29 19:37",
    "trigger": "নিজে থেকে",
@@ -29,7 +73,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "सिनेमा का सबसे बड़ा पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 8,
    "likes": 1,
    "comments": 1
   },
@@ -73,7 +117,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 53,
+   "views": 57,
    "likes": 1,
    "comments": 1
   },
@@ -96,7 +140,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 47,
+   "views": 126,
    "likes": 2,
    "comments": 1
   },
@@ -141,7 +185,7 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 185,
+   "views": 222,
    "likes": 0,
    "comments": 1
   },
@@ -185,7 +229,7 @@
    "voice": "Gemini Charon",
    "hook": "गुप्त शांति वार्ता और हमला",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -207,7 +251,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "80 किलो वजन",
    "stage": "আপলোড হয়েছে",
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "comments": 1
   },
@@ -892,7 +936,7 @@
    "voice": "Gemini Charon",
    "hook": "26 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 1
   },
@@ -1936,7 +1980,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "27 साल की कैद",
    "stage": "আপলোড হয়েছে",
-   "views": 69,
+   "views": 70,
    "likes": 0,
    "comments": 1
   },
@@ -2076,7 +2120,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 66,
+   "views": 67,
    "likes": 3,
    "comments": 1
   },
@@ -2266,9 +2310,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 4391
+ "total_views": 4517
 }
