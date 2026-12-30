@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 20:00",
+ "updated": "2026-12-31 01:16",
  "auto_upload": true,
  "next_run": "2026-12-31 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
-  "views": "4270",
-  "videos": "103"
+  "views": "4575",
+  "videos": "105"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "19 साल की उम्र",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "3 अरब डॉलर का दांव",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -162,7 +162,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 67,
+   "views": 83,
    "likes": 2,
    "comments": 1
   },
@@ -185,7 +185,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 214,
+   "views": 373,
    "likes": 3,
    "comments": 1
   },
@@ -230,8 +230,8 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 256,
-   "likes": 1,
+   "views": 343,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -495,7 +495,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 27,
+   "views": 28,
    "likes": 1,
    "comments": 1
   },
@@ -583,7 +583,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 79,
+   "views": 80,
    "likes": 0,
    "comments": 1
   },
@@ -783,7 +783,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -849,7 +849,7 @@
    "voice": "Gemini Charon",
    "hook": "नैतिक जिम्मेदारी और इस्तीफा",
    "stage": "আপলোড হয়েছে",
-   "views": 59,
+   "views": 60,
    "likes": 2,
    "comments": 1
   },
@@ -1489,7 +1489,7 @@
    "voice": "Gemini Charon",
    "hook": "500 का नोट और लोन?",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -1533,7 +1533,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 43,
+   "views": 45,
    "likes": 0,
    "comments": 1
   },
@@ -2165,7 +2165,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 67,
+   "views": 68,
    "likes": 3,
    "comments": 1
   },
@@ -2355,9 +2355,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 4651
+ "total_views": 4927
 }
