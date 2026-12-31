@@ -2063,5 +2063,43 @@
   "voice": "Gemini Charon",
   "hook": "1500 रुपये और तांगा",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-31 19:32",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "Cristiano Ronaldo Life Story in Hindi | क्रिस्टियानो रोनाल्डो बायोग्राफ़ी | खेल के सितारे",
+  "person": "Cristiano Ronaldo",
+  "series": "खेल के सितारे",
+  "episode": 8,
+  "seconds": 702.4,
+  "release": "long-20261231-193012-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52974052255",
+  "video_id": "Uidqd8J8Txo",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "धड़कता दिल और डॉक्टर की चेतावनी",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-31 19:32",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "क्रिस्टियानो रोनाल्डो: गरीबी और दिल की बीमारी हराकर बने 900 गोल के बादशाह | खेल के सितारे",
+  "person": "Cristiano Ronaldo",
+  "series": "खेल के सितारे",
+  "episode": 8,
+  "seconds": 70.4,
+  "release": "short-20261231-193104-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52974052255",
+  "video_id": "xy66FArUG_E",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "15 साल की उम्र और ख़तरा",
+  "stage": "আপলোড হয়েছে"
  }
 ]
