@@ -2025,5 +2025,43 @@
   "voice": "ব্যাকআপ: Microsoft Madhur",
   "hook": "19 साल की उम्र",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-31 16:36",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "MDH के धर्मपाल गुलाटी: तांगे वाले से 21 करोड़ वेतन वाले मसाला सम्राट | ज़ीरो से अरबपति",
+  "person": "Dharampal Gulati",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 16,
+  "seconds": 627.0,
+  "release": "long-20261231-163542-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52949013327",
+  "video_id": "BZ19mBmY6mo",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "94 की उम्र में सबसे बड़ी सैलरी",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2026-12-31 16:36",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "तांगेवाले से मसाला सम्राट: धर्मपाल गुलाटी की कहानी | MDH | ज़ीरो से अरबपति",
+  "person": "Dharampal Gulati",
+  "series": "ज़ीरो से अरबपति",
+  "episode": 16,
+  "seconds": 59.0,
+  "release": "short-20261231-163552-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52949013327",
+  "video_id": "E9PSIqt56V4",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "Gemini Charon",
+  "hook": "1500 रुपये और तांगा",
+  "stage": "আপলোড হয়েছে"
  }
 ]
