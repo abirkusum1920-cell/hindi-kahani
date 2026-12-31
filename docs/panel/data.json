@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 16:36",
+ "updated": "2026-12-31 19:32",
  "auto_upload": true,
- "next_run": "2026-12-31 19:00",
+ "next_run": "2027-01-01 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "105"
  },
  "runs": [
+  {
+   "time": "2026-12-31 19:32",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "क्रिस्टियानो रोनाल्डो: गरीबी और दिल की बीमारी हराकर बने 900 गोल के बादशाह | खेल के सितारे",
+   "person": "Cristiano Ronaldo",
+   "series": "खेल के सितारे",
+   "episode": 8,
+   "seconds": 70.4,
+   "release": "short-20261231-193104-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52974052255",
+   "video_id": "xy66FArUG_E",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "15 साल की उम्र और ख़तरा",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-31 19:32",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "Cristiano Ronaldo Life Story in Hindi | क्रिस्टियानो रोनाल्डो बायोग्राफ़ी | खेल के सितारे",
+   "person": "Cristiano Ronaldo",
+   "series": "खेल के सितारे",
+   "episode": 8,
+   "seconds": 702.4,
+   "release": "long-20261231-193012-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52974052255",
+   "video_id": "Uidqd8J8Txo",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "धड़कता दिल और डॉक्टर की चेतावनी",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-31 16:36",
    "trigger": "নিজে থেকে",
@@ -51,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -140,7 +184,7 @@
    "voice": "Gemini Charon",
    "hook": "3 अरब डॉलर का दांव",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -206,7 +250,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 100,
+   "views": 104,
    "likes": 2,
    "comments": 1
   },
@@ -229,7 +273,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 556,
+   "views": 575,
    "likes": 4,
    "comments": 1
   },
@@ -849,7 +893,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 25,
+   "views": 26,
    "likes": 1,
    "comments": 1
   },
@@ -1246,7 +1290,7 @@
    "voice": "Gemini Charon",
    "hook": "18 दिसंबर 1991",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1
   },
@@ -2399,9 +2443,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 5305
+ "total_views": 5335
 }
