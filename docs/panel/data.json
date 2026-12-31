@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 01:16",
+ "updated": "2026-12-31 12:27",
  "auto_upload": true,
  "next_run": "2026-12-31 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
-  "views": "4575",
+  "views": "5015",
   "videos": "105"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "19 साल की उम्र",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 10,
    "likes": 0,
    "comments": 1
   },
@@ -52,7 +52,7 @@
    "hook": "53 साल का इंतज़ार",
    "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -96,7 +96,7 @@
    "voice": "Gemini Charon",
    "hook": "3 अरब डॉलर का दांव",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -118,7 +118,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "सिनेमा का सबसे बड़ा पतन",
    "stage": "আপলোড হয়েছে",
-   "views": 9,
+   "views": 7,
    "likes": 1,
    "comments": 1
   },
@@ -162,7 +162,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 83,
+   "views": 96,
    "likes": 2,
    "comments": 1
   },
@@ -185,7 +185,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 373,
+   "views": 456,
    "likes": 3,
    "comments": 1
   },
@@ -230,7 +230,7 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 343,
+   "views": 438,
    "likes": 2,
    "comments": 1
   },
@@ -561,7 +561,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "ऑटो ड्राइवर का बेटा",
    "stage": "আপলোড হয়েছে",
-   "views": 77,
+   "views": 78,
    "likes": 3,
    "comments": 1
   },
@@ -915,7 +915,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "भूखा टीनेजर",
    "stage": "আপলোড হয়েছে",
-   "views": 18,
+   "views": 21,
    "likes": 1,
    "comments": 1
   },
@@ -1445,7 +1445,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 95,
+   "views": 96,
    "likes": 1,
    "comments": 1
   },
@@ -2359,5 +2359,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 4927
+ "total_views": 5135
 }
