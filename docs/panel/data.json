@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 12:27",
+ "updated": "2026-12-31 16:36",
  "auto_upload": true,
- "next_run": "2026-12-31 16:00",
+ "next_run": "2026-12-31 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
@@ -11,6 +11,50 @@
   "videos": "105"
  },
  "runs": [
+  {
+   "time": "2026-12-31 16:36",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "तांगेवाले से मसाला सम्राट: धर्मपाल गुलाटी की कहानी | MDH | ज़ीरो से अरबपति",
+   "person": "Dharampal Gulati",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 16,
+   "seconds": 59.0,
+   "release": "short-20261231-163552-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52949013327",
+   "video_id": "E9PSIqt56V4",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "1500 रुपये और तांगा",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2026-12-31 16:36",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "MDH के धर्मपाल गुलाटी: तांगे वाले से 21 करोड़ वेतन वाले मसाला सम्राट | ज़ीरो से अरबपति",
+   "person": "Dharampal Gulati",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 16,
+   "seconds": 627.0,
+   "release": "long-20261231-163542-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/52949013327",
+   "video_id": "BZ19mBmY6mo",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "94 की उम्र में सबसे बड़ी सैलरी",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2026-12-30 20:00",
    "trigger": "নিজে থেকে",
@@ -29,8 +73,8 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "19 साल की उम्र",
    "stage": "আপলোড হয়েছে",
-   "views": 10,
-   "likes": 0,
+   "views": 15,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -52,8 +96,8 @@
    "hook": "53 साल का इंतज़ार",
    "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
-   "likes": 0,
+   "views": 8,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -96,7 +140,7 @@
    "voice": "Gemini Charon",
    "hook": "3 अरब डॉलर का दांव",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -162,7 +206,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 96,
+   "views": 100,
    "likes": 2,
    "comments": 1
   },
@@ -185,8 +229,8 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 456,
-   "likes": 3,
+   "views": 556,
+   "likes": 4,
    "comments": 1
   },
   {
@@ -230,8 +274,8 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 438,
-   "likes": 2,
+   "views": 493,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -340,7 +384,7 @@
    "voice": "Gemini Charon",
    "hook": "$4.5 बिलियन से $0",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -363,7 +407,7 @@
    "hook": "9 अरब डॉलर वैल्यूएशन",
    "voice_warn": "দৃশ্য 58: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -1981,7 +2025,7 @@
    "voice": "Gemini Charon",
    "hook": "9,000 करोड़ का कर्ज",
    "stage": "আপলোড হয়েছে",
-   "views": 333,
+   "views": 334,
    "likes": 5,
    "comments": 1
   },
@@ -2355,9 +2399,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 5135
+ "total_views": 5305
 }
