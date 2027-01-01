@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 19:52",
+ "updated": "2027-01-02 01:41",
  "auto_upload": true,
  "next_run": "2027-01-02 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
-  "views": "6035",
-  "videos": "111"
+  "views": "6358",
+  "videos": "113"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "12 साल का रिजेक्शन",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "12 साल का संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "48 घंटे में 20 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "धड़कता दिल और डॉक्टर की चेतावनी",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 27,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 34,
    "likes": 0,
    "comments": 1
   },
@@ -205,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "19 साल की उम्र",
    "stage": "আপলোড হয়েছে",
-   "views": 23,
+   "views": 25,
    "likes": 1,
    "comments": 1
   },
@@ -338,7 +338,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 110,
+   "views": 112,
    "likes": 2,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 1455,
+   "views": 1771,
    "likes": 8,
    "comments": 2
   },
@@ -383,7 +383,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "चर्चिल को हराया",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -516,7 +516,7 @@
    "voice": "Gemini Charon",
    "hook": "$4.5 बिलियन से $0",
    "stage": "আপলোড হয়েছে",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -671,7 +671,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "3 लाख डॉलर ठुकरा दिए!",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 29,
    "likes": 1,
    "comments": 1
   },
@@ -759,7 +759,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 80,
+   "views": 81,
    "likes": 0,
    "comments": 1
   },
@@ -937,7 +937,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 173,
+   "views": 176,
    "likes": 1,
    "comments": 1
   },
@@ -981,7 +981,7 @@
    "voice": "Gemini Charon",
    "hook": "7,000 करोड़ का घोटाला",
    "stage": "আপলোড হয়েছে",
-   "views": 27,
+   "views": 28,
    "likes": 1,
    "comments": 1
   },
@@ -1201,7 +1201,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "10 अगस्त 1979: मिशन फेल",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -1334,7 +1334,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "29 जुलाई 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 1
   },
@@ -1709,7 +1709,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "टेंट में बिताईं रातें",
    "stage": "আপলোড হয়েছে",
-   "views": 46,
+   "views": 47,
    "likes": 0,
    "comments": 1
   },
@@ -2531,9 +2531,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 6494
+ "total_views": 6852
 }
