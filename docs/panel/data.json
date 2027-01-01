@@ -1,16 +1,60 @@
 {
- "updated": "2027-01-01 16:44",
+ "updated": "2027-01-01 19:52",
  "auto_upload": true,
- "next_run": "2027-01-01 19:00",
+ "next_run": "2027-01-02 16:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
   "views": "6035",
-  "videos": "109"
+  "videos": "111"
  },
  "runs": [
+  {
+   "time": "2027-01-01 19:52",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "12 साल तक रिजेक्शन झेलकर कैसे सुपरस्टार बने नवाज़ुद्दीन सिद्दीकी? | फ़िल्मी सितारे",
+   "person": "Nawazuddin Siddiqui",
+   "series": "फ़िल्मी सितारे",
+   "episode": 8,
+   "seconds": 66.2,
+   "release": "short-20270101-195102-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53145807804",
+   "video_id": "IGAAtiazE8c",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "12 साल का रिजेक्शन",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2027-01-01 19:52",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "12 साल की भुखमरी से सुपरस्टार तक: नवाज़ुद्दीन सिद्दीकी की दास्तान | फ़िल्मी सितारे",
+   "person": "Nawazuddin Siddiqui",
+   "series": "फ़िल्मी सितारे",
+   "episode": 8,
+   "seconds": 554.5,
+   "release": "long-20270101-195032-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53145807804",
+   "video_id": "EM3nL7WoRYg",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "ব্যাকআপ: Microsoft Madhur",
+   "hook": "12 साल का संघर्ष",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2027-01-01 16:44",
    "trigger": "নিজে থেকে",
@@ -51,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "48 घंटे में 20 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "धड़कता दिल और डॉक्टर की चेतावनी",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 20,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 17,
+   "views": 23,
    "likes": 0,
    "comments": 1
   },
@@ -161,7 +205,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "19 साल की उम्र",
    "stage": "আপলোড হয়েছে",
-   "views": 20,
+   "views": 23,
    "likes": 1,
    "comments": 1
   },
@@ -184,7 +228,7 @@
    "hook": "53 साल का इंतज़ार",
    "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
    "stage": "আপলোড হয়েছে",
-   "views": 21,
+   "views": 22,
    "likes": 1,
    "comments": 1
   },
@@ -317,9 +361,9 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 1277,
-   "likes": 7,
-   "comments": 1
+   "views": 1455,
+   "likes": 8,
+   "comments": 2
   },
   {
    "time": "2026-12-28 19:41",
@@ -1533,7 +1577,7 @@
    "voice": "Gemini Charon",
    "hook": "₹2,000 से ₹2 लाख करोड़",
    "stage": "আপলোড হয়েছে",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 1
   },
@@ -2297,7 +2341,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "2 डॉलर की मजदूरी",
    "stage": "আপলোড হয়েছে",
-   "views": 68,
+   "views": 69,
    "likes": 3,
    "comments": 1
   },
@@ -2487,9 +2531,9 @@
   }
  ],
  "today": {
-  "made": 2,
-  "posted": 2,
+  "made": 4,
+  "posted": 4,
   "failed": 0
  },
- "total_views": 6300
+ "total_views": 6494
 }
