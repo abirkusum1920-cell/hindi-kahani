@@ -2139,5 +2139,43 @@
   "voice": "Gemini Charon",
   "hook": "48 घंटे में 20 अरब डॉलर राख",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2027-01-01 19:52",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "12 साल की भुखमरी से सुपरस्टार तक: नवाज़ुद्दीन सिद्दीकी की दास्तान | फ़िल्मी सितारे",
+  "person": "Nawazuddin Siddiqui",
+  "series": "फ़िल्मी सितारे",
+  "episode": 8,
+  "seconds": 554.5,
+  "release": "long-20270101-195032-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53145807804",
+  "video_id": "EM3nL7WoRYg",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "12 साल का संघर्ष",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2027-01-01 19:52",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "12 साल तक रिजेक्शन झेलकर कैसे सुपरस्टार बने नवाज़ुद्दीन सिद्दीकी? | फ़िल्मी सितारे",
+  "person": "Nawazuddin Siddiqui",
+  "series": "फ़िल्मी सितारे",
+  "episode": 8,
+  "seconds": 66.2,
+  "release": "short-20270101-195102-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53145807804",
+  "video_id": "IGAAtiazE8c",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "12 साल का रिजेक्शन",
+  "stage": "আপলোড হয়েছে"
  }
 ]
