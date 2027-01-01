@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 01:31",
+ "updated": "2027-01-01 12:52",
  "auto_upload": true,
  "next_run": "2027-01-01 16:00",
  "channel": {
@@ -7,7 +7,7 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
-  "views": "5015",
+  "views": "5338",
   "videos": "109"
  },
  "runs": [
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "15 साल की उम्र और ख़तरा",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "धड़कता दिल और डॉक्टर की चेतावनी",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -140,7 +140,7 @@
    "hook": "53 साल का इंतज़ार",
    "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
    "stage": "আপলোড হয়েছে",
-   "views": 14,
+   "views": 21,
    "likes": 1,
    "comments": 1
   },
@@ -250,7 +250,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 107,
+   "views": 109,
    "likes": 2,
    "comments": 1
   },
@@ -273,8 +273,8 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 810,
-   "likes": 5,
+   "views": 1121,
+   "likes": 6,
    "comments": 1
   },
   {
@@ -318,7 +318,7 @@
    "hook": "चर्चिल को हराने वाला शांत नेता",
    "voice_warn": "দৃশ্য 15: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.9)",
    "stage": "আপলোড হয়েছে",
-   "views": 568,
+   "views": 671,
    "likes": 3,
    "comments": 1
   },
@@ -451,7 +451,7 @@
    "hook": "9 अरब डॉलर वैल्यूएशन",
    "voice_warn": "দৃশ্য 58: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -495,7 +495,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "करोड़ों लोगों की जान",
    "stage": "আপলোড হয়েছে",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -826,7 +826,7 @@
    "voice": "Gemini Charon",
    "hook": "फुटपाथ पर रात और संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 111,
+   "views": 112,
    "likes": 5,
    "comments": 1
   },
@@ -1025,7 +1025,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "जेब में वजन और पहली फाइट",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -1422,7 +1422,7 @@
    "voice": "Gemini Charon",
    "hook": "दुनिया का सबसे अमीर",
    "stage": "আপলোড হয়েছে",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 1
   },
@@ -1533,7 +1533,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 97,
+   "views": 98,
    "likes": 1,
    "comments": 1
   },
@@ -2447,5 +2447,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 5674
+ "total_views": 6116
 }
