@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 19:38",
+ "updated": "2027-01-03 00:07",
  "auto_upload": true,
  "next_run": "2027-01-03 16:00",
  "channel": {
@@ -7,8 +7,8 @@
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
-  "views": "6919",
-  "videos": "115"
+  "views": "7041",
+  "videos": "117"
  },
  "runs": [
   {
@@ -29,7 +29,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "मेरे हाथों पर खून है",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 1
   },
@@ -51,7 +51,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "हाथों पर खून का अहसास",
    "stage": "আপলোড হয়েছে",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
@@ -117,7 +117,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "12 साल का रिजेक्शन",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "48 घंटे में 20 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 14,
+   "views": 27,
    "likes": 0,
    "comments": 1
   },
@@ -271,7 +271,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 46,
+   "views": 48,
    "likes": 0,
    "comments": 1
   },
@@ -316,7 +316,7 @@
    "hook": "53 साल का इंतज़ार",
    "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
    "stage": "আপলোড হয়েছে",
-   "views": 24,
+   "views": 28,
    "likes": 1,
    "comments": 1
   },
@@ -426,7 +426,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 123,
+   "views": 128,
    "likes": 2,
    "comments": 1
   },
@@ -449,7 +449,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 1919,
+   "views": 2101,
    "likes": 8,
    "comments": 2
   },
@@ -825,7 +825,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "ऑटो ड्राइवर का बेटा",
    "stage": "আপলোড হয়েছে",
-   "views": 78,
+   "views": 79,
    "likes": 3,
    "comments": 1
   },
@@ -1025,7 +1025,7 @@
    "hook": "नक्सली अतीत से सुपरस्टार तक",
    "voice_warn": "দৃশ্য 42: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 176,
+   "views": 177,
    "likes": 1,
    "comments": 1
   },
@@ -1885,7 +1885,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 120,
+   "views": 121,
    "likes": 3,
    "comments": 1
   },
@@ -2407,7 +2407,7 @@
    "voice": "Gemini Charon",
    "hook": "आखिरी उड़ान 2019",
    "stage": "আপলোড হয়েছে",
-   "views": 24,
+   "views": 25,
    "likes": 2,
    "comments": 1
   },
@@ -2619,9 +2619,9 @@
   }
  ],
  "today": {
-  "made": 4,
-  "posted": 4,
+  "made": 0,
+  "posted": 0,
   "failed": 0
  },
- "total_views": 7058
+ "total_views": 7275
 }
