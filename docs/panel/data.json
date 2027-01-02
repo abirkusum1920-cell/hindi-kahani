@@ -1,16 +1,60 @@
 {
- "updated": "2027-01-02 12:22",
+ "updated": "2027-01-02 16:48",
  "auto_upload": true,
- "next_run": "2027-01-02 16:00",
+ "next_run": "2027-01-02 19:00",
  "channel": {
   "id": "UCPxV6Jzhb80dSKPm7IDrAng",
   "title": "HINDI KAHANI",
   "handle": "@lifekahanihindi",
   "subscribers": "18",
-  "views": "6358",
+  "views": "6919",
   "videos": "113"
  },
  "runs": [
+  {
+   "time": "2027-01-02 16:48",
+   "trigger": "নিজে থেকে",
+   "kind": "short",
+   "title": "जैक मा: 30 रिजेक्शन के बाद खड़ा किया सबसे बड़ा साम्राज्य | ज़ीरो से अरबपति",
+   "person": "Jack Ma",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 17,
+   "seconds": 55.1,
+   "release": "short-20270102-164719-2",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53285367223",
+   "video_id": "qMTWZe7gB7M",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "24 में से 23 चुने गए",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "time": "2027-01-02 16:48",
+   "trigger": "নিজে থেকে",
+   "kind": "long",
+   "title": "जैक मा: केएफसी से रिजेक्ट होने वाले टीचर ने कैसे बनाया अलीबाबा? सच्ची कहानी | ज़ीरो से अरबपति",
+   "person": "Jack Ma",
+   "series": "ज़ीरो से अरबपति",
+   "episode": 17,
+   "seconds": 712.3,
+   "release": "long-20270102-164705-1",
+   "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53285367223",
+   "video_id": "GWavoL8EBMY",
+   "asked_privacy": "public",
+   "privacy": "public",
+   "upload_paused": false,
+   "voice": "Gemini Charon",
+   "hook": "25 अरब डॉलर का रिकॉर्ड",
+   "stage": "আপলোড হয়েছে",
+   "views": 0,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "time": "2027-01-01 19:52",
    "trigger": "নিজে থেকে",
@@ -51,7 +95,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "12 साल का संघर्ष",
    "stage": "আপলোড হয়েছে",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +227,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 42,
+   "views": 44,
    "likes": 0,
    "comments": 1
   },
@@ -338,7 +382,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 118,
+   "views": 121,
    "likes": 2,
    "comments": 1
   },
@@ -361,7 +405,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 1829,
+   "views": 1919,
    "likes": 8,
    "comments": 2
   },
@@ -494,7 +538,7 @@
    "voice": "Gemini Charon",
    "hook": "80 किलोग्राम वजन से ओलंपिक तक",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -605,7 +649,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "माचिस बेचने वाला लड़का",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -759,7 +803,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "गाबा का मैदान",
    "stage": "আপলোড হয়েছে",
-   "views": 81,
+   "views": 82,
    "likes": 0,
    "comments": 1
   },
@@ -1069,7 +1113,7 @@
    "voice": "Gemini Charon",
    "hook": "30 अरब डॉलर का साम्राज्य",
    "stage": "আপলোড হয়েছে",
-   "views": 42,
+   "views": 44,
    "likes": 0,
    "comments": 1
   },
@@ -1091,7 +1135,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "भूखा टीनेजर",
    "stage": "আপলোড হয়েছে",
-   "views": 21,
+   "views": 22,
    "likes": 1,
    "comments": 1
   },
@@ -1797,7 +1841,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "खतरनाक रेडिएशन डायरी",
    "stage": "আপলোড হয়েছে",
-   "views": 119,
+   "views": 120,
    "likes": 3,
    "comments": 1
   },
@@ -2531,9 +2575,9 @@
   }
  ],
  "today": {
-  "made": 0,
-  "posted": 0,
+  "made": 2,
+  "posted": 2,
   "failed": 0
  },
- "total_views": 6937
+ "total_views": 7041
 }
