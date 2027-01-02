@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 01:41",
+ "updated": "2027-01-02 12:22",
  "auto_upload": true,
  "next_run": "2027-01-02 16:00",
  "channel": {
@@ -95,7 +95,7 @@
    "voice": "Gemini Charon",
    "hook": "48 घंटे में 20 अरब डॉलर गायब",
    "stage": "আপলোড হয়েছে",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 1
   },
@@ -139,7 +139,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "धड़कता दिल और डॉक्टर की चेतावनी",
    "stage": "আপলোড হয়েছে",
-   "views": 27,
+   "views": 29,
    "likes": 0,
    "comments": 1
   },
@@ -183,7 +183,7 @@
    "voice": "Gemini Charon",
    "hook": "94 की उम्र में सबसे बड़ी सैलरी",
    "stage": "আপলোড হয়েছে",
-   "views": 34,
+   "views": 42,
    "likes": 0,
    "comments": 1
   },
@@ -228,7 +228,7 @@
    "hook": "53 साल का इंतज़ार",
    "voice_warn": "দৃশ্য 52: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×2.6)",
    "stage": "আপলোড হয়েছে",
-   "views": 22,
+   "views": 24,
    "likes": 1,
    "comments": 1
   },
@@ -338,7 +338,7 @@
    "voice": "Gemini Charon",
    "hook": "1,000 करोड़ का नुकसान",
    "stage": "আপলোড হয়েছে",
-   "views": 112,
+   "views": 118,
    "likes": 2,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "hook": "अरबपति से किराएदार",
    "voice_warn": "দৃশ্য 43: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 1771,
+   "views": 1829,
    "likes": 8,
    "comments": 2
   },
@@ -516,7 +516,7 @@
    "voice": "Gemini Charon",
    "hook": "$4.5 बिलियन से $0",
    "stage": "আপলোড হয়েছে",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 1
   },
@@ -539,7 +539,7 @@
    "hook": "9 अरब डॉलर वैल्यूएशन",
    "voice_warn": "দৃশ্য 58: কণ্ঠ আর লেখার দৈর্ঘ্য বেমানান (×1.7)",
    "stage": "আপলোড হয়েছে",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 1
   },
@@ -825,7 +825,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "रहस्यमय विमान दुर्घटना",
    "stage": "আপলোড হয়েছে",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 1
   },
@@ -1069,7 +1069,7 @@
    "voice": "Gemini Charon",
    "hook": "30 अरब डॉलर का साम्राज्य",
    "stage": "আপলোড হয়েছে",
-   "views": 40,
+   "views": 42,
    "likes": 0,
    "comments": 1
   },
@@ -1400,7 +1400,7 @@
    "voice": "Gemini Charon",
    "hook": "शरणार्थी से अरबपति",
    "stage": "আপলোড হয়েছে",
-   "views": 28,
+   "views": 29,
    "likes": 1,
    "comments": 1
   },
@@ -1621,7 +1621,7 @@
    "voice": "ব্যাকআপ: Microsoft Madhur",
    "hook": "कैमरे पर रोते हुए नेता",
    "stage": "আপলোড হয়েছে",
-   "views": 99,
+   "views": 100,
    "likes": 1,
    "comments": 1
   },
@@ -2535,5 +2535,5 @@
   "posted": 0,
   "failed": 0
  },
- "total_views": 6852
+ "total_views": 6937
 }
