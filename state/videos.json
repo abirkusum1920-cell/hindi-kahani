@@ -2215,5 +2215,43 @@
   "voice": "Gemini Charon",
   "hook": "24 में से 23 चुने गए",
   "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2027-01-02 19:38",
+  "trigger": "নিজে থেকে",
+  "kind": "long",
+  "title": "J Robert Oppenheimer Story in Hindi: परमाणु बम के जनक की दर्दनाक कहानी | महान वैज्ञानिक",
+  "person": "J. Robert Oppenheimer",
+  "series": "महान वैज्ञानिक",
+  "episode": 9,
+  "seconds": 863.1,
+  "release": "long-20270102-193721-1",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53304601658",
+  "video_id": "1VXEuohhIlI",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "हाथों पर खून का अहसास",
+  "stage": "আপলোড হয়েছে"
+ },
+ {
+  "time": "2027-01-02 19:38",
+  "trigger": "নিজে থেকে",
+  "kind": "short",
+  "title": "ओपेनहाइमर: परमाणु बम बनाने वाले वैज्ञानिक की दर्दनाक कहानी | Hindi Kahani | महान वैज्ञानिक",
+  "person": "J. Robert Oppenheimer",
+  "series": "महान वैज्ञानिक",
+  "episode": 9,
+  "seconds": 75.1,
+  "release": "short-20270102-193741-2",
+  "run_url": "https://github.com/abirkusum1920-cell/hindi-kahani/actions/runs/53304601658",
+  "video_id": "rIOvdp7F-DI",
+  "asked_privacy": "public",
+  "privacy": "public",
+  "upload_paused": false,
+  "voice": "ব্যাকআপ: Microsoft Madhur",
+  "hook": "मेरे हाथों पर खून है",
+  "stage": "আপলোড হয়েছে"
  }
 ]
